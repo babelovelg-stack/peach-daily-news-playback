@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-11-28T10:01:26.356Z",
-  "lastSentDate": "2026-11-28",
-  "lastReportDate": "2026-11-28",
-  "lastQuestionId": "reserve-time-confounding-20785",
-  "lastQuestion": "探究题（模拟数据）：上午测路面温度 37 摄氏度，下午洒水后测得 31 摄氏度。判断洒水作用，哪组资料最适合补充？\nA. 不同日期增加洒水后的测量次数，再比较每天记录\nB. 同一时刻比较相邻的洒水区与未洒水区，并记录多次\nC. 同一地点增加上午测量次数，再和下午的记录比较",
-  "lastAnswer": "答案：B。上午和下午本来就可能温度不同；同时设置未洒水区，才能较好分离时间变化与洒水作用。",
+  "lastRunAt": "2026-11-29T10:01:47.704Z",
+  "lastSentDate": "2026-11-29",
+  "lastReportDate": "2026-11-29",
+  "lastQuestionId": "advanced-bus-exception-12",
+  "lastQuestion": "计算题：一辆校车每趟最多接 11 名同学。今天早上跑了 5 趟，其中 2 趟各接 8 名，其他趟都坐满。一共接了多少名同学？\nA. 52 名\nB. 49 名\nC. 55 名",
+  "lastAnswer": "答案：B。坐满的 3 趟是 3×11=33 名；没坐满的 2 趟是 2×8=16 名，一共 49 名。",
   "recentQuestionIds": [
-    "news-quantum-memory-scaling-evidence-1",
     "news-space-computing-warning-evidence",
     "advanced-experiment-14",
     "advanced-rover-15",
@@ -41,7 +40,8 @@
     "reserve-necessary-condition-20782",
     "reserve-counterexample-20783",
     "reserve-zero-offset-20784",
-    "reserve-time-confounding-20785"
+    "reserve-time-confounding-20785",
+    "advanced-bus-exception-12"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -92,7 +92,6 @@
     "concept-causal-evidence-classroom-heat",
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
-    "concept-exception-arithmetic-bus",
     "concept-exception-arithmetic-delivery",
     "reserve-sampling-bias",
     "reserve-absence-detection",
@@ -110,10 +109,10 @@
     "reserve-necessary-condition",
     "reserve-counterexample",
     "reserve-zero-offset",
-    "reserve-time-confounding"
+    "reserve-time-confounding",
+    "concept-exception-arithmetic-bus"
   ],
   "recentQuestionTags": [
-    "absence-detection",
     "thermal-control",
     "range-spread",
     "rectangle-perimeter",
@@ -128,7 +127,8 @@
     "necessary-condition",
     "counterexample",
     "zero-offset",
-    "time-confounding"
+    "time-confounding",
+    "数学"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -243,17 +243,15 @@
     "探究题模拟数据某种培养条件下24份发芽种子都有水但另外4份有水的种子没有发芽根据记录哪种判断更合理a.记录支持发芽需要水但还应检查温度等其他条件b.记录支持有水的样本更容易发芽可先按有水预测c",
     "探究题模拟数据有人依据25次记录提出这种材料遇水后长度都增加4毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完",
     "探究题模拟数据空秤显示4克放入物品显示30克多次记录相同判断物品质量哪种处理更合理a.先增加另一件物品重复测量并与56克的推算比较b.先检查归零情况校正后测量并与26克的推算比较c.先保留原来",
-    "探究题模拟数据上午测路面温度37摄氏度下午洒水后测得31摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同"
+    "探究题模拟数据上午测路面温度37摄氏度下午洒水后测得31摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
+    "计算题一辆校车每趟最多接11名同学今天早上跑了5趟其中2趟各接8名其他趟都坐满一共接了多少名同学a.52名b.49名c.55名"
   ],
   "lastEncyclopediaIds": [
-    "science-lunar-polar-ice",
-    "science-coral-reef-skeleton",
-    "science-water-polarity"
+    "museum-map-coordinate-reference",
+    "museum-caddisfly-larva-case",
+    "museum-stromatolite-microbial-layers"
   ],
   "recentEncyclopediaIds": [
-    "museum-mangrove",
-    "museum-whale-lung",
-    "museum-current",
     "museum-owl-ears",
     "museum-jupiter",
     "museum-tide",
@@ -385,12 +383,12 @@
     "science-groundwater-baseflow",
     "science-lunar-polar-ice",
     "science-coral-reef-skeleton",
-    "science-water-polarity"
+    "science-water-polarity",
+    "museum-map-coordinate-reference",
+    "museum-caddisfly-larva-case",
+    "museum-stromatolite-microbial-layers"
   ],
   "recentEncyclopediaTags": [
-    "安第斯文明",
-    "鱼类学",
-    "考古学",
     "核物理",
     "银河系",
     "航海史",
@@ -405,7 +403,10 @@
     "水文",
     "天文",
     "海洋生态",
-    "水的物理"
+    "水的物理",
+    "地图学",
+    "水生昆虫",
+    "古生物学"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -468,11 +469,8 @@
     "火山灰和碎石遇到暴雨或融雪可能沿山谷形成高速火山泥流它能出现在喷发减弱以后所以火山监测还要继续观察降雨和河道",
     "埃及蓝被认为是人类最早制成的合成颜料它由石英砂石灰含铜材料和碱混合加热形成蓝色块再磨成粉用来绘画",
     "海洋科考常用ctd采水器测量电导率温度和深度电导率可以换算海水盐度仪器架上的采水瓶能在指定深度合上把那一层海水带回船上化验",
-    "石蛾幼虫生活在水里会吐出丝把沙粒小石子树枝或贝壳碎片粘成可以随身移动的保护巢不同种类选择的材料和排列方式不同研究者也会用石蛾等水生昆虫判断溪流环境",
     "浑仪不是普通地球仪它用一圈圈可以转动的环表示天赤道黄道等天空坐标古代天文学家转动并瞄准这些环测量太阳月亮和恒星的位置编制历法与星表",
     "锁子甲由许多互相套连的金属环组成环与环能分散刀刃的切割力量还允许身体弯曲它对撞击的缓冲较弱所以历史上的穿戴者常在里面加一层厚实的衬衣或软甲",
-    "叠层石是一层层生长的岩石结构常由微生物席粘住沉积颗粒并促使矿物沉淀形成古老叠层石保存了早期生命活动的线索现代浅海和盐湖中也能找到仍在形成的例子",
-    "地图上的经纬度数字还需要配套的坐标参考系统不同系统对地球形状和原点的规定不同同一组数字可能落在稍有偏差的位置所以正规的地图数据会注明坐标系统比例尺和测量时间",
     "海水结冰时大部分盐分会被挤回没有冻结的海水少量高盐卤水会留在海冰的细小通道中一些耐寒微生物能住在这些通道里卤水也会影响海冰的强度和融化过程",
     "飞机上的黑匣子通常涂成醒目的橙色方便事故后寻找它的坚固外壳能承受强烈撞击高温和水压内部会保存飞行数据或驾驶舱声音",
     "洪泛平原是河流在洪水期可能漫到的低平土地没有被过度占用时它能暂时容纳一部分洪水降低下游洪峰还会留下细泥和养分",
@@ -623,11 +621,13 @@
     "没有下雨时有些河流仍能持续流动因为地下水会慢慢渗入河床和河岸补充河水",
     "月球两极有些坑底长期照不到阳光寒冷的环境能帮助水冰保存下来",
     "许多珊瑚虫分泌碳酸钙骨骼一代代骨骼积累能慢慢形成珊瑚礁的坚硬基础",
-    "水分子两侧的电荷分布不均匀一侧偏正一侧偏负这与水分子彼此吸引有关"
+    "水分子两侧的电荷分布不均匀一侧偏正一侧偏负这与水分子彼此吸引有关",
+    "地图上的经纬度数字还需要配套的坐标参考系统不同系统对地球形状和原点的规定不同同一组数字可能落在稍有偏差的位置所以正规的地图数据会注明坐标系统比例尺和测量时间",
+    "石蛾幼虫生活在水里会吐出丝把沙粒小石子树枝或贝壳碎片粘成可以随身移动的保护巢不同种类选择的材料和排列方式不同研究者也会用石蛾等水生昆虫判断溪流环境",
+    "叠层石是一层层生长的岩石结构常由微生物席粘住沉积颗粒并促使矿物沉淀形成古老叠层石保存了早期生命活动的线索现代浅海和盐湖中也能找到仍在形成的例子"
   ],
-  "lastIntroText": "🍊🔬🌟 世界每天都有新变化，而你每天都在变得更有力量！",
+  "lastIntroText": "🐾🍊✨ 认真又可爱的你上线啦：愿今天的新发现让眼睛亮晶晶！",
   "recentIntroTexts": [
-    "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
@@ -656,11 +656,11 @@
     "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光",
     "🌱🔍💛好奇心正在发芽每一次认真探索都会让它长高一点",
     "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
-    "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量"
+    "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
+    "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶"
   ],
-  "lastClosingText": "今天又完成了一次小小的知识旅行，愿你带着轻松的心情继续出发。",
+  "lastClosingText": "今天认识的自然、社会和科技知识，会慢慢连成属于你的世界地图。",
   "recentClosingTexts": [
-    "愿今天记住的不只是答案还有找到答案时用过的证据",
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
@@ -689,12 +689,14 @@
     "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指",
     "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
     "一个事实一条原理一点思考已经让今天变得很有收获",
-    "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发"
+    "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
+    "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图"
   ],
-  "lastNewsTitles": [],
+  "lastNewsTitles": [
+    "第 1 条小情报：长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨",
+    "第 2 条小情报：地下实验室模拟宇宙里的极端环境"
+  ],
   "recentNewsTitles": [
-    "第 4 条小情报：银河航天：出海先锋重塑全球太空新基建格局",
-    "第 5 条小情报：银河航天星途破关 中国商业卫星整星出海落子东南亚",
     "第 1 条小情报：城市加强排水防涝准备",
     "第 2 条小情报：AI相关专业密集“上新”，职业教育迎来哪些“变量”？",
     "第 1 条小情报：智神星一号首次飞行进入预定轨道，回收还要分步验证",
@@ -752,9 +754,11 @@
     "第 2 条小情报：AI类岗位扩容、技能人才需求旺 就业市场出现哪些新趋势？",
     "第 3 条小情报：AI时代何为老师，老师何为？首都师大校友共议教育“变与不变”",
     "第 1 条小情报：教育部学校思想政治工作简报专题报道吉林大学统战工作经验做法",
-    "第 1 条小情报：“十五五”时期我国将全面提升粮食安全保障能力"
+    "第 1 条小情报：“十五五”时期我国将全面提升粮食安全保障能力",
+    "第 1 条小情报：长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨",
+    "第 2 条小情报：地下实验室模拟宇宙里的极端环境"
   ],
-  "lastContentMode": "science",
+  "lastContentMode": "news",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -821,6 +825,9 @@
     "groundwater-baseflow",
     "lunar-polar-ice",
     "coral-reef-skeleton",
-    "water-polarity"
+    "water-polarity",
+    "museum-map-coordinate-reference",
+    "museum-caddisfly-larva-case",
+    "museum-stromatolite-microbial-layers"
   ]
 }
