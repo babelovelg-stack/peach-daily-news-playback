@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-11-29T10:01:47.704Z",
-  "lastSentDate": "2026-11-29",
-  "lastReportDate": "2026-11-29",
-  "lastQuestionId": "advanced-bus-exception-12",
-  "lastQuestion": "计算题：一辆校车每趟最多接 11 名同学。今天早上跑了 5 趟，其中 2 趟各接 8 名，其他趟都坐满。一共接了多少名同学？\nA. 52 名\nB. 49 名\nC. 55 名",
-  "lastAnswer": "答案：B。坐满的 3 趟是 3×11=33 名；没坐满的 2 趟是 2×8=16 名，一共 49 名。",
+  "lastRunAt": "2026-11-30T10:01:47.663Z",
+  "lastSentDate": "2026-11-30",
+  "lastReportDate": "2026-11-30",
+  "lastQuestionId": "reserve-sampling-bias-20787",
+  "lastQuestion": "探究题（模拟数据）：调查 290 名学生的阅读情况，计划访问其中 12 人。要让样本覆盖更多情况，哪种选人方式更合理？\nA. 按图书馆读者人数分配名额，再在读者中随机选人记录\nB. 按阅读社团人数分配名额，再在社团中随机选人记录\nC. 按各年级人数分配名额，再在各年级随机选人记录",
+  "lastAnswer": "答案：C。先覆盖不同年级再随机抽取，能减少样本集中在本来就爱读书的同学中的偏差。",
   "recentQuestionIds": [
-    "news-space-computing-warning-evidence",
     "advanced-experiment-14",
     "advanced-rover-15",
     "advanced-evidence-control-16",
@@ -41,7 +40,8 @@
     "reserve-counterexample-20783",
     "reserve-zero-offset-20784",
     "reserve-time-confounding-20785",
-    "advanced-bus-exception-12"
+    "advanced-bus-exception-12",
+    "reserve-sampling-bias-20787"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "reserve-sampling-bias",
     "reserve-absence-detection",
     "reserve-thermal-control",
     "reserve-range-spread",
@@ -110,10 +109,10 @@
     "reserve-counterexample",
     "reserve-zero-offset",
     "reserve-time-confounding",
-    "concept-exception-arithmetic-bus"
+    "concept-exception-arithmetic-bus",
+    "reserve-sampling-bias"
   ],
   "recentQuestionTags": [
-    "thermal-control",
     "range-spread",
     "rectangle-perimeter",
     "航天",
@@ -128,7 +127,8 @@
     "counterexample",
     "zero-offset",
     "time-confounding",
-    "数学"
+    "数学",
+    "sampling-bias"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -244,17 +244,15 @@
     "探究题模拟数据有人依据25次记录提出这种材料遇水后长度都增加4毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完",
     "探究题模拟数据空秤显示4克放入物品显示30克多次记录相同判断物品质量哪种处理更合理a.先增加另一件物品重复测量并与56克的推算比较b.先检查归零情况校正后测量并与26克的推算比较c.先保留原来",
     "探究题模拟数据上午测路面温度37摄氏度下午洒水后测得31摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
-    "计算题一辆校车每趟最多接11名同学今天早上跑了5趟其中2趟各接8名其他趟都坐满一共接了多少名同学a.52名b.49名c.55名"
+    "计算题一辆校车每趟最多接11名同学今天早上跑了5趟其中2趟各接8名其他趟都坐满一共接了多少名同学a.52名b.49名c.55名",
+    "探究题模拟数据调查290名学生的阅读情况计划访问其中12人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记"
   ],
   "lastEncyclopediaIds": [
-    "museum-map-coordinate-reference",
-    "museum-caddisfly-larva-case",
-    "museum-stromatolite-microbial-layers"
+    "science-lunar-rock-samples",
+    "science-kelp-nursery",
+    "science-surface-mixing"
   ],
   "recentEncyclopediaIds": [
-    "museum-owl-ears",
-    "museum-jupiter",
-    "museum-tide",
     "museum-sundial",
     "museum-density",
     "museum-pangolin",
@@ -386,7 +384,10 @@
     "science-water-polarity",
     "museum-map-coordinate-reference",
     "museum-caddisfly-larva-case",
-    "museum-stromatolite-microbial-layers"
+    "museum-stromatolite-microbial-layers",
+    "science-lunar-rock-samples",
+    "science-kelp-nursery",
+    "science-surface-mixing"
   ],
   "recentEncyclopediaTags": [
     "核物理",
@@ -396,17 +397,17 @@
     "地震学",
     "甲骨文",
     "气象",
-    "海洋物理",
     "经济",
     "食虫植物",
     "政治制度",
     "水文",
-    "天文",
-    "海洋生态",
     "水的物理",
     "地图学",
     "水生昆虫",
-    "古生物学"
+    "古生物学",
+    "天文",
+    "海洋生态",
+    "海洋物理"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -624,11 +625,13 @@
     "水分子两侧的电荷分布不均匀一侧偏正一侧偏负这与水分子彼此吸引有关",
     "地图上的经纬度数字还需要配套的坐标参考系统不同系统对地球形状和原点的规定不同同一组数字可能落在稍有偏差的位置所以正规的地图数据会注明坐标系统比例尺和测量时间",
     "石蛾幼虫生活在水里会吐出丝把沙粒小石子树枝或贝壳碎片粘成可以随身移动的保护巢不同种类选择的材料和排列方式不同研究者也会用石蛾等水生昆虫判断溪流环境",
-    "叠层石是一层层生长的岩石结构常由微生物席粘住沉积颗粒并促使矿物沉淀形成古老叠层石保存了早期生命活动的线索现代浅海和盐湖中也能找到仍在形成的例子"
+    "叠层石是一层层生长的岩石结构常由微生物席粘住沉积颗粒并促使矿物沉淀形成古老叠层石保存了早期生命活动的线索现代浅海和盐湖中也能找到仍在形成的例子",
+    "阿波罗宇航员带回了月球岩石和土壤研究这些实物能帮助了解月球的成分与历史",
+    "密集巨藻能为幼小海洋动物提供藏身处帮助它们躲避捕食者和较强的风浪",
+    "海面附近的风和波浪会搅拌表层海水使这一层的热量更均匀地分布；深层海水通常更冷"
   ],
-  "lastIntroText": "🐾🍊✨ 认真又可爱的你上线啦：愿今天的新发现让眼睛亮晶晶！",
+  "lastIntroText": "🌼🧪🍬 大胆猜想、认真求证的你，正在成为可靠的小小探索家！",
   "recentIntroTexts": [
-    "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
     "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
@@ -657,11 +660,11 @@
     "🌱🔍💛好奇心正在发芽每一次认真探索都会让它长高一点",
     "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
-    "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶"
+    "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
+    "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家"
   ],
-  "lastClosingText": "今天认识的自然、社会和科技知识，会慢慢连成属于你的世界地图。",
+  "lastClosingText": "今晚把答案留给明天，把认真思考留下来；这已经是一份很好的收获。",
   "recentClosingTexts": [
-    "世界不会一次讲完它的故事你已经学会用知识继续往下读",
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
     "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
@@ -690,12 +693,10 @@
     "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
     "一个事实一条原理一点思考已经让今天变得很有收获",
     "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
-    "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图"
+    "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
+    "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获"
   ],
-  "lastNewsTitles": [
-    "第 1 条小情报：长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨",
-    "第 2 条小情报：地下实验室模拟宇宙里的极端环境"
-  ],
+  "lastNewsTitles": [],
   "recentNewsTitles": [
     "第 1 条小情报：城市加强排水防涝准备",
     "第 2 条小情报：AI相关专业密集“上新”，职业教育迎来哪些“变量”？",
@@ -758,7 +759,7 @@
     "第 1 条小情报：长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨",
     "第 2 条小情报：地下实验室模拟宇宙里的极端环境"
   ],
-  "lastContentMode": "news",
+  "lastContentMode": "science",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -828,6 +829,9 @@
     "water-polarity",
     "museum-map-coordinate-reference",
     "museum-caddisfly-larva-case",
-    "museum-stromatolite-microbial-layers"
+    "museum-stromatolite-microbial-layers",
+    "lunar-rock-samples",
+    "kelp-nursery",
+    "surface-mixing"
   ]
 }
