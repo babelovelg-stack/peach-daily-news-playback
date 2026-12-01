@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-11-30T10:01:47.663Z",
-  "lastSentDate": "2026-11-30",
-  "lastReportDate": "2026-11-30",
-  "lastQuestionId": "reserve-sampling-bias-20787",
-  "lastQuestion": "探究题（模拟数据）：调查 290 名学生的阅读情况，计划访问其中 12 人。要让样本覆盖更多情况，哪种选人方式更合理？\nA. 按图书馆读者人数分配名额，再在读者中随机选人记录\nB. 按阅读社团人数分配名额，再在社团中随机选人记录\nC. 按各年级人数分配名额，再在各年级随机选人记录",
-  "lastAnswer": "答案：C。先覆盖不同年级再随机抽取，能减少样本集中在本来就爱读书的同学中的偏差。",
+  "lastRunAt": "2026-12-01T10:11:19.490Z",
+  "lastSentDate": "2026-12-01",
+  "lastReportDate": "2026-12-01",
+  "lastQuestionId": "reserve-thermal-control-20788",
+  "lastQuestion": "探究题（模拟数据）：比较两种隔热材料，准备每组 30 个相同容器，测 4 次温度。材料不同，哪种测试更公平？\nA. 每组使用相同水量但不同起始温度，记录相同时刻的温度\nB. 每组使用不同水量和相同起始温度，记录相同时刻的温度\nC. 每组使用相同水量和起始温度，记录相同时刻的温度",
+  "lastAnswer": "答案：C。水量和起始温度也会影响结果；控制这两个条件，才更能判断材料的作用。",
   "recentQuestionIds": [
-    "advanced-experiment-14",
     "advanced-rover-15",
     "advanced-evidence-control-16",
     "news-peach-pigment-light-interaction-1",
@@ -41,7 +40,8 @@
     "reserve-zero-offset-20784",
     "reserve-time-confounding-20785",
     "advanced-bus-exception-12",
-    "reserve-sampling-bias-20787"
+    "reserve-sampling-bias-20787",
+    "reserve-thermal-control-20788"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -94,7 +94,6 @@
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
     "reserve-absence-detection",
-    "reserve-thermal-control",
     "reserve-range-spread",
     "reserve-rectangle-perimeter",
     "concept-exception-arithmetic-rover",
@@ -110,10 +109,10 @@
     "reserve-zero-offset",
     "reserve-time-confounding",
     "concept-exception-arithmetic-bus",
-    "reserve-sampling-bias"
+    "reserve-sampling-bias",
+    "reserve-thermal-control"
   ],
   "recentQuestionTags": [
-    "range-spread",
     "rectangle-perimeter",
     "航天",
     "unit-conversion",
@@ -128,7 +127,8 @@
     "zero-offset",
     "time-confounding",
     "数学",
-    "sampling-bias"
+    "sampling-bias",
+    "thermal-control"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -245,17 +245,15 @@
     "探究题模拟数据空秤显示4克放入物品显示30克多次记录相同判断物品质量哪种处理更合理a.先增加另一件物品重复测量并与56克的推算比较b.先检查归零情况校正后测量并与26克的推算比较c.先保留原来",
     "探究题模拟数据上午测路面温度37摄氏度下午洒水后测得31摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
     "计算题一辆校车每趟最多接11名同学今天早上跑了5趟其中2趟各接8名其他趟都坐满一共接了多少名同学a.52名b.49名c.55名",
-    "探究题模拟数据调查290名学生的阅读情况计划访问其中12人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记"
+    "探究题模拟数据调查290名学生的阅读情况计划访问其中12人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
+    "探究题模拟数据比较两种隔热材料准备每组30个相同容器测4次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c."
   ],
   "lastEncyclopediaIds": [
-    "science-lunar-rock-samples",
-    "science-kelp-nursery",
-    "science-surface-mixing"
+    "science-mercury-temperature-swing",
+    "science-kelp-growth",
+    "science-tide-vs-current"
   ],
   "recentEncyclopediaIds": [
-    "museum-sundial",
-    "museum-density",
-    "museum-pangolin",
     "museum-binary",
     "museum-seed-bank",
     "museum-compass",
@@ -387,7 +385,10 @@
     "museum-stromatolite-microbial-layers",
     "science-lunar-rock-samples",
     "science-kelp-nursery",
-    "science-surface-mixing"
+    "science-surface-mixing",
+    "science-mercury-temperature-swing",
+    "science-kelp-growth",
+    "science-tide-vs-current"
   ],
   "recentEncyclopediaTags": [
     "核物理",
@@ -628,11 +629,13 @@
     "叠层石是一层层生长的岩石结构常由微生物席粘住沉积颗粒并促使矿物沉淀形成古老叠层石保存了早期生命活动的线索现代浅海和盐湖中也能找到仍在形成的例子",
     "阿波罗宇航员带回了月球岩石和土壤研究这些实物能帮助了解月球的成分与历史",
     "密集巨藻能为幼小海洋动物提供藏身处帮助它们躲避捕食者和较强的风浪",
-    "海面附近的风和波浪会搅拌表层海水使这一层的热量更均匀地分布；深层海水通常更冷"
+    "海面附近的风和波浪会搅拌表层海水使这一层的热量更均匀地分布；深层海水通常更冷",
+    "水星缺少能留住热量的厚大气白天可很热到了夜晚表面又会变得非常冷",
+    "理想条件下巨藻一天能长几十厘米；这种生长速度需要合适的光照水温和养分",
+    "潮汐主要描述海面随时间升降海流主要描述水的水平运动两者有关但不是同一种变化"
   ],
-  "lastIntroText": "🌼🧪🍬 大胆猜想、认真求证的你，正在成为可靠的小小探索家！",
+  "lastIntroText": "🐾🧠🌟 你的每一个认真问题，都可能带来一个意想不到的新发现！",
   "recentIntroTexts": [
-    "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
     "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
     "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
@@ -661,11 +664,11 @@
     "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
     "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
-    "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家"
+    "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
+    "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现"
   ],
-  "lastClosingText": "今晚把答案留给明天，把认真思考留下来；这已经是一份很好的收获。",
+  "lastClosingText": "把事实分清，把理由想透，今天的好奇心又向前走了一步。",
   "recentClosingTexts": [
-    "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
     "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
     "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
@@ -694,7 +697,8 @@
     "一个事实一条原理一点思考已经让今天变得很有收获",
     "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
     "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
-    "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获"
+    "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
+    "把事实分清把理由想透今天的好奇心又向前走了一步"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -832,6 +836,9 @@
     "museum-stromatolite-microbial-layers",
     "lunar-rock-samples",
     "kelp-nursery",
-    "surface-mixing"
+    "surface-mixing",
+    "mercury-temperature-swing",
+    "kelp-growth",
+    "tide-vs-current"
   ]
 }
