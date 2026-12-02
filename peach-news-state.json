@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-01T10:11:19.490Z",
-  "lastSentDate": "2026-12-01",
-  "lastReportDate": "2026-12-01",
-  "lastQuestionId": "reserve-thermal-control-20788",
-  "lastQuestion": "探究题（模拟数据）：比较两种隔热材料，准备每组 30 个相同容器，测 4 次温度。材料不同，哪种测试更公平？\nA. 每组使用相同水量但不同起始温度，记录相同时刻的温度\nB. 每组使用不同水量和相同起始温度，记录相同时刻的温度\nC. 每组使用相同水量和起始温度，记录相同时刻的温度",
-  "lastAnswer": "答案：C。水量和起始温度也会影响结果；控制这两个条件，才更能判断材料的作用。",
+  "lastRunAt": "2026-12-02T10:02:01.280Z",
+  "lastSentDate": "2026-12-02",
+  "lastReportDate": "2026-12-02",
+  "lastQuestionId": "reserve-absence-detection-20789",
+  "lastQuestion": "探究题（模拟数据）：夜间相机连续拍摄 31 晚，没有记录到某动物；过去另一地点每 4 晚偶尔能记录到。哪种判断更合理？\nA. 增加不同位置和时段的观察，检查相机能否探测这种动物\nB. 增加原位置同一时段的观察，再按记录推测附近数量\nC. 比较两个地点相同天数的记录，再按出现次数判断范围",
+  "lastAnswer": "答案：A。没有拍到可能因为位置、时间或探测能力，不能把未发现当作不存在；先检查观察方法。",
   "recentQuestionIds": [
-    "advanced-rover-15",
     "advanced-evidence-control-16",
     "news-peach-pigment-light-interaction-1",
     "news-fossil-preservation-missing-evidence-1",
@@ -41,7 +40,8 @@
     "reserve-time-confounding-20785",
     "advanced-bus-exception-12",
     "reserve-sampling-bias-20787",
-    "reserve-thermal-control-20788"
+    "reserve-thermal-control-20788",
+    "reserve-absence-detection-20789"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "reserve-absence-detection",
     "reserve-range-spread",
     "reserve-rectangle-perimeter",
     "concept-exception-arithmetic-rover",
@@ -110,10 +109,10 @@
     "reserve-time-confounding",
     "concept-exception-arithmetic-bus",
     "reserve-sampling-bias",
-    "reserve-thermal-control"
+    "reserve-thermal-control",
+    "reserve-absence-detection"
   ],
   "recentQuestionTags": [
-    "rectangle-perimeter",
     "航天",
     "unit-conversion",
     "interval-count",
@@ -128,7 +127,8 @@
     "time-confounding",
     "数学",
     "sampling-bias",
-    "thermal-control"
+    "thermal-control",
+    "absence-detection"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -246,17 +246,15 @@
     "探究题模拟数据上午测路面温度37摄氏度下午洒水后测得31摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
     "计算题一辆校车每趟最多接11名同学今天早上跑了5趟其中2趟各接8名其他趟都坐满一共接了多少名同学a.52名b.49名c.55名",
     "探究题模拟数据调查290名学生的阅读情况计划访问其中12人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
-    "探究题模拟数据比较两种隔热材料准备每组30个相同容器测4次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c."
+    "探究题模拟数据比较两种隔热材料准备每组30个相同容器测4次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
+    "探究题模拟数据夜间相机连续拍摄31晚没有记录到某动物；过去另一地点每4晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附"
   ],
   "lastEncyclopediaIds": [
-    "science-mercury-temperature-swing",
-    "science-kelp-growth",
-    "science-tide-vs-current"
+    "science-mercury-solar-day",
+    "science-kelp-monitoring",
+    "science-clay-sand-infiltration"
   ],
   "recentEncyclopediaIds": [
-    "museum-binary",
-    "museum-seed-bank",
-    "museum-compass",
     "museum-rainbow",
     "museum-tree-ring",
     "museum-camel-hump",
@@ -388,7 +386,10 @@
     "science-surface-mixing",
     "science-mercury-temperature-swing",
     "science-kelp-growth",
-    "science-tide-vs-current"
+    "science-tide-vs-current",
+    "science-mercury-solar-day",
+    "science-kelp-monitoring",
+    "science-clay-sand-infiltration"
   ],
   "recentEncyclopediaTags": [
     "核物理",
@@ -401,14 +402,14 @@
     "经济",
     "食虫植物",
     "政治制度",
-    "水文",
     "水的物理",
     "地图学",
     "水生昆虫",
     "古生物学",
+    "海洋物理",
     "天文",
     "海洋生态",
-    "海洋物理"
+    "水文"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -632,11 +633,13 @@
     "海面附近的风和波浪会搅拌表层海水使这一层的热量更均匀地分布；深层海水通常更冷",
     "水星缺少能留住热量的厚大气白天可很热到了夜晚表面又会变得非常冷",
     "理想条件下巨藻一天能长几十厘米；这种生长速度需要合适的光照水温和养分",
-    "潮汐主要描述海面随时间升降海流主要描述水的水平运动两者有关但不是同一种变化"
+    "潮汐主要描述海面随时间升降海流主要描述水的水平运动两者有关但不是同一种变化",
+    "水星的一次完整昼夜约等于地球一百七十六天与它缓慢自转和绕日运动共同有关",
+    "科学家会反复调查同一片巨藻林比较生物数量的变化帮助判断生态环境是否改变",
+    "黏土通常比沙土更难让水快速渗入因此相同降雨下不同土壤可能产生不同的地表径流"
   ],
-  "lastIntroText": "🐾🧠🌟 你的每一个认真问题，都可能带来一个意想不到的新发现！",
+  "lastIntroText": "🛸🍬💡 今天也相信自己的思考：你的好奇和坚持都很珍贵！",
   "recentIntroTexts": [
-    "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
     "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
     "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
     "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
@@ -665,11 +668,11 @@
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
     "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
     "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
-    "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现"
+    "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现",
+    "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵"
   ],
-  "lastClosingText": "把事实分清，把理由想透，今天的好奇心又向前走了一步。",
+  "lastClosingText": "愿今天记住的不只是答案，还有找到答案时用过的证据。",
   "recentClosingTexts": [
-    "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
     "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
     "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
     "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
@@ -698,7 +701,8 @@
     "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
     "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
     "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
-    "把事实分清把理由想透今天的好奇心又向前走了一步"
+    "把事实分清把理由想透今天的好奇心又向前走了一步",
+    "愿今天记住的不只是答案还有找到答案时用过的证据"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -839,6 +843,9 @@
     "surface-mixing",
     "mercury-temperature-swing",
     "kelp-growth",
-    "tide-vs-current"
+    "tide-vs-current",
+    "mercury-solar-day",
+    "kelp-monitoring",
+    "clay-sand-infiltration"
   ]
 }
