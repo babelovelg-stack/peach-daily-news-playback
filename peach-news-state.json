@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-03T10:02:07.386Z",
-  "lastSentDate": "2026-12-03",
-  "lastReportDate": "2026-12-03",
-  "lastQuestionId": "reserve-rectangle-perimeter-20790",
-  "lastQuestion": "计算题（模拟数据）：长方形观察区长 36 米、宽 4 米，四周围一圈绳子，不留开口。根据记录一共需要多少米？\nA. 按记录中的条件计算，结果为 144。\nB. 按记录中的条件计算，结果为 80。\nC. 按记录中的条件计算，结果为 40。",
-  "lastAnswer": "答案：B。四边总长是（长＋宽）×2＝（36＋4）×2＝80 米。",
+  "lastRunAt": "2026-12-04T10:01:08.026Z",
+  "lastSentDate": "2026-12-04",
+  "lastReportDate": "2026-12-04",
+  "lastQuestionId": "reserve-range-spread-20791",
+  "lastQuestion": "计算题（模拟数据）：一组测量记录的最大值是 45，最小值是 33。这组记录的最大与最小相差多少？\nA. 按记录中的条件计算，结果为 12。\nB. 按记录中的条件计算，结果为 45。\nC. 按记录中的条件计算，结果为 78。",
+  "lastAnswer": "答案：A。极差用最大值减最小值：45－33＝12。",
   "recentQuestionIds": [
-    "news-peach-pigment-light-interaction-1",
     "news-fossil-preservation-missing-evidence-1",
     "advanced-tree-ring-8",
     "advanced-causal-plant-water-10",
@@ -41,7 +40,8 @@
     "reserve-sampling-bias-20787",
     "reserve-thermal-control-20788",
     "reserve-absence-detection-20789",
-    "reserve-rectangle-perimeter-20790"
+    "reserve-rectangle-perimeter-20790",
+    "reserve-range-spread-20791"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "reserve-range-spread",
     "concept-exception-arithmetic-rover",
     "reserve-unit-conversion",
     "reserve-interval-count",
@@ -110,10 +109,10 @@
     "reserve-sampling-bias",
     "reserve-thermal-control",
     "reserve-absence-detection",
-    "reserve-rectangle-perimeter"
+    "reserve-rectangle-perimeter",
+    "reserve-range-spread"
   ],
   "recentQuestionTags": [
-    "unit-conversion",
     "interval-count",
     "植物",
     "median-order",
@@ -128,7 +127,8 @@
     "sampling-bias",
     "thermal-control",
     "absence-detection",
-    "rectangle-perimeter"
+    "rectangle-perimeter",
+    "range-spread"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -248,17 +248,15 @@
     "探究题模拟数据调查290名学生的阅读情况计划访问其中12人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
     "探究题模拟数据比较两种隔热材料准备每组30个相同容器测4次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
     "探究题模拟数据夜间相机连续拍摄31晚没有记录到某动物；过去另一地点每4晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
-    "计算题模拟数据长方形观察区长36米宽4米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为144b.按记录中的条件计算结果为80c.按记录中的条件计算结果为40"
+    "计算题模拟数据长方形观察区长36米宽4米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为144b.按记录中的条件计算结果为80c.按记录中的条件计算结果为40",
+    "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78"
   ],
   "lastEncyclopediaIds": [
-    "science-mercury-metal-core",
-    "science-mangrove-sediment",
-    "science-surface-tension-insects"
+    "science-mercury-contraction-cliffs",
+    "science-mangrove-temperature",
+    "science-sound-channel"
   ],
   "recentEncyclopediaIds": [
-    "museum-limestone",
-    "museum-bat-echo",
-    "museum-lichen",
     "museum-fog",
     "museum-quartz",
     "museum-frog-skin",
@@ -390,7 +388,10 @@
     "science-clay-sand-infiltration",
     "science-mercury-metal-core",
     "science-mangrove-sediment",
-    "science-surface-tension-insects"
+    "science-surface-tension-insects",
+    "science-mercury-contraction-cliffs",
+    "science-mangrove-temperature",
+    "science-sound-channel"
   ],
   "recentEncyclopediaTags": [
     "核物理",
@@ -406,11 +407,11 @@
     "地图学",
     "水生昆虫",
     "古生物学",
-    "海洋物理",
     "水文",
+    "水的物理",
     "天文",
     "海洋生态",
-    "水的物理"
+    "海洋物理"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -640,11 +641,13 @@
     "黏土通常比沙土更难让水快速渗入因此相同降雨下不同土壤可能产生不同的地表径流",
     "水星内部含有很大的金属核心核心半径约占整个行星半径的百分之八十五",
     "红树林密集根系会减慢潮水流动使水里的细泥沙更容易沉降帮助稳定海岸",
-    "水黾利用水的表面张力和细长疏水的腿把身体重量分散开来帮助自己停在水面上"
+    "水黾利用水的表面张力和细长疏水的腿把身体重量分散开来帮助自己停在水面上",
+    "水星内部冷却收缩时地表会被挤出很长的陡崖留下行星逐渐缩小的痕迹",
+    "红树林主要生活在热带和亚热带海岸因为它们通常无法承受冰冻环境",
+    "海洋不同深度的声速不同声波会发生弯曲某些深度形成的声道能让声音传得很远"
   ],
-  "lastIntroText": "🦋📚🌟 桃子宝贝，今天也带着清醒的小脑袋出发：温柔地看世界，认真地找证据！",
+  "lastIntroText": "🌈🍬🧡 新的一天有新的发现：愿你带着勇气，也带着轻松的笑容！",
   "recentIntroTexts": [
-    "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
     "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
     "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由",
     "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
@@ -673,11 +676,11 @@
     "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
     "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现",
     "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
-    "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据"
+    "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
+    "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容"
   ],
-  "lastClosingText": "世界不会一次讲完它的故事，你已经学会用知识继续往下读。",
+  "lastClosingText": "今天先把一个事实想明白，比匆忙记住许多结论更有力量。",
   "recentClosingTexts": [
-    "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
     "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
     "把问题留给今晚把核对留给明天；会等待证据也是一种本领",
     "世界很大可靠的理解从一条事实和一次认真比较开始",
@@ -706,7 +709,8 @@
     "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
     "把事实分清把理由想透今天的好奇心又向前走了一步",
     "愿今天记住的不只是答案还有找到答案时用过的证据",
-    "世界不会一次讲完它的故事你已经学会用知识继续往下读"
+    "世界不会一次讲完它的故事你已经学会用知识继续往下读",
+    "今天先把一个事实想明白比匆忙记住许多结论更有力量"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -853,6 +857,9 @@
     "clay-sand-infiltration",
     "mercury-metal-core",
     "mangrove-sediment",
-    "surface-tension-insects"
+    "surface-tension-insects",
+    "mercury-contraction-cliffs",
+    "mangrove-temperature",
+    "sound-channel"
   ]
 }
