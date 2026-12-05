@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-04T10:01:08.026Z",
-  "lastSentDate": "2026-12-04",
-  "lastReportDate": "2026-12-04",
-  "lastQuestionId": "reserve-range-spread-20791",
-  "lastQuestion": "计算题（模拟数据）：一组测量记录的最大值是 45，最小值是 33。这组记录的最大与最小相差多少？\nA. 按记录中的条件计算，结果为 12。\nB. 按记录中的条件计算，结果为 45。\nC. 按记录中的条件计算，结果为 78。",
-  "lastAnswer": "答案：A。极差用最大值减最小值：45－33＝12。",
+  "lastRunAt": "2026-12-05T10:01:52.688Z",
+  "lastSentDate": "2026-12-05",
+  "lastReportDate": "2026-12-05",
+  "lastQuestionId": "advanced-rover-1",
+  "lastQuestion": "计算题：一辆月球车计划每分钟前进 5 米，连续行驶 7 分钟。实际前 2 分钟为了绕开石块，每分钟只走 4 米；其余时间按原速度行驶。它一共前进多少米？\nA. 33 米\nB. 35 米\nC. 28 米",
+  "lastAnswer": "答案：A。前 2 分钟走 2×4=8 米，其余 5 分钟走 5×5=25 米，一共 33 米。",
   "recentQuestionIds": [
-    "news-fossil-preservation-missing-evidence-1",
     "advanced-tree-ring-8",
     "advanced-causal-plant-water-10",
     "advanced-causal-classroom-heat-14",
@@ -41,7 +40,8 @@
     "reserve-thermal-control-20788",
     "reserve-absence-detection-20789",
     "reserve-rectangle-perimeter-20790",
-    "reserve-range-spread-20791"
+    "reserve-range-spread-20791",
+    "advanced-rover-1"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "concept-exception-arithmetic-rover",
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
@@ -110,10 +109,10 @@
     "reserve-thermal-control",
     "reserve-absence-detection",
     "reserve-rectangle-perimeter",
-    "reserve-range-spread"
+    "reserve-range-spread",
+    "concept-exception-arithmetic-rover"
   ],
   "recentQuestionTags": [
-    "interval-count",
     "植物",
     "median-order",
     "科学",
@@ -128,7 +127,8 @@
     "thermal-control",
     "absence-detection",
     "rectangle-perimeter",
-    "range-spread"
+    "range-spread",
+    "航天"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -249,17 +249,15 @@
     "探究题模拟数据比较两种隔热材料准备每组30个相同容器测4次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
     "探究题模拟数据夜间相机连续拍摄31晚没有记录到某动物；过去另一地点每4晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
     "计算题模拟数据长方形观察区长36米宽4米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为144b.按记录中的条件计算结果为80c.按记录中的条件计算结果为40",
-    "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78"
+    "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78",
+    "计算题一辆月球车计划每分钟前进5米连续行驶7分钟实际前2分钟为了绕开石块每分钟只走4米；其余时间按原速度行驶它一共前进多少米a.33米b.35米c.28米"
   ],
   "lastEncyclopediaIds": [
-    "science-mercury-contraction-cliffs",
-    "science-mangrove-temperature",
-    "science-sound-channel"
+    "science-mercury-crater-rays",
+    "science-rapid-cooling-texture",
+    "science-saturated-soil-runoff"
   ],
   "recentEncyclopediaIds": [
-    "museum-fog",
-    "museum-quartz",
-    "museum-frog-skin",
     "museum-bird-bones",
     "museum-young-sunflower",
     "museum-water-clock",
@@ -391,10 +389,12 @@
     "science-surface-tension-insects",
     "science-mercury-contraction-cliffs",
     "science-mangrove-temperature",
-    "science-sound-channel"
+    "science-sound-channel",
+    "science-mercury-crater-rays",
+    "science-rapid-cooling-texture",
+    "science-saturated-soil-runoff"
   ],
   "recentEncyclopediaTags": [
-    "核物理",
     "银河系",
     "航海史",
     "鸣声",
@@ -407,11 +407,12 @@
     "地图学",
     "水生昆虫",
     "古生物学",
-    "水文",
     "水的物理",
-    "天文",
     "海洋生态",
-    "海洋物理"
+    "海洋物理",
+    "天文",
+    "岩石",
+    "水文"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -644,11 +645,13 @@
     "水黾利用水的表面张力和细长疏水的腿把身体重量分散开来帮助自己停在水面上",
     "水星内部冷却收缩时地表会被挤出很长的陡崖留下行星逐渐缩小的痕迹",
     "红树林主要生活在热带和亚热带海岸因为它们通常无法承受冰冻环境",
-    "海洋不同深度的声速不同声波会发生弯曲某些深度形成的声道能让声音传得很远"
+    "海洋不同深度的声速不同声波会发生弯曲某些深度形成的声道能让声音传得很远",
+    "天体撞击水星时碎岩会被抛到坑外再落下形成从撞击坑向外伸展的亮纹",
+    "熔岩在地表较快冷却晶体来不及长大因此岩石常有细小颗粒甚至形成玻璃状结构",
+    "已经饱含水分的土壤难以再接纳很多雨水后续降雨就会更容易沿地表流走"
   ],
-  "lastIntroText": "🌈🍬🧡 新的一天有新的发现：愿你带着勇气，也带着轻松的笑容！",
+  "lastIntroText": "🍭🌟🦄 不懂并不可怕，愿意继续好奇的你，已经很了不起啦！",
   "recentIntroTexts": [
-    "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
     "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由",
     "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
     "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步",
@@ -677,11 +680,11 @@
     "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现",
     "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
-    "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容"
+    "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
+    "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦"
   ],
-  "lastClosingText": "今天先把一个事实想明白，比匆忙记住许多结论更有力量。",
+  "lastClosingText": "真正的探索不怕暂时答错，它会把每一步理由都认真放在桌面上。",
   "recentClosingTexts": [
-    "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
     "把问题留给今晚把核对留给明天；会等待证据也是一种本领",
     "世界很大可靠的理解从一条事实和一次认真比较开始",
     "今天的新发现先放进记忆里明天我们再用答案检验一次推理",
@@ -710,7 +713,8 @@
     "把事实分清把理由想透今天的好奇心又向前走了一步",
     "愿今天记住的不只是答案还有找到答案时用过的证据",
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
-    "今天先把一个事实想明白比匆忙记住许多结论更有力量"
+    "今天先把一个事实想明白比匆忙记住许多结论更有力量",
+    "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -860,6 +864,9 @@
     "surface-tension-insects",
     "mercury-contraction-cliffs",
     "mangrove-temperature",
-    "sound-channel"
+    "sound-channel",
+    "mercury-crater-rays",
+    "rapid-cooling-texture",
+    "saturated-soil-runoff"
   ]
 }
