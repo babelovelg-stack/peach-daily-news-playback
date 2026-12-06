@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-05T10:01:52.688Z",
-  "lastSentDate": "2026-12-05",
-  "lastReportDate": "2026-12-05",
-  "lastQuestionId": "advanced-rover-1",
-  "lastQuestion": "计算题：一辆月球车计划每分钟前进 5 米，连续行驶 7 分钟。实际前 2 分钟为了绕开石块，每分钟只走 4 米；其余时间按原速度行驶。它一共前进多少米？\nA. 33 米\nB. 35 米\nC. 28 米",
-  "lastAnswer": "答案：A。前 2 分钟走 2×4=8 米，其余 5 分钟走 5×5=25 米，一共 33 米。",
+  "lastRunAt": "2026-12-06T10:01:13.732Z",
+  "lastSentDate": "2026-12-06",
+  "lastReportDate": "2026-12-06",
+  "lastQuestionId": "reserve-ceiling-capacity-20793",
+  "lastQuestion": "计算题（模拟数据）：每盒最多装 5 个标本，现有 31 个，必须装完。根据数量记录，最少需要多少盒？\nA. 按记录中的条件计算，结果为 8。\nB. 按记录中的条件计算，结果为 7。\nC. 按记录中的条件计算，结果为 6。",
+  "lastAnswer": "答案：B。6 盒能装 30 个，剩下 1 个仍需一整盒，因此要 7 盒。",
   "recentQuestionIds": [
-    "advanced-tree-ring-8",
     "advanced-causal-plant-water-10",
     "advanced-causal-classroom-heat-14",
     "news-bird-census-distinct-individuals-1",
@@ -41,7 +40,8 @@
     "reserve-absence-detection-20789",
     "reserve-rectangle-perimeter-20790",
     "reserve-range-spread-20791",
-    "advanced-rover-1"
+    "advanced-rover-1",
+    "reserve-ceiling-capacity-20793"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -110,10 +110,10 @@
     "reserve-absence-detection",
     "reserve-rectangle-perimeter",
     "reserve-range-spread",
-    "concept-exception-arithmetic-rover"
+    "concept-exception-arithmetic-rover",
+    "reserve-ceiling-capacity"
   ],
   "recentQuestionTags": [
-    "植物",
     "median-order",
     "科学",
     "arithmetic-mean",
@@ -128,7 +128,8 @@
     "absence-detection",
     "rectangle-perimeter",
     "range-spread",
-    "航天"
+    "航天",
+    "ceiling-capacity"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -250,17 +251,15 @@
     "探究题模拟数据夜间相机连续拍摄31晚没有记录到某动物；过去另一地点每4晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
     "计算题模拟数据长方形观察区长36米宽4米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为144b.按记录中的条件计算结果为80c.按记录中的条件计算结果为40",
     "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78",
-    "计算题一辆月球车计划每分钟前进5米连续行驶7分钟实际前2分钟为了绕开石块每分钟只走4米；其余时间按原速度行驶它一共前进多少米a.33米b.35米c.28米"
+    "计算题一辆月球车计划每分钟前进5米连续行驶7分钟实际前2分钟为了绕开石块每分钟只走4米；其余时间按原速度行驶它一共前进多少米a.33米b.35米c.28米",
+    "计算题模拟数据每盒最多装5个标本现有31个必须装完根据数量记录最少需要多少盒a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为6"
   ],
   "lastEncyclopediaIds": [
-    "science-mercury-crater-rays",
-    "science-rapid-cooling-texture",
-    "science-saturated-soil-runoff"
+    "science-mercury-orbit-eccentric",
+    "science-surface-tension-bubbles",
+    "science-hypocenter-epicenter"
   ],
   "recentEncyclopediaIds": [
-    "museum-bird-bones",
-    "museum-young-sunflower",
-    "museum-water-clock",
     "museum-bronze",
     "museum-gecko-feet",
     "museum-granite",
@@ -392,10 +391,12 @@
     "science-sound-channel",
     "science-mercury-crater-rays",
     "science-rapid-cooling-texture",
-    "science-saturated-soil-runoff"
+    "science-saturated-soil-runoff",
+    "science-mercury-orbit-eccentric",
+    "science-surface-tension-bubbles",
+    "science-hypocenter-epicenter"
   ],
   "recentEncyclopediaTags": [
-    "银河系",
     "航海史",
     "鸣声",
     "地震学",
@@ -407,12 +408,13 @@
     "地图学",
     "水生昆虫",
     "古生物学",
-    "水的物理",
     "海洋生态",
     "海洋物理",
-    "天文",
     "岩石",
-    "水文"
+    "水文",
+    "天文",
+    "水的物理",
+    "地震"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -648,11 +650,13 @@
     "海洋不同深度的声速不同声波会发生弯曲某些深度形成的声道能让声音传得很远",
     "天体撞击水星时碎岩会被抛到坑外再落下形成从撞击坑向外伸展的亮纹",
     "熔岩在地表较快冷却晶体来不及长大因此岩石常有细小颗粒甚至形成玻璃状结构",
-    "已经饱含水分的土壤难以再接纳很多雨水后续降雨就会更容易沿地表流走"
+    "已经饱含水分的土壤难以再接纳很多雨水后续降雨就会更容易沿地表流走",
+    "水星轨道不是正圆所以它绕太阳运行时与太阳之间的距离会发生明显变化",
+    "表面张力会让液膜尽量收缩因此自由悬浮的小气泡通常趋向圆球形而不是方块形",
+    "地震最先发生的地下位置叫震源它正上方的地表位置叫震中两者不是同一个点"
   ],
-  "lastIntroText": "🍭🌟🦄 不懂并不可怕，愿意继续好奇的你，已经很了不起啦！",
+  "lastIntroText": "🍀🔭⭐ 愿你看见身边的小美好，也看见远方的大世界！",
   "recentIntroTexts": [
-    "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由",
     "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
     "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步",
     "🧭🌿📊今天一起把数字背后的故事看清楚会比较会追问的你正在长出可靠的判断力",
@@ -681,11 +685,11 @@
     "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
-    "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦"
+    "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
+    "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界"
   ],
-  "lastClosingText": "真正的探索不怕暂时答错，它会把每一步理由都认真放在桌面上。",
+  "lastClosingText": "愿你读完新闻后，既记得发生了什么，也明白证据为什么重要。",
   "recentClosingTexts": [
-    "把问题留给今晚把核对留给明天；会等待证据也是一种本领",
     "世界很大可靠的理解从一条事实和一次认真比较开始",
     "今天的新发现先放进记忆里明天我们再用答案检验一次推理",
     "世界不会只给一种线索愿你学会把数字规则和人的生活连起来看",
@@ -714,7 +718,8 @@
     "愿今天记住的不只是答案还有找到答案时用过的证据",
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
-    "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上"
+    "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
+    "愿你读完新闻后既记得发生了什么也明白证据为什么重要"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -867,6 +872,9 @@
     "sound-channel",
     "mercury-crater-rays",
     "rapid-cooling-texture",
-    "saturated-soil-runoff"
+    "saturated-soil-runoff",
+    "mercury-orbit-eccentric",
+    "surface-tension-bubbles",
+    "hypocenter-epicenter"
   ]
 }
