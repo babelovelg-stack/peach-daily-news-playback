@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-06T10:01:13.732Z",
-  "lastSentDate": "2026-12-06",
-  "lastReportDate": "2026-12-06",
-  "lastQuestionId": "reserve-ceiling-capacity-20793",
-  "lastQuestion": "计算题（模拟数据）：每盒最多装 5 个标本，现有 31 个，必须装完。根据数量记录，最少需要多少盒？\nA. 按记录中的条件计算，结果为 8。\nB. 按记录中的条件计算，结果为 7。\nC. 按记录中的条件计算，结果为 6。",
-  "lastAnswer": "答案：B。6 盒能装 30 个，剩下 1 个仍需一整盒，因此要 7 盒。",
+  "lastRunAt": "2026-12-07T10:01:56.810Z",
+  "lastSentDate": "2026-12-07",
+  "lastReportDate": "2026-12-07",
+  "lastQuestionId": "reserve-unit-conversion-20794",
+  "lastQuestion": "计算题（模拟数据）：两段绳子的测量记录分别是 7 米和 5 厘米，接起来没有重叠，一共是多少厘米？\nA. 按记录中的条件计算，结果为 705。\nB. 按记录中的条件计算，结果为 12。\nC. 按记录中的条件计算，结果为 75。",
+  "lastAnswer": "答案：A。先统一单位：7 米＝700 厘米，再加 5 厘米得到 705 厘米。",
   "recentQuestionIds": [
-    "advanced-causal-plant-water-10",
     "advanced-causal-classroom-heat-14",
     "news-bird-census-distinct-individuals-1",
     "advanced-causal-electricity-16",
@@ -41,7 +40,8 @@
     "reserve-rectangle-perimeter-20790",
     "reserve-range-spread-20791",
     "advanced-rover-1",
-    "reserve-ceiling-capacity-20793"
+    "reserve-ceiling-capacity-20793",
+    "reserve-unit-conversion-20794"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
     "reserve-median-order",
@@ -111,10 +110,10 @@
     "reserve-rectangle-perimeter",
     "reserve-range-spread",
     "concept-exception-arithmetic-rover",
-    "reserve-ceiling-capacity"
+    "reserve-ceiling-capacity",
+    "reserve-unit-conversion"
   ],
   "recentQuestionTags": [
-    "median-order",
     "科学",
     "arithmetic-mean",
     "repeatability",
@@ -129,7 +128,8 @@
     "rectangle-perimeter",
     "range-spread",
     "航天",
-    "ceiling-capacity"
+    "ceiling-capacity",
+    "unit-conversion"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -252,17 +252,15 @@
     "计算题模拟数据长方形观察区长36米宽4米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为144b.按记录中的条件计算结果为80c.按记录中的条件计算结果为40",
     "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78",
     "计算题一辆月球车计划每分钟前进5米连续行驶7分钟实际前2分钟为了绕开石块每分钟只走4米；其余时间按原速度行驶它一共前进多少米a.33米b.35米c.28米",
-    "计算题模拟数据每盒最多装5个标本现有31个必须装完根据数量记录最少需要多少盒a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为6"
+    "计算题模拟数据每盒最多装5个标本现有31个必须装完根据数量记录最少需要多少盒a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为6",
+    "计算题模拟数据两段绳子的测量记录分别是7米和5厘米接起来没有重叠一共是多少厘米a.按记录中的条件计算结果为705b.按记录中的条件计算结果为12c.按记录中的条件计算结果为75"
   ],
   "lastEncyclopediaIds": [
-    "science-mercury-orbit-eccentric",
-    "science-surface-tension-bubbles",
-    "science-hypocenter-epicenter"
+    "science-venus-greenhouse",
+    "science-sediment-cementation",
+    "science-shield-volcano"
   ],
   "recentEncyclopediaIds": [
-    "museum-bronze",
-    "museum-gecko-feet",
-    "museum-granite",
     "museum-magnet",
     "museum-pumice",
     "museum-moon-air",
@@ -394,10 +392,12 @@
     "science-saturated-soil-runoff",
     "science-mercury-orbit-eccentric",
     "science-surface-tension-bubbles",
-    "science-hypocenter-epicenter"
+    "science-hypocenter-epicenter",
+    "science-venus-greenhouse",
+    "science-sediment-cementation",
+    "science-shield-volcano"
   ],
   "recentEncyclopediaTags": [
-    "航海史",
     "鸣声",
     "地震学",
     "甲骨文",
@@ -410,11 +410,12 @@
     "古生物学",
     "海洋生态",
     "海洋物理",
-    "岩石",
     "水文",
-    "天文",
     "水的物理",
-    "地震"
+    "地震",
+    "天文",
+    "岩石",
+    "火山"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -653,11 +654,13 @@
     "已经饱含水分的土壤难以再接纳很多雨水后续降雨就会更容易沿地表流走",
     "水星轨道不是正圆所以它绕太阳运行时与太阳之间的距离会发生明显变化",
     "表面张力会让液膜尽量收缩因此自由悬浮的小气泡通常趋向圆球形而不是方块形",
-    "地震最先发生的地下位置叫震源它正上方的地表位置叫震中两者不是同一个点"
+    "地震最先发生的地下位置叫震源它正上方的地表位置叫震中两者不是同一个点",
+    "金星厚厚的大气能留住大量热量使它虽然不是最靠近太阳的行星却成为最热的行星",
+    "河流搬运的碎屑沉积后被埋深时会逐渐压紧胶结松散的沉积物便可能变成沉积岩",
+    "比较流动的熔岩能铺展到远处多次叠加后常形成坡度平缓外形宽阔的盾状火山"
   ],
-  "lastIntroText": "🍀🔭⭐ 愿你看见身边的小美好，也看见远方的大世界！",
+  "lastIntroText": "📮🧪🌈 不急着一下子知道所有答案，成长本来就是一步一步的！",
   "recentIntroTexts": [
-    "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
     "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步",
     "🧭🌿📊今天一起把数字背后的故事看清楚会比较会追问的你正在长出可靠的判断力",
     "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
@@ -686,11 +689,11 @@
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
-    "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界"
+    "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
+    "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的"
   ],
-  "lastClosingText": "愿你读完新闻后，既记得发生了什么，也明白证据为什么重要。",
+  "lastClosingText": "今天学到的三个新知识，也许会在未来某次观察中突然连成答案。",
   "recentClosingTexts": [
-    "世界很大可靠的理解从一条事实和一次认真比较开始",
     "今天的新发现先放进记忆里明天我们再用答案检验一次推理",
     "世界不会只给一种线索愿你学会把数字规则和人的生活连起来看",
     "把今天核对过的证据装进口袋明天再用新的问题打开它",
@@ -719,7 +722,8 @@
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
-    "愿你读完新闻后既记得发生了什么也明白证据为什么重要"
+    "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
+    "今天学到的三个新知识也许会在未来某次观察中突然连成答案"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -875,6 +879,9 @@
     "saturated-soil-runoff",
     "mercury-orbit-eccentric",
     "surface-tension-bubbles",
-    "hypocenter-epicenter"
+    "hypocenter-epicenter",
+    "venus-greenhouse",
+    "sediment-cementation",
+    "shield-volcano"
   ]
 }
