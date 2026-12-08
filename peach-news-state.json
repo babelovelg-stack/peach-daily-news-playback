@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-07T10:01:56.810Z",
-  "lastSentDate": "2026-12-07",
-  "lastReportDate": "2026-12-07",
-  "lastQuestionId": "reserve-unit-conversion-20794",
-  "lastQuestion": "计算题（模拟数据）：两段绳子的测量记录分别是 7 米和 5 厘米，接起来没有重叠，一共是多少厘米？\nA. 按记录中的条件计算，结果为 705。\nB. 按记录中的条件计算，结果为 12。\nC. 按记录中的条件计算，结果为 75。",
-  "lastAnswer": "答案：A。先统一单位：7 米＝700 厘米，再加 5 厘米得到 705 厘米。",
+  "lastRunAt": "2026-12-08T10:11:13.650Z",
+  "lastSentDate": "2026-12-08",
+  "lastReportDate": "2026-12-08",
+  "lastQuestionId": "reserve-interval-count-20795",
+  "lastQuestion": "计算题（模拟数据）：仪器从第 0 分钟开始记录，以后每隔 5 分钟记录一次，到第 40 分钟也记录。实际一共记录多少次？\nA. 按记录中的条件计算，结果为 8。\nB. 按记录中的条件计算，结果为 7。\nC. 按记录中的条件计算，结果为 9。",
+  "lastAnswer": "答案：C。40÷5＝8 个间隔，但起点也记录，所以共有 9 次。",
   "recentQuestionIds": [
-    "advanced-causal-classroom-heat-14",
     "news-bird-census-distinct-individuals-1",
     "advanced-causal-electricity-16",
     "advanced-bus-exception-5",
@@ -41,7 +40,8 @@
     "reserve-range-spread-20791",
     "advanced-rover-1",
     "reserve-ceiling-capacity-20793",
-    "reserve-unit-conversion-20794"
+    "reserve-unit-conversion-20794",
+    "reserve-interval-count-20795"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -93,7 +93,6 @@
     "news-bird-census-distinct-individuals-1",
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
-    "reserve-interval-count",
     "concept-tree-ring-climate",
     "reserve-median-order",
     "concept-control-variable-evaporation",
@@ -111,10 +110,10 @@
     "reserve-range-spread",
     "concept-exception-arithmetic-rover",
     "reserve-ceiling-capacity",
-    "reserve-unit-conversion"
+    "reserve-unit-conversion",
+    "reserve-interval-count"
   ],
   "recentQuestionTags": [
-    "科学",
     "arithmetic-mean",
     "repeatability",
     "necessary-condition",
@@ -129,7 +128,8 @@
     "range-spread",
     "航天",
     "ceiling-capacity",
-    "unit-conversion"
+    "unit-conversion",
+    "interval-count"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -253,17 +253,15 @@
     "计算题模拟数据一组测量记录的最大值是45最小值是33这组记录的最大与最小相差多少a.按记录中的条件计算结果为12b.按记录中的条件计算结果为45c.按记录中的条件计算结果为78",
     "计算题一辆月球车计划每分钟前进5米连续行驶7分钟实际前2分钟为了绕开石块每分钟只走4米；其余时间按原速度行驶它一共前进多少米a.33米b.35米c.28米",
     "计算题模拟数据每盒最多装5个标本现有31个必须装完根据数量记录最少需要多少盒a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为6",
-    "计算题模拟数据两段绳子的测量记录分别是7米和5厘米接起来没有重叠一共是多少厘米a.按记录中的条件计算结果为705b.按记录中的条件计算结果为12c.按记录中的条件计算结果为75"
+    "计算题模拟数据两段绳子的测量记录分别是7米和5厘米接起来没有重叠一共是多少厘米a.按记录中的条件计算结果为705b.按记录中的条件计算结果为12c.按记录中的条件计算结果为75",
+    "计算题模拟数据仪器从第0分钟开始记录以后每隔5分钟记录一次到第40分钟也记录实际一共记录多少次a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为9"
   ],
   "lastEncyclopediaIds": [
-    "science-venus-greenhouse",
-    "science-sediment-cementation",
-    "science-shield-volcano"
+    "museum-armillary-sphere-rings",
+    "museum-chain-mail-rings",
+    "museum-sea-ice-brine-channels"
   ],
   "recentEncyclopediaIds": [
-    "museum-magnet",
-    "museum-pumice",
-    "museum-moon-air",
     "museum-banana-herb",
     "museum-platypus",
     "museum-river-delta",
@@ -395,12 +393,12 @@
     "science-hypocenter-epicenter",
     "science-venus-greenhouse",
     "science-sediment-cementation",
-    "science-shield-volcano"
+    "science-shield-volcano",
+    "museum-armillary-sphere-rings",
+    "museum-chain-mail-rings",
+    "museum-sea-ice-brine-channels"
   ],
   "recentEncyclopediaTags": [
-    "鸣声",
-    "地震学",
-    "甲骨文",
     "气象",
     "经济",
     "食虫植物",
@@ -415,7 +413,10 @@
     "地震",
     "天文",
     "岩石",
-    "火山"
+    "火山",
+    "天文仪器",
+    "古代盔甲",
+    "海冰"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -478,9 +479,6 @@
     "火山灰和碎石遇到暴雨或融雪可能沿山谷形成高速火山泥流它能出现在喷发减弱以后所以火山监测还要继续观察降雨和河道",
     "埃及蓝被认为是人类最早制成的合成颜料它由石英砂石灰含铜材料和碱混合加热形成蓝色块再磨成粉用来绘画",
     "海洋科考常用ctd采水器测量电导率温度和深度电导率可以换算海水盐度仪器架上的采水瓶能在指定深度合上把那一层海水带回船上化验",
-    "浑仪不是普通地球仪它用一圈圈可以转动的环表示天赤道黄道等天空坐标古代天文学家转动并瞄准这些环测量太阳月亮和恒星的位置编制历法与星表",
-    "锁子甲由许多互相套连的金属环组成环与环能分散刀刃的切割力量还允许身体弯曲它对撞击的缓冲较弱所以历史上的穿戴者常在里面加一层厚实的衬衣或软甲",
-    "海水结冰时大部分盐分会被挤回没有冻结的海水少量高盐卤水会留在海冰的细小通道中一些耐寒微生物能住在这些通道里卤水也会影响海冰的强度和融化过程",
     "飞机上的黑匣子通常涂成醒目的橙色方便事故后寻找它的坚固外壳能承受强烈撞击高温和水压内部会保存飞行数据或驾驶舱声音",
     "洪泛平原是河流在洪水期可能漫到的低平土地没有被过度占用时它能暂时容纳一部分洪水降低下游洪峰还会留下细泥和养分",
     "日偏食时树叶缝隙会像许多小孔成像装置把太阳投影成一地弯弯的亮斑亮斑的形状来自被月球遮住的太阳不是树叶本身的形状",
@@ -657,11 +655,13 @@
     "地震最先发生的地下位置叫震源它正上方的地表位置叫震中两者不是同一个点",
     "金星厚厚的大气能留住大量热量使它虽然不是最靠近太阳的行星却成为最热的行星",
     "河流搬运的碎屑沉积后被埋深时会逐渐压紧胶结松散的沉积物便可能变成沉积岩",
-    "比较流动的熔岩能铺展到远处多次叠加后常形成坡度平缓外形宽阔的盾状火山"
+    "比较流动的熔岩能铺展到远处多次叠加后常形成坡度平缓外形宽阔的盾状火山",
+    "浑仪不是普通地球仪它用一圈圈可以转动的环表示天赤道黄道等天空坐标古代天文学家转动并瞄准这些环测量太阳月亮和恒星的位置编制历法与星表",
+    "锁子甲由许多互相套连的金属环组成环与环能分散刀刃的切割力量还允许身体弯曲它对撞击的缓冲较弱所以历史上的穿戴者常在里面加一层厚实的衬衣或软甲",
+    "海水结冰时大部分盐分会被挤回没有冻结的海水少量高盐卤水会留在海冰的细小通道中一些耐寒微生物能住在这些通道里卤水也会影响海冰的强度和融化过程"
   ],
-  "lastIntroText": "📮🧪🌈 不急着一下子知道所有答案，成长本来就是一步一步的！",
+  "lastIntroText": "🍑🔬☀️ 新知识正在敲门：愿你既敢大胆猜想，也愿耐心核对每一个理由！",
   "recentIntroTexts": [
-    "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步",
     "🧭🌿📊今天一起把数字背后的故事看清楚会比较会追问的你正在长出可靠的判断力",
     "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
     "🌞✈️👓今天跟着月影飞机和新科技去发现变化把现象看清把理由想明白你的思考正在发光",
@@ -690,11 +690,11 @@
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
     "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
-    "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的"
+    "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
+    "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由"
   ],
-  "lastClosingText": "今天学到的三个新知识，也许会在未来某次观察中突然连成答案。",
+  "lastClosingText": "把问题留给今晚，把核对留给明天；会等待证据也是一种本领。",
   "recentClosingTexts": [
-    "今天的新发现先放进记忆里明天我们再用答案检验一次推理",
     "世界不会只给一种线索愿你学会把数字规则和人的生活连起来看",
     "把今天核对过的证据装进口袋明天再用新的问题打开它",
     "今天的线索来自地图浮冰和地震波；愿你记住可靠的答案总能说清数据从哪里来",
@@ -723,13 +723,15 @@
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
     "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
-    "今天学到的三个新知识也许会在未来某次观察中突然连成答案"
+    "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
+    "把问题留给今晚把核对留给明天；会等待证据也是一种本领"
   ],
-  "lastNewsTitles": [],
+  "lastNewsTitles": [
+    "第 1 条小情报：以人工智能帮助人才培养——对外汉语教育学院举办专题学习",
+    "第 2 条小情报：君诚国际学校李程：锚定AI时代，以多元课程托举面向未来的学习者",
+    "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行"
+  ],
   "recentNewsTitles": [
-    "第 1 条小情报：城市加强排水防涝准备",
-    "第 2 条小情报：AI相关专业密集“上新”，职业教育迎来哪些“变量”？",
-    "第 1 条小情报：智神星一号首次飞行进入预定轨道，回收还要分步验证",
     "第 2 条小情报：重庆要给每个溶洞发一个数字“身份证”",
     "第 1 条小情报：高光谱相机把“认材料”的计算装进便携设备",
     "第 2 条小情报：新材料在海水里更会“挑”铀，但离大规模使用还有路",
@@ -786,9 +788,12 @@
     "第 1 条小情报：教育部学校思想政治工作简报专题报道吉林大学统战工作经验做法",
     "第 1 条小情报：“十五五”时期我国将全面提升粮食安全保障能力",
     "第 1 条小情报：长征六号丙遥三运载火箭发射成功，银河航天两颗智能SAR卫星入轨",
-    "第 2 条小情报：地下实验室模拟宇宙里的极端环境"
+    "第 2 条小情报：地下实验室模拟宇宙里的极端环境",
+    "第 1 条小情报：以人工智能帮助人才培养——对外汉语教育学院举办专题学习",
+    "第 2 条小情报：君诚国际学校李程：锚定AI时代，以多元课程托举面向未来的学习者",
+    "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行"
   ],
-  "lastContentMode": "science",
+  "lastContentMode": "news",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -882,6 +887,9 @@
     "hypocenter-epicenter",
     "venus-greenhouse",
     "sediment-cementation",
-    "shield-volcano"
+    "shield-volcano",
+    "museum-armillary-sphere-rings",
+    "museum-chain-mail-rings",
+    "museum-sea-ice-brine-channels"
   ]
 }
