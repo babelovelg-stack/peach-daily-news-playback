@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-09T10:11:49.821Z",
-  "lastSentDate": "2026-12-09",
-  "lastReportDate": "2026-12-09",
-  "lastQuestionId": "advanced-tree-ring-5",
-  "lastQuestion": "资料题：一棵树的甲年年轮宽约 4 毫米，乙年宽约 8 毫米。研究小组想判断差异是否主要和当地两年的天气有关。哪种取样方法最能减少其他因素的干扰？\nA. 在同一地区选 30 棵同种树，对齐甲、乙两年的年轮，再核对两年的温度、降雨和病虫记录\nB. 在同一地区选 30 棵不同树种，对齐甲、乙两年的年轮，再核对两年的温度、降雨和病虫记录\nC. 在不同地区选 30 棵同种树，对齐甲、乙两年的年轮，再核对各地两年的温度、降雨和病虫记录",
-  "lastAnswer": "答案：A。同一地区、同一树种能尽量控制地点和树种差异；观察多棵树可以减少单棵树的偶然情况；再把年轮与同一年的温度、降雨和病虫记录对照，才更容易判断天气的影响。B 混入树种差异，C 混入地区差异。",
+  "lastRunAt": "2026-12-10T10:01:17.770Z",
+  "lastSentDate": "2026-12-10",
+  "lastReportDate": "2026-12-10",
+  "lastQuestionId": "advanced-experiment-6",
+  "lastQuestion": "探究题：小明想研究晒太阳会不会让水蒸发得更快。甲杯 100 毫升水，放在太阳下，3 小时少了 30 毫升；乙杯 80 毫升水，放在阴凉处，3 小时少了 20 毫升。要重新做得更公平，最应该怎么改？\nA. 多放几个杯子一起测，但太阳下的杯子仍装更多水\nB. 两个相同杯子装一样多的水，只保留太阳下和阴凉处不同\nC. 把观察时间从 3 小时延长到 6 小时，但两杯开始水量仍不同",
+  "lastAnswer": "答案：B。要比较阳光的影响，杯子和开始水量要尽量一样，主要只改变放太阳下还是阴凉处。延长观察时间或增加杯子数量，如果开始水量仍不同，还是没有解决关键问题。",
   "recentQuestionIds": [
-    "advanced-causal-electricity-16",
     "advanced-bus-exception-5",
     "advanced-delivery-exception-9",
     "reserve-repeatability-20752",
@@ -41,7 +40,8 @@
     "reserve-ceiling-capacity-20793",
     "reserve-unit-conversion-20794",
     "reserve-interval-count-20795",
-    "advanced-tree-ring-5"
+    "advanced-tree-ring-5",
+    "advanced-experiment-6"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -94,7 +94,6 @@
     "concept-causal-evidence-electricity",
     "concept-exception-arithmetic-delivery",
     "reserve-median-order",
-    "concept-control-variable-evaporation",
     "reserve-arithmetic-mean",
     "reserve-repeatability",
     "reserve-necessary-condition",
@@ -111,10 +110,10 @@
     "reserve-ceiling-capacity",
     "reserve-unit-conversion",
     "reserve-interval-count",
-    "concept-tree-ring-climate"
+    "concept-tree-ring-climate",
+    "concept-control-variable-evaporation"
   ],
   "recentQuestionTags": [
-    "repeatability",
     "necessary-condition",
     "counterexample",
     "zero-offset",
@@ -129,7 +128,8 @@
     "ceiling-capacity",
     "unit-conversion",
     "interval-count",
-    "植物"
+    "植物",
+    "科学"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -255,17 +255,15 @@
     "计算题模拟数据每盒最多装5个标本现有31个必须装完根据数量记录最少需要多少盒a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为6",
     "计算题模拟数据两段绳子的测量记录分别是7米和5厘米接起来没有重叠一共是多少厘米a.按记录中的条件计算结果为705b.按记录中的条件计算结果为12c.按记录中的条件计算结果为75",
     "计算题模拟数据仪器从第0分钟开始记录以后每隔5分钟记录一次到第40分钟也记录实际一共记录多少次a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为9",
-    "资料题一棵树的甲年年轮宽约4毫米乙年宽约8毫米研究小组想判断差异是否主要和当地两年的天气有关哪种取样方法最能减少其他因素的干扰a.在同一地区选30棵同种树对齐甲乙两年的年轮再核对两年的温度降雨"
+    "资料题一棵树的甲年年轮宽约4毫米乙年宽约8毫米研究小组想判断差异是否主要和当地两年的天气有关哪种取样方法最能减少其他因素的干扰a.在同一地区选30棵同种树对齐甲乙两年的年轮再核对两年的温度降雨",
+    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯100毫升水放在太阳下3小时少了30毫升；乙杯80毫升水放在阴凉处3小时少了20毫升要重新做得更公平最应该怎么改a.多放几个杯子一起测但太阳下的杯"
   ],
   "lastEncyclopediaIds": [
-    "science-lunar-exosphere",
-    "science-slow-cooling-crystals",
-    "science-mangrove-refuge"
+    "museum-flight-recorder-orange",
+    "museum-volcanic-lahar",
+    "museum-eclipse-pinhole-images"
   ],
   "recentEncyclopediaIds": [
-    "museum-sunlight-minutes",
-    "museum-fossil-layer",
-    "museum-rice-grass",
     "museum-asteroid-belt",
     "museum-cotton-fiber",
     "museum-immune",
@@ -397,12 +395,12 @@
     "museum-sea-ice-brine-channels",
     "science-lunar-exosphere",
     "science-slow-cooling-crystals",
-    "science-mangrove-refuge"
+    "science-mangrove-refuge",
+    "museum-flight-recorder-orange",
+    "museum-volcanic-lahar",
+    "museum-eclipse-pinhole-images"
   ],
   "recentEncyclopediaTags": [
-    "气象",
-    "经济",
-    "食虫植物",
     "政治制度",
     "地图学",
     "水生昆虫",
@@ -417,7 +415,10 @@
     "海冰",
     "天文",
     "岩石",
-    "海洋生态"
+    "海洋生态",
+    "航空工程",
+    "火山学",
+    "光学"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -477,12 +478,9 @@
     "鱼的内耳里有叫耳石的硬组织会随生长留下层纹；研究者观察纹路能估算鱼的年龄并了解生长环境",
     "哺乳动物中耳里的锤骨砧骨和镫骨会把鼓膜振动传向内耳；镫骨还是人体最小的骨头",
     "古人用竹管钻玉时竹管负责带动磨料旋转；硬度较高的石英砂会一点点磨走玉料水则帮助带走碎屑",
-    "火山灰和碎石遇到暴雨或融雪可能沿山谷形成高速火山泥流它能出现在喷发减弱以后所以火山监测还要继续观察降雨和河道",
     "埃及蓝被认为是人类最早制成的合成颜料它由石英砂石灰含铜材料和碱混合加热形成蓝色块再磨成粉用来绘画",
     "海洋科考常用ctd采水器测量电导率温度和深度电导率可以换算海水盐度仪器架上的采水瓶能在指定深度合上把那一层海水带回船上化验",
-    "飞机上的黑匣子通常涂成醒目的橙色方便事故后寻找它的坚固外壳能承受强烈撞击高温和水压内部会保存飞行数据或驾驶舱声音",
     "洪泛平原是河流在洪水期可能漫到的低平土地没有被过度占用时它能暂时容纳一部分洪水降低下游洪峰还会留下细泥和养分",
-    "日偏食时树叶缝隙会像许多小孔成像装置把太阳投影成一地弯弯的亮斑亮斑的形状来自被月球遮住的太阳不是树叶本身的形状",
     "影子是光被不透明物体挡住后形成的暗区光源位置会影响影子方向",
     "静电会让头发被梳子吸起来是电荷聚集造成的现象",
     "回声是声音遇到墙壁山谷等障碍物后反射回来形成的",
@@ -662,11 +660,13 @@
     "海水结冰时大部分盐分会被挤回没有冻结的海水少量高盐卤水会留在海冰的细小通道中一些耐寒微生物能住在这些通道里卤水也会影响海冰的强度和融化过程",
     "月球只有极其稀薄的外逸层不能像地球大气那样为表面提供充分保护",
     "岩浆在地下缓慢冷却矿物晶体有更多时间生长因此这类火成岩常能看到较大的颗粒",
-    "红树林交错的根部能为鱼和其他小动物提供食物与庇护帮助它们躲避捕食者"
+    "红树林交错的根部能为鱼和其他小动物提供食物与庇护帮助它们躲避捕食者",
+    "飞机上的黑匣子通常涂成醒目的橙色方便事故后寻找它的坚固外壳能承受强烈撞击高温和水压内部会保存飞行数据或驾驶舱声音",
+    "火山灰和碎石遇到暴雨或融雪可能沿山谷形成高速火山泥流它能出现在喷发减弱以后所以火山监测还要继续观察降雨和河道",
+    "日偏食时树叶缝隙会像许多小孔成像装置把太阳投影成一地弯弯的亮斑亮斑的形状来自被月球遮住的太阳不是树叶本身的形状"
   ],
-  "lastIntroText": "📚🍊✨ 今天的新知识已经出发，准备和聪明的你见面啦！",
+  "lastIntroText": "🌋🧪🧭 今天也带着好奇和耐心出发：重要的发现，常常藏在认真核对的细节里！",
   "recentIntroTexts": [
-    "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
     "🌞✈️👓今天跟着月影飞机和新科技去发现变化把现象看清把理由想明白你的思考正在发光",
     "🧭🍑🌟世界很大你正在一点一点长出理解它的力量",
     "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
@@ -695,11 +695,11 @@
     "🍀🔭⭐愿你看见身边的小美好也看见远方的大世界",
     "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
     "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由",
-    "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦"
+    "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
+    "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里"
   ],
-  "lastClosingText": "今天的新闻读完了，愿你把好奇留在心里，把判断建立在证据上。",
+  "lastClosingText": "世界很大，可靠的理解从一条事实和一次认真比较开始。",
   "recentClosingTexts": [
-    "把今天核对过的证据装进口袋明天再用新的问题打开它",
     "今天的线索来自地图浮冰和地震波；愿你记住可靠的答案总能说清数据从哪里来",
     "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界",
     "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
@@ -728,11 +728,13 @@
     "愿你读完新闻后既记得发生了什么也明白证据为什么重要",
     "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
     "把问题留给今晚把核对留给明天；会等待证据也是一种本领",
-    "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上"
+    "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
+    "世界很大可靠的理解从一条事实和一次认真比较开始"
   ],
-  "lastNewsTitles": [],
+  "lastNewsTitles": [
+    "第 1 条小情报：航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？"
+  ],
   "recentNewsTitles": [
-    "第 2 条小情报：重庆要给每个溶洞发一个数字“身份证”",
     "第 1 条小情报：高光谱相机把“认材料”的计算装进便携设备",
     "第 2 条小情报：新材料在海水里更会“挑”铀，但离大规模使用还有路",
     "第 1 条小情报：量子数据“快速路”在真机上完成两层网络测试",
@@ -791,9 +793,10 @@
     "第 2 条小情报：地下实验室模拟宇宙里的极端环境",
     "第 1 条小情报：以人工智能帮助人才培养——对外汉语教育学院举办专题学习",
     "第 2 条小情报：君诚国际学校李程：锚定AI时代，以多元课程托举面向未来的学习者",
-    "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行"
+    "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行",
+    "第 1 条小情报：航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？"
   ],
-  "lastContentMode": "science",
+  "lastContentMode": "news",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -893,6 +896,9 @@
     "museum-sea-ice-brine-channels",
     "lunar-exosphere",
     "slow-cooling-crystals",
-    "mangrove-refuge"
+    "mangrove-refuge",
+    "museum-flight-recorder-orange",
+    "museum-volcanic-lahar",
+    "museum-eclipse-pinhole-images"
   ]
 }
