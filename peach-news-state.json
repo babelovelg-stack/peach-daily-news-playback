@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-10T10:01:17.770Z",
-  "lastSentDate": "2026-12-10",
-  "lastReportDate": "2026-12-10",
-  "lastQuestionId": "advanced-experiment-6",
-  "lastQuestion": "探究题：小明想研究晒太阳会不会让水蒸发得更快。甲杯 100 毫升水，放在太阳下，3 小时少了 30 毫升；乙杯 80 毫升水，放在阴凉处，3 小时少了 20 毫升。要重新做得更公平，最应该怎么改？\nA. 多放几个杯子一起测，但太阳下的杯子仍装更多水\nB. 两个相同杯子装一样多的水，只保留太阳下和阴凉处不同\nC. 把观察时间从 3 小时延长到 6 小时，但两杯开始水量仍不同",
-  "lastAnswer": "答案：B。要比较阳光的影响，杯子和开始水量要尽量一样，主要只改变放太阳下还是阴凉处。延长观察时间或增加杯子数量，如果开始水量仍不同，还是没有解决关键问题。",
+  "lastRunAt": "2026-12-11T10:11:37.103Z",
+  "lastSentDate": "2026-12-11",
+  "lastReportDate": "2026-12-11",
+  "lastQuestionId": "reserve-repeatability-20798",
+  "lastQuestion": "探究题（模拟数据）：同一长度测 11 次，多数记录在 50 毫米附近，一次记录为 70 毫米。判断这次异常，下一步更合理的是哪种？\nA. 把异常值保留在记录中，先按全部数据计算一次平均\nB. 增加另一种长度的测量次数，再比较两种长度的记录\nC. 检查仪器和操作方法，再用相同方法多次复测并记录",
+  "lastAnswer": "答案：C。先查明异常来源并复测，既不随意删除数据，也不让一个异常值主导结论。",
   "recentQuestionIds": [
-    "advanced-bus-exception-5",
     "advanced-delivery-exception-9",
     "reserve-repeatability-20752",
     "reserve-necessary-condition-20753",
@@ -41,7 +40,8 @@
     "reserve-unit-conversion-20794",
     "reserve-interval-count-20795",
     "advanced-tree-ring-5",
-    "advanced-experiment-6"
+    "advanced-experiment-6",
+    "reserve-repeatability-20798"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "concept-exception-arithmetic-delivery",
     "reserve-median-order",
     "reserve-arithmetic-mean",
-    "reserve-repeatability",
     "reserve-necessary-condition",
     "reserve-counterexample",
     "reserve-zero-offset",
@@ -111,10 +110,10 @@
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
-    "concept-control-variable-evaporation"
+    "concept-control-variable-evaporation",
+    "reserve-repeatability"
   ],
   "recentQuestionTags": [
-    "necessary-condition",
     "counterexample",
     "zero-offset",
     "time-confounding",
@@ -129,7 +128,8 @@
     "unit-conversion",
     "interval-count",
     "植物",
-    "科学"
+    "科学",
+    "repeatability"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -256,17 +256,15 @@
     "计算题模拟数据两段绳子的测量记录分别是7米和5厘米接起来没有重叠一共是多少厘米a.按记录中的条件计算结果为705b.按记录中的条件计算结果为12c.按记录中的条件计算结果为75",
     "计算题模拟数据仪器从第0分钟开始记录以后每隔5分钟记录一次到第40分钟也记录实际一共记录多少次a.按记录中的条件计算结果为8b.按记录中的条件计算结果为7c.按记录中的条件计算结果为9",
     "资料题一棵树的甲年年轮宽约4毫米乙年宽约8毫米研究小组想判断差异是否主要和当地两年的天气有关哪种取样方法最能减少其他因素的干扰a.在同一地区选30棵同种树对齐甲乙两年的年轮再核对两年的温度降雨",
-    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯100毫升水放在太阳下3小时少了30毫升；乙杯80毫升水放在阴凉处3小时少了20毫升要重新做得更公平最应该怎么改a.多放几个杯子一起测但太阳下的杯"
+    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯100毫升水放在太阳下3小时少了30毫升；乙杯80毫升水放在阴凉处3小时少了20毫升要重新做得更公平最应该怎么改a.多放几个杯子一起测但太阳下的杯",
+    "探究题模拟数据同一长度测11次多数记录在50毫米附近一次记录为70毫米判断这次异常下一步更合理的是哪种a.把异常值保留在记录中先按全部数据计算一次平均b.增加另一种长度的测量次数再比较两种长度"
   ],
   "lastEncyclopediaIds": [
-    "museum-flight-recorder-orange",
-    "museum-volcanic-lahar",
-    "museum-eclipse-pinhole-images"
+    "science-venus-retrograde",
+    "science-lava-vesicles",
+    "science-hydrophone"
   ],
   "recentEncyclopediaIds": [
-    "museum-asteroid-belt",
-    "museum-cotton-fiber",
-    "museum-immune",
     "museum-dolphin-sleep",
     "museum-buoyancy",
     "museum-glass",
@@ -398,14 +396,16 @@
     "science-mangrove-refuge",
     "museum-flight-recorder-orange",
     "museum-volcanic-lahar",
-    "museum-eclipse-pinhole-images"
+    "museum-eclipse-pinhole-images",
+    "science-venus-retrograde",
+    "science-lava-vesicles",
+    "science-hydrophone"
   ],
   "recentEncyclopediaTags": [
     "政治制度",
     "地图学",
     "水生昆虫",
     "古生物学",
-    "海洋物理",
     "水文",
     "水的物理",
     "地震",
@@ -413,12 +413,13 @@
     "天文仪器",
     "古代盔甲",
     "海冰",
-    "天文",
-    "岩石",
     "海洋生态",
     "航空工程",
     "火山学",
-    "光学"
+    "光学",
+    "天文",
+    "岩石",
+    "海洋物理"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -663,11 +664,13 @@
     "红树林交错的根部能为鱼和其他小动物提供食物与庇护帮助它们躲避捕食者",
     "飞机上的黑匣子通常涂成醒目的橙色方便事故后寻找它的坚固外壳能承受强烈撞击高温和水压内部会保存飞行数据或驾驶舱声音",
     "火山灰和碎石遇到暴雨或融雪可能沿山谷形成高速火山泥流它能出现在喷发减弱以后所以火山监测还要继续观察降雨和河道",
-    "日偏食时树叶缝隙会像许多小孔成像装置把太阳投影成一地弯弯的亮斑亮斑的形状来自被月球遮住的太阳不是树叶本身的形状"
+    "日偏食时树叶缝隙会像许多小孔成像装置把太阳投影成一地弯弯的亮斑亮斑的形状来自被月球遮住的太阳不是树叶本身的形状",
+    "金星自转方向与地球相反因此在金星表面观察太阳会从西边升起东边落下",
+    "熔岩冷却时如果气泡被留在里面岩石就可能出现许多小孔那是气泡曾经占据的位置",
+    "水听器像放在水下的麦克风安装在合适深度时能记录远处鲸的鸣声和其他水下声音"
   ],
-  "lastIntroText": "🌋🧪🧭 今天也带着好奇和耐心出发：重要的发现，常常藏在认真核对的细节里！",
+  "lastIntroText": "🌤️📡🍑 今天把世界慢慢看清一点：你愿意分清事实和理由，就是很棒的进步！",
   "recentIntroTexts": [
-    "🌞✈️👓今天跟着月影飞机和新科技去发现变化把现象看清把理由想明白你的思考正在发光",
     "🧭🍑🌟世界很大你正在一点一点长出理解它的力量",
     "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
     "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光",
@@ -696,11 +699,11 @@
     "📮🧪🌈不急着一下子知道所有答案成长本来就是一步一步的",
     "🍑🔬☀️新知识正在敲门愿你既敢大胆猜想也愿耐心核对每一个理由",
     "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
-    "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里"
+    "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
+    "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步"
   ],
-  "lastClosingText": "世界很大，可靠的理解从一条事实和一次认真比较开始。",
+  "lastClosingText": "今天的新发现先放进记忆里，明天我们再用答案检验一次推理。",
   "recentClosingTexts": [
-    "今天的线索来自地图浮冰和地震波；愿你记住可靠的答案总能说清数据从哪里来",
     "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界",
     "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
     "每次愿意多想一步都是在给未来的自己增加一种能力",
@@ -729,11 +732,10 @@
     "今天学到的三个新知识也许会在未来某次观察中突然连成答案",
     "把问题留给今晚把核对留给明天；会等待证据也是一种本领",
     "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
-    "世界很大可靠的理解从一条事实和一次认真比较开始"
+    "世界很大可靠的理解从一条事实和一次认真比较开始",
+    "今天的新发现先放进记忆里明天我们再用答案检验一次推理"
   ],
-  "lastNewsTitles": [
-    "第 1 条小情报：航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？"
-  ],
+  "lastNewsTitles": [],
   "recentNewsTitles": [
     "第 1 条小情报：高光谱相机把“认材料”的计算装进便携设备",
     "第 2 条小情报：新材料在海水里更会“挑”铀，但离大规模使用还有路",
@@ -796,7 +798,7 @@
     "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行",
     "第 1 条小情报：航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？"
   ],
-  "lastContentMode": "news",
+  "lastContentMode": "science",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -899,6 +901,9 @@
     "mangrove-refuge",
     "museum-flight-recorder-orange",
     "museum-volcanic-lahar",
-    "museum-eclipse-pinhole-images"
+    "museum-eclipse-pinhole-images",
+    "venus-retrograde",
+    "lava-vesicles",
+    "hydrophone"
   ]
 }
