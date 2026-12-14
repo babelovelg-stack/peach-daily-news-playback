@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-13T10:01:09.214Z",
-  "lastSentDate": "2026-12-13",
-  "lastReportDate": "2026-12-13",
-  "lastQuestionId": "reserve-necessary-condition-20800",
-  "lastQuestion": "探究题（模拟数据）：某种培养条件下，13 份发芽种子都有水，但另外 5 份有水的种子没有发芽。根据记录，哪种判断更合理？\nA. 记录支持发芽需要水，但还应检查温度等其他条件\nB. 记录支持有水的样本更容易发芽，可先按有水预测\nC. 记录支持不同样本需要不同水量，可先增加供水比较",
-  "lastAnswer": "答案：A。这些记录表明有水并不保证发芽，水可能是必要条件，还需检查其他生长条件。",
+  "lastRunAt": "2026-12-14T10:01:43.416Z",
+  "lastSentDate": "2026-12-14",
+  "lastReportDate": "2026-12-14",
+  "lastQuestionId": "reserve-counterexample-20801",
+  "lastQuestion": "探究题（模拟数据）：有人依据 14 次记录提出：这种材料遇水后长度都增加 5 毫米。要检查这个说法，哪组记录最应该复核？\nA. 同样条件的多次记录长度增加相同，并保留完整测量步骤\nB. 不同条件的多次记录长度增加不同，并保留完整测量步骤\nC. 同样条件的一次记录长度没有增加，并保留完整测量步骤",
+  "lastAnswer": "答案：C。声称每次都如此的结论，会被一个可靠的反例挑战；先复核条件和测量，确认反例是否成立。",
   "recentQuestionIds": [
-    "reserve-repeatability-20752",
     "reserve-necessary-condition-20753",
     "reserve-counterexample-20754",
     "reserve-zero-offset-20767",
@@ -41,7 +40,8 @@
     "advanced-tree-ring-5",
     "advanced-experiment-6",
     "reserve-repeatability-20798",
-    "reserve-necessary-condition-20800"
+    "reserve-necessary-condition-20800",
+    "reserve-counterexample-20801"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "concept-exception-arithmetic-delivery",
     "reserve-median-order",
     "reserve-arithmetic-mean",
-    "reserve-counterexample",
     "reserve-zero-offset",
     "reserve-time-confounding",
     "concept-exception-arithmetic-bus",
@@ -111,10 +110,10 @@
     "concept-tree-ring-climate",
     "concept-control-variable-evaporation",
     "reserve-repeatability",
-    "reserve-necessary-condition"
+    "reserve-necessary-condition",
+    "reserve-counterexample"
   ],
   "recentQuestionTags": [
-    "zero-offset",
     "time-confounding",
     "数学",
     "sampling-bias",
@@ -129,7 +128,8 @@
     "植物",
     "科学",
     "repeatability",
-    "necessary-condition"
+    "necessary-condition",
+    "counterexample"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -258,17 +258,15 @@
     "资料题一棵树的甲年年轮宽约4毫米乙年宽约8毫米研究小组想判断差异是否主要和当地两年的天气有关哪种取样方法最能减少其他因素的干扰a.在同一地区选30棵同种树对齐甲乙两年的年轮再核对两年的温度降雨",
     "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯100毫升水放在太阳下3小时少了30毫升；乙杯80毫升水放在阴凉处3小时少了20毫升要重新做得更公平最应该怎么改a.多放几个杯子一起测但太阳下的杯",
     "探究题模拟数据同一长度测11次多数记录在50毫米附近一次记录为70毫米判断这次异常下一步更合理的是哪种a.把异常值保留在记录中先按全部数据计算一次平均b.增加另一种长度的测量次数再比较两种长度",
-    "探究题模拟数据某种培养条件下13份发芽种子都有水但另外5份有水的种子没有发芽根据记录哪种判断更合理a.记录支持发芽需要水但还应检查温度等其他条件b.记录支持有水的样本更容易发芽可先按有水预测c"
+    "探究题模拟数据某种培养条件下13份发芽种子都有水但另外5份有水的种子没有发芽根据记录哪种判断更合理a.记录支持发芽需要水但还应检查温度等其他条件b.记录支持有水的样本更容易发芽可先按有水预测c",
+    "探究题模拟数据有人依据14次记录提出这种材料遇水后长度都增加5毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完"
   ],
   "lastEncyclopediaIds": [
-    "science-venus-slow-spin",
-    "science-pavement-runoff",
-    "science-transpiration-bag"
+    "science-venus-quasisatellite",
+    "science-p-s-motion",
+    "science-grain-classification"
   ],
   "recentEncyclopediaIds": [
-    "museum-pinecone-weather",
-    "museum-sound-vacuum",
-    "museum-paper-fiber",
     "museum-snail-radula",
     "museum-inertia",
     "museum-earthquake-fault",
@@ -400,14 +398,16 @@
     "science-hydrophone",
     "science-venus-slow-spin",
     "science-pavement-runoff",
-    "science-transpiration-bag"
+    "science-transpiration-bag",
+    "science-venus-quasisatellite",
+    "science-p-s-motion",
+    "science-grain-classification"
   ],
   "recentEncyclopediaTags": [
     "地图学",
     "水生昆虫",
     "古生物学",
     "水的物理",
-    "地震",
     "火山",
     "天文仪器",
     "古代盔甲",
@@ -416,11 +416,12 @@
     "航空工程",
     "火山学",
     "光学",
-    "岩石",
     "海洋物理",
-    "天文",
     "水文",
-    "植物生理"
+    "植物生理",
+    "天文",
+    "地震",
+    "岩石"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -671,11 +672,13 @@
     "水听器像放在水下的麦克风安装在合适深度时能记录远处鲸的鸣声和其他水下声音",
     "金星自转一圈需要约二百四十三个地球日比它绕太阳一圈的时间还长",
     "道路和停车场等不透水表面会减少雨水进入土壤的机会使更多水较快流向排水沟",
-    "把透明袋套在植物叶片外叶片释放的水蒸气会在袋内凝成小水滴让看不见的蒸腾留下痕迹"
+    "把透明袋套在植物叶片外叶片释放的水蒸气会在袋内凝成小水滴让看不见的蒸腾留下痕迹",
+    "金星的准卫星主要绕太阳运动只是长期靠近金星并不是像月球那样绕行星运行",
+    "纵波使岩石沿着波前进的方向来回压缩伸展；横波会使岩石向垂直于传播方向的方向振动",
+    "碎屑沉积岩可按颗粒大小区分砂岩主要由砂粒构成砾岩里则能看到更大的砾石颗粒"
   ],
-  "lastIntroText": "🧭🌿📊 今天一起把数字背后的故事看清楚：会比较、会追问的你，正在长出可靠的判断力！",
+  "lastIntroText": "🌞✈️👓 今天跟着月影、飞机和新科技去发现变化：把现象看清，把理由想明白，你的思考正在发光！",
   "recentIntroTexts": [
-    "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
     "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光",
     "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳",
     "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获",
@@ -704,11 +707,11 @@
     "📚🍊✨今天的新知识已经出发准备和聪明的你见面啦",
     "🌋🧪🧭今天也带着好奇和耐心出发重要的发现常常藏在认真核对的细节里",
     "🌤️📡🍑今天把世界慢慢看清一点你愿意分清事实和理由就是很棒的进步",
-    "🧭🌿📊今天一起把数字背后的故事看清楚会比较会追问的你正在长出可靠的判断力"
+    "🧭🌿📊今天一起把数字背后的故事看清楚会比较会追问的你正在长出可靠的判断力",
+    "🌞✈️👓今天跟着月影飞机和新科技去发现变化把现象看清把理由想明白你的思考正在发光"
   ],
-  "lastClosingText": "世界不会只给一种线索，愿你学会把数字、规则和人的生活连起来看。",
+  "lastClosingText": "把今天核对过的证据装进口袋，明天再用新的问题打开它。",
   "recentClosingTexts": [
-    "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
     "每次愿意多想一步都是在给未来的自己增加一种能力",
     "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情",
     "知识不会一下子长成大树但每天的一片新叶子都算数",
@@ -737,7 +740,8 @@
     "今天的新闻读完了愿你把好奇留在心里把判断建立在证据上",
     "世界很大可靠的理解从一条事实和一次认真比较开始",
     "今天的新发现先放进记忆里明天我们再用答案检验一次推理",
-    "世界不会只给一种线索愿你学会把数字规则和人的生活连起来看"
+    "世界不会只给一种线索愿你学会把数字规则和人的生活连起来看",
+    "把今天核对过的证据装进口袋明天再用新的问题打开它"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -911,6 +915,9 @@
     "hydrophone",
     "venus-slow-spin",
     "pavement-runoff",
-    "transpiration-bag"
+    "transpiration-bag",
+    "venus-quasisatellite",
+    "p-s-motion",
+    "grain-classification"
   ]
 }
