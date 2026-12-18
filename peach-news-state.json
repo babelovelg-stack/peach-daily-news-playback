@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-17T10:01:49.022Z",
-  "lastSentDate": "2026-12-17",
-  "lastReportDate": "2026-12-17",
-  "lastQuestionId": "advanced-delivery-exception-13",
-  "lastQuestion": "计算题：一辆无人配送车每趟最多送 8 个包裹。上午它跑了 6 趟，其中 2 趟各送 5 个，其他趟都装满。上午一共送了多少个包裹？\nA. 45 个\nB. 42 个\nC. 48 个",
-  "lastAnswer": "答案：B。先算装满的 4 趟：4×8=32；再加上没装满的 2 趟：2×5=10，一共 42 个。",
+  "lastRunAt": "2026-12-18T10:02:20.809Z",
+  "lastSentDate": "2026-12-18",
+  "lastReportDate": "2026-12-18",
+  "lastQuestionId": "reserve-sampling-bias-20805",
+  "lastQuestion": "探究题（模拟数据）：调查 180 名学生的阅读情况，计划访问其中 15 人。要让样本覆盖更多情况，哪种选人方式更合理？\nA. 按图书馆读者人数分配名额，再在读者中随机选人记录\nB. 按阅读社团人数分配名额，再在社团中随机选人记录\nC. 按各年级人数分配名额，再在各年级随机选人记录",
+  "lastAnswer": "答案：C。先覆盖不同年级再随机抽取，能减少样本集中在本来就爱读书的同学中的偏差。",
   "recentQuestionIds": [
-    "reserve-time-confounding-20768",
     "reserve-sampling-bias-20769",
     "reserve-absence-detection-20770",
     "reserve-thermal-control-20771",
@@ -41,7 +40,8 @@
     "reserve-counterexample-20801",
     "reserve-zero-offset-20802",
     "reserve-time-confounding-20803",
-    "advanced-delivery-exception-13"
+    "advanced-delivery-exception-13",
+    "reserve-sampling-bias-20805"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "reserve-median-order",
     "reserve-arithmetic-mean",
     "concept-exception-arithmetic-bus",
-    "reserve-sampling-bias",
     "reserve-thermal-control",
     "reserve-absence-detection",
     "reserve-rectangle-perimeter",
@@ -111,10 +110,10 @@
     "reserve-counterexample",
     "reserve-zero-offset",
     "reserve-time-confounding",
-    "concept-exception-arithmetic-delivery"
+    "concept-exception-arithmetic-delivery",
+    "reserve-sampling-bias"
   ],
   "recentQuestionTags": [
-    "thermal-control",
     "absence-detection",
     "rectangle-perimeter",
     "range-spread",
@@ -129,7 +128,8 @@
     "counterexample",
     "zero-offset",
     "time-confounding",
-    "数学"
+    "数学",
+    "sampling-bias"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -262,17 +262,15 @@
     "探究题模拟数据有人依据14次记录提出这种材料遇水后长度都增加5毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完",
     "探究题模拟数据空秤显示5克放入物品显示20克多次记录相同判断物品质量哪种处理更合理a.先增加另一件物品重复测量并与35克的推算比较b.先检查归零情况校正后测量并与15克的推算比较c.先保留原来",
     "探究题模拟数据上午测路面温度26摄氏度下午洒水后测得21摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
-    "计算题一辆无人配送车每趟最多送8个包裹上午它跑了6趟其中2趟各送5个其他趟都装满上午一共送了多少个包裹a.45个b.42个c.48个"
+    "计算题一辆无人配送车每趟最多送8个包裹上午它跑了6趟其中2趟各送5个其他趟都装满上午一共送了多少个包裹a.45个b.42个c.48个",
+    "探究题模拟数据调查180名学生的阅读情况计划访问其中15人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记"
   ],
   "lastEncyclopediaIds": [
-    "museum-obsidian-provenance",
-    "museum-fish-otolith-rings",
-    "museum-rainfall-millimetre"
+    "science-lunar-impact-craters",
+    "science-ocean-sunlight-zone",
+    "science-ocean-salt-rocks"
   ],
   "recentEncyclopediaIds": [
-    "museum-season-tilt",
-    "museum-heat-transfer",
-    "museum-penguin",
     "museum-wetland-filter",
     "museum-shark-teeth",
     "museum-dew",
@@ -404,19 +402,19 @@
     "museum-ctd-rosette-bottles",
     "museum-obsidian-provenance",
     "museum-fish-otolith-rings",
-    "museum-rainfall-millimetre"
+    "museum-rainfall-millimetre",
+    "science-lunar-impact-craters",
+    "science-ocean-sunlight-zone",
+    "science-ocean-salt-rocks"
   ],
   "recentEncyclopediaTags": [
-    "海冰",
     "航空工程",
     "火山学",
     "光学",
-    "海洋物理",
     "水文",
     "植物生理",
     "地震",
     "岩石",
-    "天文",
     "火山",
     "海洋生态",
     "河流地貌",
@@ -424,7 +422,10 @@
     "海洋",
     "考古科学",
     "鱼类学",
-    "天气"
+    "天气",
+    "天文",
+    "海洋物理",
+    "海洋化学"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -681,11 +682,13 @@
     "海洋科考常用ctd采水器测量电导率温度和深度电导率可以换算海水盐度仪器架上的采水瓶能在指定深度合上把那一层海水带回船上化验",
     "不同火山形成的黑曜石含有不同微量元素研究者会比较古代石器的元素指纹寻找原料来源和远距离交换线索",
     "鱼的内耳里有叫耳石的硬组织会随生长留下层纹；研究者观察纹路能估算鱼的年龄并了解生长环境",
-    "降雨量1毫米表示每平方米水平地面上平均落下约1升水；气象站会用雨量器收集并测量雨水"
+    "降雨量1毫米表示每平方米水平地面上平均落下约1升水；气象站会用雨量器收集并测量雨水",
+    "月球表面许多坑来自天体撞击坑的形状与分布能为研究太阳系历史提供线索",
+    "海洋上层约二百米通常能获得较多阳光许多依赖光的生命活动主要发生在这一带",
+    "雨水会缓慢侵蚀陆地岩石把其中的离子带入河流和海洋这是海水盐分的重要来源"
   ],
-  "lastIntroText": "🗺️🧊🌍 今天把世界当成一本会更新的地图：看清数据从哪里来，也记得给每个结论留一条能回头检查的路！",
+  "lastIntroText": "🍑✨📮 今天也把好奇心装进口袋吧：你认真望向世界的样子，闪闪发光！",
   "recentIntroTexts": [
-    "🐬🌈📝愿你的想法像海浪一样有力量也像阳光一样明亮",
     "🍑🧩✨世界的知识拼图很大而你今天又会找到新的一块",
     "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光",
     "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
@@ -714,11 +717,11 @@
     "🌞✈️👓今天跟着月影飞机和新科技去发现变化把现象看清把理由想明白你的思考正在发光",
     "🧭🍑🌟世界很大你正在一点一点长出理解它的力量",
     "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
-    "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路"
+    "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
+    "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光"
   ],
-  "lastClosingText": "每次愿意多想一步，都是在给未来的自己增加一种能力。",
+  "lastClosingText": "月影会移过大地，航线会连接城市，新工具也需要守住规则；愿你带着知识和善意继续观察世界。",
   "recentClosingTexts": [
-    "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的",
     "世界每天都有新变化而你正在一点点长出理解它的力量",
     "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要",
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
@@ -747,11 +750,10 @@
     "把今天核对过的证据装进口袋明天再用新的问题打开它",
     "今天的线索来自地图浮冰和地震波；愿你记住可靠的答案总能说清数据从哪里来",
     "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
-    "每次愿意多想一步都是在给未来的自己增加一种能力"
+    "每次愿意多想一步都是在给未来的自己增加一种能力",
+    "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界"
   ],
-  "lastNewsTitles": [
-    "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来"
-  ],
+  "lastNewsTitles": [],
   "recentNewsTitles": [
     "第 1 条小情报：量子数据“快速路”在真机上完成两层网络测试",
     "第 2 条小情报：六种黑洞模型中出现同一种热力学标度规律",
@@ -814,7 +816,7 @@
     "第 1 条小情报：从育才到用才：吉林大学知联会激活党外知识分子智力资源",
     "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来"
   ],
-  "lastContentMode": "news",
+  "lastContentMode": "science",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -935,6 +937,9 @@
     "museum-ctd-rosette-bottles",
     "museum-obsidian-provenance",
     "museum-fish-otolith-rings",
-    "museum-rainfall-millimetre"
+    "museum-rainfall-millimetre",
+    "lunar-impact-craters",
+    "ocean-sunlight-zone",
+    "ocean-salt-rocks"
   ]
 }
