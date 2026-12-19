@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-18T10:02:20.809Z",
-  "lastSentDate": "2026-12-18",
-  "lastReportDate": "2026-12-18",
-  "lastQuestionId": "reserve-sampling-bias-20805",
-  "lastQuestion": "探究题（模拟数据）：调查 180 名学生的阅读情况，计划访问其中 15 人。要让样本覆盖更多情况，哪种选人方式更合理？\nA. 按图书馆读者人数分配名额，再在读者中随机选人记录\nB. 按阅读社团人数分配名额，再在社团中随机选人记录\nC. 按各年级人数分配名额，再在各年级随机选人记录",
-  "lastAnswer": "答案：C。先覆盖不同年级再随机抽取，能减少样本集中在本来就爱读书的同学中的偏差。",
+  "lastRunAt": "2026-12-19T10:01:45.103Z",
+  "lastSentDate": "2026-12-19",
+  "lastReportDate": "2026-12-19",
+  "lastQuestionId": "reserve-thermal-control-20806",
+  "lastQuestion": "探究题（模拟数据）：比较两种隔热材料，准备每组 19 个相同容器，测 5 次温度。材料不同，哪种测试更公平？\nA. 每组使用相同水量但不同起始温度，记录相同时刻的温度\nB. 每组使用不同水量和相同起始温度，记录相同时刻的温度\nC. 每组使用相同水量和起始温度，记录相同时刻的温度",
+  "lastAnswer": "答案：C。水量和起始温度也会影响结果；控制这两个条件，才更能判断材料的作用。",
   "recentQuestionIds": [
-    "reserve-sampling-bias-20769",
     "reserve-absence-detection-20770",
     "reserve-thermal-control-20771",
     "reserve-range-spread-20772",
@@ -41,7 +40,8 @@
     "reserve-zero-offset-20802",
     "reserve-time-confounding-20803",
     "advanced-delivery-exception-13",
-    "reserve-sampling-bias-20805"
+    "reserve-sampling-bias-20805",
+    "reserve-thermal-control-20806"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "reserve-median-order",
     "reserve-arithmetic-mean",
     "concept-exception-arithmetic-bus",
-    "reserve-thermal-control",
     "reserve-absence-detection",
     "reserve-rectangle-perimeter",
     "reserve-range-spread",
@@ -111,10 +110,10 @@
     "reserve-zero-offset",
     "reserve-time-confounding",
     "concept-exception-arithmetic-delivery",
-    "reserve-sampling-bias"
+    "reserve-sampling-bias",
+    "reserve-thermal-control"
   ],
   "recentQuestionTags": [
-    "absence-detection",
     "rectangle-perimeter",
     "range-spread",
     "航天",
@@ -129,7 +128,8 @@
     "zero-offset",
     "time-confounding",
     "数学",
-    "sampling-bias"
+    "sampling-bias",
+    "thermal-control"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -263,17 +263,15 @@
     "探究题模拟数据空秤显示5克放入物品显示20克多次记录相同判断物品质量哪种处理更合理a.先增加另一件物品重复测量并与35克的推算比较b.先检查归零情况校正后测量并与15克的推算比较c.先保留原来",
     "探究题模拟数据上午测路面温度26摄氏度下午洒水后测得21摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
     "计算题一辆无人配送车每趟最多送8个包裹上午它跑了6趟其中2趟各送5个其他趟都装满上午一共送了多少个包裹a.45个b.42个c.48个",
-    "探究题模拟数据调查180名学生的阅读情况计划访问其中15人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记"
+    "探究题模拟数据调查180名学生的阅读情况计划访问其中15人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
+    "探究题模拟数据比较两种隔热材料准备每组19个相同容器测5次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c."
   ],
   "lastEncyclopediaIds": [
-    "science-lunar-impact-craters",
-    "science-ocean-sunlight-zone",
-    "science-ocean-salt-rocks"
+    "science-mars-rust-color",
+    "science-slope-infiltration",
+    "science-humidity-transpiration"
   ],
   "recentEncyclopediaIds": [
-    "museum-wetland-filter",
-    "museum-shark-teeth",
-    "museum-dew",
     "museum-ocean-pressure",
     "museum-glacier-valley",
     "museum-sea-otter-tool",
@@ -405,14 +403,15 @@
     "museum-rainfall-millimetre",
     "science-lunar-impact-craters",
     "science-ocean-sunlight-zone",
-    "science-ocean-salt-rocks"
+    "science-ocean-salt-rocks",
+    "science-mars-rust-color",
+    "science-slope-infiltration",
+    "science-humidity-transpiration"
   ],
   "recentEncyclopediaTags": [
     "航空工程",
     "火山学",
     "光学",
-    "水文",
-    "植物生理",
     "地震",
     "岩石",
     "火山",
@@ -423,9 +422,11 @@
     "考古科学",
     "鱼类学",
     "天气",
-    "天文",
     "海洋物理",
-    "海洋化学"
+    "海洋化学",
+    "天文",
+    "水文",
+    "植物生理"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -685,11 +686,13 @@
     "降雨量1毫米表示每平方米水平地面上平均落下约1升水；气象站会用雨量器收集并测量雨水",
     "月球表面许多坑来自天体撞击坑的形状与分布能为研究太阳系历史提供线索",
     "海洋上层约二百米通常能获得较多阳光许多依赖光的生命活动主要发生在这一带",
-    "雨水会缓慢侵蚀陆地岩石把其中的离子带入河流和海洋这是海水盐分的重要来源"
+    "雨水会缓慢侵蚀陆地岩石把其中的离子带入河流和海洋这是海水盐分的重要来源",
+    "火星表面含铁矿物发生氧化会使岩石和尘土偏红这也是红色星球名称的来源",
+    "陡坡上的雨水通常流走得更快停留时间较短因此往往比平地更少渗入地下",
+    "其他条件相近时周围空气越湿植物的蒸腾通常越慢因为水更难继续蒸发到湿空气里"
   ],
-  "lastIntroText": "🍑✨📮 今天也把好奇心装进口袋吧：你认真望向世界的样子，闪闪发光！",
+  "lastIntroText": "🌻🫧🚀 每学会一个新东西，都是给未来的自己存下一颗小太阳！",
   "recentIntroTexts": [
-    "🍑🧩✨世界的知识拼图很大而你今天又会找到新的一块",
     "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光",
     "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
@@ -718,11 +721,11 @@
     "🧭🍑🌟世界很大你正在一点一点长出理解它的力量",
     "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
     "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
-    "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光"
+    "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光",
+    "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳"
   ],
-  "lastClosingText": "月影会移过大地，航线会连接城市，新工具也需要守住规则；愿你带着知识和善意继续观察世界。",
+  "lastClosingText": "今天的情报到这里。愿你带着一个新发现进入今晚，心里亮亮的。",
   "recentClosingTexts": [
-    "世界每天都有新变化而你正在一点点长出理解它的力量",
     "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要",
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
     "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
@@ -751,7 +754,8 @@
     "今天的线索来自地图浮冰和地震波；愿你记住可靠的答案总能说清数据从哪里来",
     "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
     "每次愿意多想一步都是在给未来的自己增加一种能力",
-    "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界"
+    "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界",
+    "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -940,6 +944,9 @@
     "museum-rainfall-millimetre",
     "lunar-impact-craters",
     "ocean-sunlight-zone",
-    "ocean-salt-rocks"
+    "ocean-salt-rocks",
+    "mars-rust-color",
+    "slope-infiltration",
+    "humidity-transpiration"
   ]
 }
