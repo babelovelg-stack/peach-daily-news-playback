@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-19T10:01:45.103Z",
-  "lastSentDate": "2026-12-19",
-  "lastReportDate": "2026-12-19",
-  "lastQuestionId": "reserve-thermal-control-20806",
-  "lastQuestion": "探究题（模拟数据）：比较两种隔热材料，准备每组 19 个相同容器，测 5 次温度。材料不同，哪种测试更公平？\nA. 每组使用相同水量但不同起始温度，记录相同时刻的温度\nB. 每组使用不同水量和相同起始温度，记录相同时刻的温度\nC. 每组使用相同水量和起始温度，记录相同时刻的温度",
-  "lastAnswer": "答案：C。水量和起始温度也会影响结果；控制这两个条件，才更能判断材料的作用。",
+  "lastRunAt": "2026-12-20T10:01:19.447Z",
+  "lastSentDate": "2026-12-20",
+  "lastReportDate": "2026-12-20",
+  "lastQuestionId": "reserve-absence-detection-20807",
+  "lastQuestion": "探究题（模拟数据）：夜间相机连续拍摄 20 晚，没有记录到某动物；过去另一地点每 5 晚偶尔能记录到。哪种判断更合理？\nA. 增加不同位置和时段的观察，检查相机能否探测这种动物\nB. 增加原位置同一时段的观察，再按记录推测附近数量\nC. 比较两个地点相同天数的记录，再按出现次数判断范围",
+  "lastAnswer": "答案：A。没有拍到可能因为位置、时间或探测能力，不能把未发现当作不存在；先检查观察方法。",
   "recentQuestionIds": [
-    "reserve-absence-detection-20770",
     "reserve-thermal-control-20771",
     "reserve-range-spread-20772",
     "reserve-rectangle-perimeter-20773",
@@ -41,7 +40,8 @@
     "reserve-time-confounding-20803",
     "advanced-delivery-exception-13",
     "reserve-sampling-bias-20805",
-    "reserve-thermal-control-20806"
+    "reserve-thermal-control-20806",
+    "reserve-absence-detection-20807"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "reserve-median-order",
     "reserve-arithmetic-mean",
     "concept-exception-arithmetic-bus",
-    "reserve-absence-detection",
     "reserve-rectangle-perimeter",
     "reserve-range-spread",
     "concept-exception-arithmetic-rover",
@@ -111,10 +110,10 @@
     "reserve-time-confounding",
     "concept-exception-arithmetic-delivery",
     "reserve-sampling-bias",
-    "reserve-thermal-control"
+    "reserve-thermal-control",
+    "reserve-absence-detection"
   ],
   "recentQuestionTags": [
-    "rectangle-perimeter",
     "range-spread",
     "航天",
     "ceiling-capacity",
@@ -129,7 +128,8 @@
     "time-confounding",
     "数学",
     "sampling-bias",
-    "thermal-control"
+    "thermal-control",
+    "absence-detection"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -264,17 +264,15 @@
     "探究题模拟数据上午测路面温度26摄氏度下午洒水后测得21摄氏度判断洒水作用哪组资料最适合补充a.不同日期增加洒水后的测量次数再比较每天记录b.同一时刻比较相邻的洒水区与未洒水区并记录多次c.同",
     "计算题一辆无人配送车每趟最多送8个包裹上午它跑了6趟其中2趟各送5个其他趟都装满上午一共送了多少个包裹a.45个b.42个c.48个",
     "探究题模拟数据调查180名学生的阅读情况计划访问其中15人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
-    "探究题模拟数据比较两种隔热材料准备每组19个相同容器测5次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c."
+    "探究题模拟数据比较两种隔热材料准备每组19个相同容器测5次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
+    "探究题模拟数据夜间相机连续拍摄20晚没有记录到某动物；过去另一地点每5晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附"
   ],
   "lastEncyclopediaIds": [
-    "science-mars-rust-color",
-    "science-slope-infiltration",
-    "science-humidity-transpiration"
+    "museum-jade-abrasive-sand",
+    "museum-middle-ear-bones",
+    "museum-coin-metal-analysis"
   ],
   "recentEncyclopediaIds": [
-    "museum-ocean-pressure",
-    "museum-glacier-valley",
-    "museum-sea-otter-tool",
     "museum-heritage-monitoring",
     "museum-rna-letters",
     "museum-io-tidal-heating",
@@ -406,11 +404,12 @@
     "science-ocean-salt-rocks",
     "science-mars-rust-color",
     "science-slope-infiltration",
-    "science-humidity-transpiration"
+    "science-humidity-transpiration",
+    "museum-jade-abrasive-sand",
+    "museum-middle-ear-bones",
+    "museum-coin-metal-analysis"
   ],
   "recentEncyclopediaTags": [
-    "航空工程",
-    "火山学",
     "光学",
     "地震",
     "岩石",
@@ -419,14 +418,16 @@
     "河流地貌",
     "古代颜料",
     "海洋",
-    "考古科学",
     "鱼类学",
     "天气",
     "海洋物理",
     "海洋化学",
     "天文",
     "水文",
-    "植物生理"
+    "植物生理",
+    "考古科学",
+    "比较解剖学",
+    "钱币学"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -478,11 +479,8 @@
     "古代墨块常把松烟或油烟等细小碳粒与胶混合制成加水研磨后才能书写或绘画",
     "三叶虫是已经灭绝的海洋动物身体分成许多节坚硬外壳比较容易形成化石",
     "远洋航海要确定经度需要比较出发地时间和当地时间准确航海钟因此非常重要",
-    "古钱币的铭文重量和金属成分可以帮助研究者判断年代铸造技术和贸易往来",
     "季风会随季节改变主要风向能影响一些地区的雨季和旱季",
     "叶片上的气孔由一对保卫细胞围成能调节二氧化碳进入和水蒸气离开",
-    "哺乳动物中耳里的锤骨砧骨和镫骨会把鼓膜振动传向内耳；镫骨还是人体最小的骨头",
-    "古人用竹管钻玉时竹管负责带动磨料旋转；硬度较高的石英砂会一点点磨走玉料水则帮助带走碎屑",
     "影子是光被不透明物体挡住后形成的暗区光源位置会影响影子方向",
     "静电会让头发被梳子吸起来是电荷聚集造成的现象",
     "回声是声音遇到墙壁山谷等障碍物后反射回来形成的",
@@ -689,11 +687,13 @@
     "雨水会缓慢侵蚀陆地岩石把其中的离子带入河流和海洋这是海水盐分的重要来源",
     "火星表面含铁矿物发生氧化会使岩石和尘土偏红这也是红色星球名称的来源",
     "陡坡上的雨水通常流走得更快停留时间较短因此往往比平地更少渗入地下",
-    "其他条件相近时周围空气越湿植物的蒸腾通常越慢因为水更难继续蒸发到湿空气里"
+    "其他条件相近时周围空气越湿植物的蒸腾通常越慢因为水更难继续蒸发到湿空气里",
+    "古人用竹管钻玉时竹管负责带动磨料旋转；硬度较高的石英砂会一点点磨走玉料水则帮助带走碎屑",
+    "哺乳动物中耳里的锤骨砧骨和镫骨会把鼓膜振动传向内耳；镫骨还是人体最小的骨头",
+    "古钱币的铭文重量和金属成分可以帮助研究者判断年代铸造技术和贸易往来"
   ],
-  "lastIntroText": "🌻🫧🚀 每学会一个新东西，都是给未来的自己存下一颗小太阳！",
+  "lastIntroText": "🚀🍓📖 小脑袋准备起飞：愿今天有惊喜，也有让你自豪的新收获！",
   "recentIntroTexts": [
-    "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光",
     "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
     "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
@@ -722,11 +722,11 @@
     "🧩🌾🔭今天把好奇心变成小侦探先看事实再比较证据你会发现世界比一个答案更有层次",
     "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
     "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光",
-    "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳"
+    "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳",
+    "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获"
   ],
-  "lastClosingText": "今天的情报到这里。愿你带着一个新发现进入今晚，心里亮亮的。",
+  "lastClosingText": "小小的知识已经装进口袋，愿它在未来某一天帮你看懂更大的事情。",
   "recentClosingTexts": [
-    "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要",
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
     "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
     "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢",
@@ -755,11 +755,13 @@
     "今天的声音先停在这里新的知识会在脑海里慢慢找到自己的位置",
     "每次愿意多想一步都是在给未来的自己增加一种能力",
     "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界",
-    "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的"
+    "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的",
+    "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情"
   ],
-  "lastNewsTitles": [],
+  "lastNewsTitles": [
+    "第 1 条小情报：6G正在进入技术验证和标准制定阶段"
+  ],
   "recentNewsTitles": [
-    "第 1 条小情报：量子数据“快速路”在真机上完成两层网络测试",
     "第 2 条小情报：六种黑洞模型中出现同一种热力学标度规律",
     "第 1 条小情报：工大卫星与华智原生签署战略合作协议 布局太空算力新赛道",
     "第 2 条小情报：复合型汽车人才发展前景广阔 如何抢占智能网联新能源汽车赛道",
@@ -818,9 +820,10 @@
     "第 3 条小情报：第八届全国高等学校航空航天类专业教育教学研讨会举行",
     "第 1 条小情报：航展问天 掘金太空经济：我们离手机直连低轨宽带卫星，还差几步？",
     "第 1 条小情报：从育才到用才：吉林大学知联会激活党外知识分子智力资源",
-    "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来"
+    "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来",
+    "第 1 条小情报：6G正在进入技术验证和标准制定阶段"
   ],
-  "lastContentMode": "science",
+  "lastContentMode": "news",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -947,6 +950,9 @@
     "ocean-salt-rocks",
     "mars-rust-color",
     "slope-infiltration",
-    "humidity-transpiration"
+    "humidity-transpiration",
+    "museum-jade-abrasive-sand",
+    "museum-middle-ear-bones",
+    "museum-coin-metal-analysis"
   ]
 }
