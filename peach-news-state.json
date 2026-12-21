@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-20T10:01:19.447Z",
-  "lastSentDate": "2026-12-20",
-  "lastReportDate": "2026-12-20",
-  "lastQuestionId": "reserve-absence-detection-20807",
-  "lastQuestion": "探究题（模拟数据）：夜间相机连续拍摄 20 晚，没有记录到某动物；过去另一地点每 5 晚偶尔能记录到。哪种判断更合理？\nA. 增加不同位置和时段的观察，检查相机能否探测这种动物\nB. 增加原位置同一时段的观察，再按记录推测附近数量\nC. 比较两个地点相同天数的记录，再按出现次数判断范围",
-  "lastAnswer": "答案：A。没有拍到可能因为位置、时间或探测能力，不能把未发现当作不存在；先检查观察方法。",
+  "lastRunAt": "2026-12-21T19:41:42.157Z",
+  "lastSentDate": "2026-12-21",
+  "lastReportDate": "2026-12-21",
+  "lastQuestionId": "reserve-reverse-operation-20808",
+  "lastQuestion": "计算题（模拟数据）：某个样本数量先增加 5 个，再分成 3 份，每份恰好 26 个。根据记录，原来有多少个？\nA. 按记录中的条件计算，结果为 83。\nB. 按记录中的条件计算，结果为 31。\nC. 按记录中的条件计算，结果为 73。",
+  "lastAnswer": "答案：C。倒着推：分组前有 3×26＝78 个，再减增加的 5 个，得到 73 个。",
   "recentQuestionIds": [
-    "reserve-thermal-control-20771",
     "reserve-range-spread-20772",
     "reserve-rectangle-perimeter-20773",
     "advanced-rover-0",
@@ -41,7 +40,8 @@
     "advanced-delivery-exception-13",
     "reserve-sampling-bias-20805",
     "reserve-thermal-control-20806",
-    "reserve-absence-detection-20807"
+    "reserve-absence-detection-20807",
+    "reserve-reverse-operation-20808"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -111,10 +111,10 @@
     "concept-exception-arithmetic-delivery",
     "reserve-sampling-bias",
     "reserve-thermal-control",
-    "reserve-absence-detection"
+    "reserve-absence-detection",
+    "reserve-reverse-operation"
   ],
   "recentQuestionTags": [
-    "range-spread",
     "航天",
     "ceiling-capacity",
     "unit-conversion",
@@ -129,7 +129,8 @@
     "数学",
     "sampling-bias",
     "thermal-control",
-    "absence-detection"
+    "absence-detection",
+    "reverse-operation"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -265,17 +266,15 @@
     "计算题一辆无人配送车每趟最多送8个包裹上午它跑了6趟其中2趟各送5个其他趟都装满上午一共送了多少个包裹a.45个b.42个c.48个",
     "探究题模拟数据调查180名学生的阅读情况计划访问其中15人要让样本覆盖更多情况哪种选人方式更合理a.按图书馆读者人数分配名额再在读者中随机选人记录b.按阅读社团人数分配名额再在社团中随机选人记",
     "探究题模拟数据比较两种隔热材料准备每组19个相同容器测5次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
-    "探究题模拟数据夜间相机连续拍摄20晚没有记录到某动物；过去另一地点每5晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附"
+    "探究题模拟数据夜间相机连续拍摄20晚没有记录到某动物；过去另一地点每5晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
+    "计算题模拟数据某个样本数量先增加5个再分成3份每份恰好26个根据记录原来有多少个a.按记录中的条件计算结果为83b.按记录中的条件计算结果为31c.按记录中的条件计算结果为73"
   ],
   "lastEncyclopediaIds": [
-    "museum-jade-abrasive-sand",
-    "museum-middle-ear-bones",
-    "museum-coin-metal-analysis"
+    "science-mars-moon-shape",
+    "science-ocean-twilight",
+    "science-water-adhesion"
   ],
   "recentEncyclopediaIds": [
-    "museum-heritage-monitoring",
-    "museum-rna-letters",
-    "museum-io-tidal-heating",
     "museum-salinity-density",
     "museum-camouflage",
     "museum-pupil",
@@ -407,10 +406,12 @@
     "science-humidity-transpiration",
     "museum-jade-abrasive-sand",
     "museum-middle-ear-bones",
-    "museum-coin-metal-analysis"
+    "museum-coin-metal-analysis",
+    "science-mars-moon-shape",
+    "science-ocean-twilight",
+    "science-water-adhesion"
   ],
   "recentEncyclopediaTags": [
-    "光学",
     "地震",
     "岩石",
     "火山",
@@ -420,14 +421,15 @@
     "海洋",
     "鱼类学",
     "天气",
-    "海洋物理",
     "海洋化学",
-    "天文",
     "水文",
     "植物生理",
     "考古科学",
     "比较解剖学",
-    "钱币学"
+    "钱币学",
+    "天文",
+    "海洋物理",
+    "水的物理"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -690,11 +692,13 @@
     "其他条件相近时周围空气越湿植物的蒸腾通常越慢因为水更难继续蒸发到湿空气里",
     "古人用竹管钻玉时竹管负责带动磨料旋转；硬度较高的石英砂会一点点磨走玉料水则帮助带走碎屑",
     "哺乳动物中耳里的锤骨砧骨和镫骨会把鼓膜振动传向内耳；镫骨还是人体最小的骨头",
-    "古钱币的铭文重量和金属成分可以帮助研究者判断年代铸造技术和贸易往来"
+    "古钱币的铭文重量和金属成分可以帮助研究者判断年代铸造技术和贸易往来",
+    "火星的两颗小卫星形状不太圆这与它们质量较小有关引力不足以把自身塑造成球形",
+    "海洋二百至一千米左右的暮光层只有少量阳光光线通常不足以支持光合作用",
+    "水也会被其他物质的表面吸引这种附着作用能让小水滴暂时挂在松针等物体上"
   ],
-  "lastIntroText": "🚀🍓📖 小脑袋准备起飞：愿今天有惊喜，也有让你自豪的新收获！",
+  "lastIntroText": "🍑🧩✨ 世界的知识拼图很大，而你今天又会找到新的一块！",
   "recentIntroTexts": [
-    "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
     "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
     "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
@@ -723,11 +727,11 @@
     "🗺️🧊🌍今天把世界当成一本会更新的地图看清数据从哪里来也记得给每个结论留一条能回头检查的路",
     "🍑✨📮今天也把好奇心装进口袋吧你认真望向世界的样子闪闪发光",
     "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳",
-    "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获"
+    "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获",
+    "🍑🧩✨世界的知识拼图很大而你今天又会找到新的一块"
   ],
-  "lastClosingText": "小小的知识已经装进口袋，愿它在未来某一天帮你看懂更大的事情。",
+  "lastClosingText": "世界每天都有新变化，而你正在一点点长出理解它的力量。",
   "recentClosingTexts": [
-    "今天的探索告一段落愿认真好奇和善意继续陪着你",
     "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
     "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢",
     "新的知识已经抵达让眼睛休息一下也让大脑安静地整理它们",
@@ -756,11 +760,10 @@
     "每次愿意多想一步都是在给未来的自己增加一种能力",
     "月影会移过大地航线会连接城市新工具也需要守住规则；愿你带着知识和善意继续观察世界",
     "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的",
-    "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情"
+    "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情",
+    "世界每天都有新变化而你正在一点点长出理解它的力量"
   ],
-  "lastNewsTitles": [
-    "第 1 条小情报：6G正在进入技术验证和标准制定阶段"
-  ],
+  "lastNewsTitles": [],
   "recentNewsTitles": [
     "第 2 条小情报：六种黑洞模型中出现同一种热力学标度规律",
     "第 1 条小情报：工大卫星与华智原生签署战略合作协议 布局太空算力新赛道",
@@ -823,7 +826,7 @@
     "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来",
     "第 1 条小情报：6G正在进入技术验证和标准制定阶段"
   ],
-  "lastContentMode": "news",
+  "lastContentMode": "science",
   "recentScienceConceptIds": [
     "museum-arch-compression",
     "museum-nautilus-chambers",
@@ -953,6 +956,9 @@
     "humidity-transpiration",
     "museum-jade-abrasive-sand",
     "museum-middle-ear-bones",
-    "museum-coin-metal-analysis"
+    "museum-coin-metal-analysis",
+    "mars-moon-shape",
+    "ocean-twilight",
+    "water-adhesion"
   ]
 }
