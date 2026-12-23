@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-22T10:01:31.338Z",
-  "lastSentDate": "2026-12-22",
-  "lastReportDate": "2026-12-22",
-  "lastQuestionId": "reserve-set-overlap-20809",
-  "lastQuestion": "计算题（模拟数据）：甲区记录 27 只带编号鸟，乙区记录 32 只，其中 5 只编号相同。两区实际记录了多少只不同的鸟？\nA. 按记录中的条件计算，结果为 54。\nB. 按记录中的条件计算，结果为 59。\nC. 按记录中的条件计算，结果为 49。",
-  "lastAnswer": "答案：A。同一编号不能计算两遍：27＋32－5＝54 只。",
+  "lastRunAt": "2026-12-23T10:02:16.320Z",
+  "lastSentDate": "2026-12-23",
+  "lastReportDate": "2026-12-23",
+  "lastQuestionId": "advanced-rover-2",
+  "lastQuestion": "计算题：一辆月球车计划每分钟前进 6 米，连续行驶 8 分钟。实际前 2 分钟为了绕开石块，每分钟只走 5 米；其余时间按原速度行驶。它一共前进多少米？\nA. 40 米\nB. 46 米\nC. 48 米",
+  "lastAnswer": "答案：B。前 2 分钟走 2×5=10 米，其余 6 分钟走 6×6=36 米，一共 46 米。",
   "recentQuestionIds": [
-    "reserve-rectangle-perimeter-20773",
     "advanced-rover-0",
     "reserve-unit-conversion-20775",
     "reserve-interval-count-20776",
@@ -41,7 +40,8 @@
     "reserve-thermal-control-20806",
     "reserve-absence-detection-20807",
     "reserve-reverse-operation-20808",
-    "reserve-set-overlap-20809"
+    "reserve-set-overlap-20809",
+    "advanced-rover-2"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -97,7 +97,6 @@
     "concept-exception-arithmetic-bus",
     "reserve-rectangle-perimeter",
     "reserve-range-spread",
-    "concept-exception-arithmetic-rover",
     "reserve-ceiling-capacity",
     "reserve-unit-conversion",
     "reserve-interval-count",
@@ -113,10 +112,10 @@
     "reserve-thermal-control",
     "reserve-absence-detection",
     "reserve-reverse-operation",
-    "reserve-set-overlap"
+    "reserve-set-overlap",
+    "concept-exception-arithmetic-rover"
   ],
   "recentQuestionTags": [
-    "ceiling-capacity",
     "unit-conversion",
     "interval-count",
     "植物",
@@ -131,7 +130,8 @@
     "thermal-control",
     "absence-detection",
     "reverse-operation",
-    "set-overlap"
+    "set-overlap",
+    "航天"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -269,17 +269,15 @@
     "探究题模拟数据比较两种隔热材料准备每组19个相同容器测5次温度材料不同哪种测试更公平a.每组使用相同水量但不同起始温度记录相同时刻的温度b.每组使用不同水量和相同起始温度记录相同时刻的温度c.",
     "探究题模拟数据夜间相机连续拍摄20晚没有记录到某动物；过去另一地点每5晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
     "计算题模拟数据某个样本数量先增加5个再分成3份每份恰好26个根据记录原来有多少个a.按记录中的条件计算结果为83b.按记录中的条件计算结果为31c.按记录中的条件计算结果为73",
-    "计算题模拟数据甲区记录27只带编号鸟乙区记录32只其中5只编号相同两区实际记录了多少只不同的鸟a.按记录中的条件计算结果为54b.按记录中的条件计算结果为59c.按记录中的条件计算结果为49"
+    "计算题模拟数据甲区记录27只带编号鸟乙区记录32只其中5只编号相同两区实际记录了多少只不同的鸟a.按记录中的条件计算结果为54b.按记录中的条件计算结果为59c.按记录中的条件计算结果为49",
+    "计算题一辆月球车计划每分钟前进6米连续行驶8分钟实际前2分钟为了绕开石块每分钟只走5米；其余时间按原速度行驶它一共前进多少米a.40米b.46米c.48米"
   ],
   "lastEncyclopediaIds": [
-    "museum-heritage-monitoring",
-    "museum-io-tidal-heating",
-    "museum-rna-letters"
+    "museum-ink-stick-soot",
+    "museum-antikythera-gears",
+    "museum-bamboo-grass"
   ],
   "recentEncyclopediaIds": [
-    "museum-arch-compression",
-    "museum-nautilus-chambers",
-    "museum-cuneiform-clay",
     "science-solar-fusion",
     "science-seafoam-formation",
     "science-warm-layer-hurricane",
@@ -411,12 +409,12 @@
     "science-water-adhesion",
     "museum-heritage-monitoring",
     "museum-io-tidal-heating",
-    "museum-rna-letters"
+    "museum-rna-letters",
+    "museum-ink-stick-soot",
+    "museum-antikythera-gears",
+    "museum-bamboo-grass"
   ],
   "recentEncyclopediaTags": [
-    "海洋生态",
-    "河流地貌",
-    "古代颜料",
     "海洋",
     "鱼类学",
     "天气",
@@ -431,7 +429,10 @@
     "水的物理",
     "文化遗产",
     "木星",
-    "生命"
+    "生命",
+    "文房",
+    "科技史",
+    "植物"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -479,8 +480,6 @@
     "冰雹常在强雷雨云里形成冰粒被气流反复托起后越长越大",
     "圆周率表示圆的周长和直径的比值常用希腊字母π表示",
     "雪花常呈六角形这和水分子结冰时的排列方式有关",
-    "安提基特拉机械由许多青铜齿轮组成古人用它推算太阳月亮和一些天象的周期",
-    "古代墨块常把松烟或油烟等细小碳粒与胶混合制成加水研磨后才能书写或绘画",
     "三叶虫是已经灭绝的海洋动物身体分成许多节坚硬外壳比较容易形成化石",
     "远洋航海要确定经度需要比较出发地时间和当地时间准确航海钟因此非常重要",
     "季风会随季节改变主要风向能影响一些地区的雨季和旱季",
@@ -492,7 +491,6 @@
     "仙人掌的刺其实是叶子变化而来能减少水分蒸发也能保护自己",
     "黑曜石是一种火山玻璃来自岩浆快速冷却后的天然玻璃质岩石",
     "珊瑚礁由许多珊瑚虫和它们形成的骨骼结构组成是很多海洋生物的家",
-    "竹子虽然长得像树但从分类上看属于禾本科植物也就是草本大家族",
     "土星环主要由冰块岩石碎片和尘埃组成远看像一圈明亮光带",
     "海带和巨藻属于藻类不像陆地植物那样有真正的根茎叶分工",
     "章鱼有三个心脏其中两个主要把血送到鳃一个把血送到全身",
@@ -697,11 +695,13 @@
     "水也会被其他物质的表面吸引这种附着作用能让小水滴暂时挂在松针等物体上",
     "一处地点列入世界遗产名录后仍要持续监测火灾洪水建设活动和游客压力都可能改变它的保存状况",
     "木星等天体的引力会反复拉扯木卫一岩石不断弯曲变形时会产生热量这种现象叫潮汐加热",
-    "rna能保存和传递遗传信息通常使用aucg四种字母其中u叫尿嘧啶"
+    "rna能保存和传递遗传信息通常使用aucg四种字母其中u叫尿嘧啶",
+    "古代墨块常把松烟或油烟等细小碳粒与胶混合制成加水研磨后才能书写或绘画",
+    "安提基特拉机械由许多青铜齿轮组成古人用它推算太阳月亮和一些天象的周期",
+    "竹子虽然长得像树但从分类上看属于禾本科植物也就是草本大家族"
   ],
-  "lastIntroText": "🐬🌈📝 愿你的想法像海浪一样有力量，也像阳光一样明亮！",
+  "lastIntroText": "🌞📚🧡 新知识像一扇小窗，愿它为你照进不一样的光！",
   "recentIntroTexts": [
-    "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
     "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
     "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见",
     "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光",
@@ -730,11 +730,11 @@
     "🌻🫧🚀每学会一个新东西都是给未来的自己存下一颗小太阳",
     "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获",
     "🍑🧩✨世界的知识拼图很大而你今天又会找到新的一块",
-    "🐬🌈📝愿你的想法像海浪一样有力量也像阳光一样明亮"
+    "🐬🌈📝愿你的想法像海浪一样有力量也像阳光一样明亮",
+    "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光"
   ],
-  "lastClosingText": "愿你既能看见科技的力量，也能记得规则、安全和人的判断同样重要。",
+  "lastClosingText": "知识不会一下子长成大树，但每天的一片新叶子都算数。",
   "recentClosingTexts": [
-    "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢",
     "新的知识已经抵达让眼睛休息一下也让大脑安静地整理它们",
     "事实让我们站得稳好奇让我们走得远今天的情报就到这里",
     "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指",
@@ -763,15 +763,15 @@
     "今天的情报到这里愿你带着一个新发现进入今晚心里亮亮的",
     "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情",
     "世界每天都有新变化而你正在一点点长出理解它的力量",
-    "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要"
+    "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要",
+    "知识不会一下子长成大树但每天的一片新叶子都算数"
   ],
   "lastNewsTitles": [
-    "第 1 条小情报：对话王树国：AI时代，大学培养什么样的人？"
+    "第 1 条小情报：固体助推发动机完成百台交付和成功应用",
+    "第 2 条小情报：清华大学公布最新就业去向：制造业能源领域毕业生就业连续七年增长",
+    "第 3 条小情报：人工智能学院召开人工智能通识课程体系与专业人才培养专题研讨会"
   ],
   "recentNewsTitles": [
-    "第 1 条小情报：工大卫星与华智原生签署战略合作协议 布局太空算力新赛道",
-    "第 2 条小情报：复合型汽车人才发展前景广阔 如何抢占智能网联新能源汽车赛道",
-    "第 1 条小情报：工信部：适时开展存量手机直连卫星",
     "第 2 条小情报：儿童坐火车，如何保障安全？",
     "第 1 条小情报：多台望远镜一起找线索，追查一颗中子星的“老家”",
     "第 2 条小情报：天语望远镜第一次睁眼，一张照片装下百万颗恒星",
@@ -828,13 +828,13 @@
     "第 1 条小情报：从育才到用才：吉林大学知联会激活党外知识分子智力资源",
     "第 1 条小情报：跨越山海的教育接力：富宁足球小将踢进全国赛，AI老师进山来",
     "第 1 条小情报：6G正在进入技术验证和标准制定阶段",
-    "第 1 条小情报：对话王树国：AI时代，大学培养什么样的人？"
+    "第 1 条小情报：对话王树国：AI时代，大学培养什么样的人？",
+    "第 1 条小情报：固体助推发动机完成百台交付和成功应用",
+    "第 2 条小情报：清华大学公布最新就业去向：制造业能源领域毕业生就业连续七年增长",
+    "第 3 条小情报：人工智能学院召开人工智能通识课程体系与专业人才培养专题研讨会"
   ],
   "lastContentMode": "news",
   "recentScienceConceptIds": [
-    "museum-arch-compression",
-    "museum-nautilus-chambers",
-    "museum-cuneiform-clay",
     "solar-fusion",
     "seafoam-formation",
     "warm-layer-hurricane",
@@ -966,6 +966,9 @@
     "water-adhesion",
     "museum-heritage-monitoring",
     "museum-io-tidal-heating",
-    "museum-rna-letters"
+    "museum-rna-letters",
+    "museum-ink-stick-soot",
+    "museum-antikythera-gears",
+    "museum-bamboo-grass"
   ]
 }
