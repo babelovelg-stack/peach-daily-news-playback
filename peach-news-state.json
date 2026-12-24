@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-23T10:02:16.320Z",
-  "lastSentDate": "2026-12-23",
-  "lastReportDate": "2026-12-23",
-  "lastQuestionId": "advanced-rover-2",
-  "lastQuestion": "计算题：一辆月球车计划每分钟前进 6 米，连续行驶 8 分钟。实际前 2 分钟为了绕开石块，每分钟只走 5 米；其余时间按原速度行驶。它一共前进多少米？\nA. 40 米\nB. 46 米\nC. 48 米",
-  "lastAnswer": "答案：B。前 2 分钟走 2×5=10 米，其余 6 分钟走 6×6=36 米，一共 46 米。",
+  "lastRunAt": "2026-12-24T10:02:18.762Z",
+  "lastSentDate": "2026-12-24",
+  "lastReportDate": "2026-12-24",
+  "lastQuestionId": "reserve-rectangle-perimeter-20811",
+  "lastQuestion": "计算题（模拟数据）：长方形观察区长 29 米、宽 5 米，四周围一圈绳子，不留开口。根据记录一共需要多少米？\nA. 按记录中的条件计算，结果为 68。\nB. 按记录中的条件计算，结果为 34。\nC. 按记录中的条件计算，结果为 145。",
+  "lastAnswer": "答案：A。四边总长是（长＋宽）×2＝（29＋5）×2＝68 米。",
   "recentQuestionIds": [
-    "advanced-rover-0",
     "reserve-unit-conversion-20775",
     "reserve-interval-count-20776",
     "advanced-tree-ring-3",
@@ -41,7 +40,8 @@
     "reserve-absence-detection-20807",
     "reserve-reverse-operation-20808",
     "reserve-set-overlap-20809",
-    "advanced-rover-2"
+    "advanced-rover-2",
+    "reserve-rectangle-perimeter-20811"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -95,7 +95,6 @@
     "reserve-median-order",
     "reserve-arithmetic-mean",
     "concept-exception-arithmetic-bus",
-    "reserve-rectangle-perimeter",
     "reserve-range-spread",
     "reserve-ceiling-capacity",
     "reserve-unit-conversion",
@@ -113,10 +112,10 @@
     "reserve-absence-detection",
     "reserve-reverse-operation",
     "reserve-set-overlap",
-    "concept-exception-arithmetic-rover"
+    "concept-exception-arithmetic-rover",
+    "reserve-rectangle-perimeter"
   ],
   "recentQuestionTags": [
-    "unit-conversion",
     "interval-count",
     "植物",
     "科学",
@@ -131,7 +130,8 @@
     "absence-detection",
     "reverse-operation",
     "set-overlap",
-    "航天"
+    "航天",
+    "rectangle-perimeter"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -270,17 +270,15 @@
     "探究题模拟数据夜间相机连续拍摄20晚没有记录到某动物；过去另一地点每5晚偶尔能记录到哪种判断更合理a.增加不同位置和时段的观察检查相机能否探测这种动物b.增加原位置同一时段的观察再按记录推测附",
     "计算题模拟数据某个样本数量先增加5个再分成3份每份恰好26个根据记录原来有多少个a.按记录中的条件计算结果为83b.按记录中的条件计算结果为31c.按记录中的条件计算结果为73",
     "计算题模拟数据甲区记录27只带编号鸟乙区记录32只其中5只编号相同两区实际记录了多少只不同的鸟a.按记录中的条件计算结果为54b.按记录中的条件计算结果为59c.按记录中的条件计算结果为49",
-    "计算题一辆月球车计划每分钟前进6米连续行驶8分钟实际前2分钟为了绕开石块每分钟只走5米；其余时间按原速度行驶它一共前进多少米a.40米b.46米c.48米"
+    "计算题一辆月球车计划每分钟前进6米连续行驶8分钟实际前2分钟为了绕开石块每分钟只走5米；其余时间按原速度行驶它一共前进多少米a.40米b.46米c.48米",
+    "计算题模拟数据长方形观察区长29米宽5米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为68b.按记录中的条件计算结果为34c.按记录中的条件计算结果为145"
   ],
   "lastEncyclopediaIds": [
-    "museum-ink-stick-soot",
-    "museum-antikythera-gears",
-    "museum-bamboo-grass"
+    "museum-prism",
+    "museum-nautilus-chambers",
+    "museum-quartz"
   ],
   "recentEncyclopediaIds": [
-    "science-solar-fusion",
-    "science-seafoam-formation",
-    "science-warm-layer-hurricane",
     "science-solar-corona",
     "science-algal-decay-foam",
     "science-underwater-sound-speed",
@@ -412,12 +410,12 @@
     "museum-rna-letters",
     "museum-ink-stick-soot",
     "museum-antikythera-gears",
-    "museum-bamboo-grass"
+    "museum-bamboo-grass",
+    "museum-prism",
+    "museum-nautilus-chambers",
+    "museum-quartz"
   ],
   "recentEncyclopediaTags": [
-    "海洋",
-    "鱼类学",
-    "天气",
     "海洋化学",
     "水文",
     "植物生理",
@@ -432,7 +430,10 @@
     "生命",
     "文房",
     "科技史",
-    "植物"
+    "植物",
+    "光",
+    "海洋生物",
+    "地球"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -494,7 +495,6 @@
     "土星环主要由冰块岩石碎片和尘埃组成远看像一圈明亮光带",
     "海带和巨藻属于藻类不像陆地植物那样有真正的根茎叶分工",
     "章鱼有三个心脏其中两个主要把血送到鳃一个把血送到全身",
-    "三棱镜能把白光分成多种颜色说明白光里包含不同颜色的光",
     "红树林能生活在海边潮间带一些种类有特殊根系帮助呼吸和固定泥沙",
     "鲸鱼用肺呼吸不是用鳃呼吸所以必须定期浮上海面换气",
     "洋流像海里的大河会影响气候鱼群分布和船只航行",
@@ -514,7 +514,6 @@
     "许多蝙蝠会发出高频声音再根据回声判断昆虫和障碍物的位置",
     "地衣不是一种单独植物而是真菌和藻类等生物共同生活形成的",
     "雾是贴近地面的许多小水滴会让远处景物看起来模糊",
-    "石英是地壳中常见矿物玻璃钟表和一些电子设备都可能用到它",
     "青蛙皮肤能帮助呼吸也很怕干燥所以很多青蛙喜欢潮湿环境",
     "许多鸟类骨骼比较轻有些骨头内部有空腔能减轻飞行负担",
     "年轻向日葵会随着太阳方向转动成熟后花盘多朝向固定方向",
@@ -562,7 +561,6 @@
     "保护色能让动物更接近周围环境帮助它躲避敌人或接近猎物",
     "瞳孔会根据光线强弱变大或变小帮助控制进入眼睛的光量",
     "拱桥会把上方重量沿弧形传向两侧桥墩许多石拱因此能跨越较宽的河道",
-    "鹦鹉螺壳内有许多小室它能调节小室里的气体和液体帮助控制浮力",
     "楔形文字常写在湿黏土板上书写者用芦苇杆压出像楔子一样的笔画",
     "太阳核心十分炽热核聚变会把氢变成氦并释放支持太阳发光发热的能量",
     "海水含有蛋白质等有机物风浪搅动时会形成泡沫所以海泡沫并不全是洗涤剂造成的",
@@ -698,11 +696,13 @@
     "rna能保存和传递遗传信息通常使用aucg四种字母其中u叫尿嘧啶",
     "古代墨块常把松烟或油烟等细小碳粒与胶混合制成加水研磨后才能书写或绘画",
     "安提基特拉机械由许多青铜齿轮组成古人用它推算太阳月亮和一些天象的周期",
-    "竹子虽然长得像树但从分类上看属于禾本科植物也就是草本大家族"
+    "竹子虽然长得像树但从分类上看属于禾本科植物也就是草本大家族",
+    "三棱镜能把白光分成多种颜色说明白光里包含不同颜色的光",
+    "鹦鹉螺壳内有许多小室它能调节小室里的气体和液体帮助控制浮力",
+    "石英是地壳中常见矿物玻璃钟表和一些电子设备都可能用到它"
   ],
-  "lastIntroText": "🌞📚🧡 新知识像一扇小窗，愿它为你照进不一样的光！",
+  "lastIntroText": "🌻📖🔎 愿你一直温柔、认真、有主见，心里也住着明亮的光！",
   "recentIntroTexts": [
-    "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
     "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见",
     "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光",
     "🌱🔍💛好奇心正在发芽每一次认真探索都会让它长高一点",
@@ -731,11 +731,11 @@
     "🚀🍓📖小脑袋准备起飞愿今天有惊喜也有让你自豪的新收获",
     "🍑🧩✨世界的知识拼图很大而你今天又会找到新的一块",
     "🐬🌈📝愿你的想法像海浪一样有力量也像阳光一样明亮",
-    "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光"
+    "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光",
+    "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光"
   ],
-  "lastClosingText": "知识不会一下子长成大树，但每天的一片新叶子都算数。",
+  "lastClosingText": "好奇心今天又长高了一点。愿你保持温柔，也保持清醒和勇敢。",
   "recentClosingTexts": [
-    "新的知识已经抵达让眼睛休息一下也让大脑安静地整理它们",
     "事实让我们站得稳好奇让我们走得远今天的情报就到这里",
     "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指",
     "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
@@ -764,15 +764,13 @@
     "小小的知识已经装进口袋愿它在未来某一天帮你看懂更大的事情",
     "世界每天都有新变化而你正在一点点长出理解它的力量",
     "愿你既能看见科技的力量也能记得规则安全和人的判断同样重要",
-    "知识不会一下子长成大树但每天的一片新叶子都算数"
+    "知识不会一下子长成大树但每天的一片新叶子都算数",
+    "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢"
   ],
   "lastNewsTitles": [
-    "第 1 条小情报：固体助推发动机完成百台交付和成功应用",
-    "第 2 条小情报：清华大学公布最新就业去向：制造业能源领域毕业生就业连续七年增长",
-    "第 3 条小情报：人工智能学院召开人工智能通识课程体系与专业人才培养专题研讨会"
+    "第 1 条小情报：专家呼吁： AI时代，教育要跳出单纯的知识传递"
   ],
   "recentNewsTitles": [
-    "第 2 条小情报：儿童坐火车，如何保障安全？",
     "第 1 条小情报：多台望远镜一起找线索，追查一颗中子星的“老家”",
     "第 2 条小情报：天语望远镜第一次睁眼，一张照片装下百万颗恒星",
     "第 1 条小情报：提完锂的矿液里，还能找回两种稀有金属",
@@ -831,13 +829,11 @@
     "第 1 条小情报：对话王树国：AI时代，大学培养什么样的人？",
     "第 1 条小情报：固体助推发动机完成百台交付和成功应用",
     "第 2 条小情报：清华大学公布最新就业去向：制造业能源领域毕业生就业连续七年增长",
-    "第 3 条小情报：人工智能学院召开人工智能通识课程体系与专业人才培养专题研讨会"
+    "第 3 条小情报：人工智能学院召开人工智能通识课程体系与专业人才培养专题研讨会",
+    "第 1 条小情报：专家呼吁： AI时代，教育要跳出单纯的知识传递"
   ],
   "lastContentMode": "news",
   "recentScienceConceptIds": [
-    "solar-fusion",
-    "seafoam-formation",
-    "warm-layer-hurricane",
     "solar-corona",
     "algal-decay-foam",
     "underwater-sound-speed",
@@ -969,6 +965,9 @@
     "museum-rna-letters",
     "museum-ink-stick-soot",
     "museum-antikythera-gears",
-    "museum-bamboo-grass"
+    "museum-bamboo-grass",
+    "museum-prism",
+    "museum-nautilus-chambers",
+    "museum-quartz"
   ]
 }
