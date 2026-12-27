@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-26T10:01:13.307Z",
-  "lastSentDate": "2026-12-26",
-  "lastReportDate": "2026-12-26",
-  "lastQuestionId": "reserve-weighted-count-20813",
-  "lastQuestion": "计算题（模拟数据）：26 盒样本中，24 盒每盒有 5 个，另 2 盒各有 8 个。实际一共有多少个？\nA. 按记录中的条件计算，结果为 130。\nB. 按记录中的条件计算，结果为 133。\nC. 按记录中的条件计算，结果为 136。",
-  "lastAnswer": "答案：C。不能把每盒看成同样多：24×5＋2×8＝136 个。",
+  "lastRunAt": "2026-12-27T10:01:50.581Z",
+  "lastSentDate": "2026-12-27",
+  "lastReportDate": "2026-12-27",
+  "lastQuestionId": "reserve-parallel-work-20814",
+  "lastQuestion": "计算题（模拟数据）：甲装置每小时处理 27 份样本，乙每小时处理 5 份，两台同时工作 5 小时，条件保持相同，一共处理多少份？\nA. 按记录中的条件计算，结果为 32。\nB. 按记录中的条件计算，结果为 160。\nC. 按记录中的条件计算，结果为 135。",
+  "lastAnswer": "答案：B。先合并每小时处理量，再乘时间：（27＋5）×5＝160 份。",
   "recentQuestionIds": [
-    "advanced-tree-ring-3",
     "reserve-median-order-20778",
     "advanced-experiment-5",
     "reserve-arithmetic-mean-20780",
@@ -41,7 +40,8 @@
     "advanced-rover-2",
     "reserve-rectangle-perimeter-20811",
     "reserve-unit-price-20812",
-    "reserve-weighted-count-20813"
+    "reserve-weighted-count-20813",
+    "reserve-parallel-work-20814"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -115,10 +115,10 @@
     "concept-exception-arithmetic-rover",
     "reserve-rectangle-perimeter",
     "reserve-unit-price",
-    "reserve-weighted-count"
+    "reserve-weighted-count",
+    "reserve-parallel-work"
   ],
   "recentQuestionTags": [
-    "科学",
     "repeatability",
     "necessary-condition",
     "counterexample",
@@ -133,7 +133,8 @@
     "航天",
     "rectangle-perimeter",
     "unit-price",
-    "weighted-count"
+    "weighted-count",
+    "parallel-work"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -275,17 +276,15 @@
     "计算题一辆月球车计划每分钟前进6米连续行驶8分钟实际前2分钟为了绕开石块每分钟只走5米；其余时间按原速度行驶它一共前进多少米a.40米b.46米c.48米",
     "计算题模拟数据长方形观察区长29米宽5米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为68b.按记录中的条件计算结果为34c.按记录中的条件计算结果为145",
     "计算题模拟数据同样的试纸甲店5包共125元乙店6包共162元按每包价格比较甲店每包便宜多少元a.按记录中的条件计算结果为10b.按记录中的条件计算结果为12c.按记录中的条件计算结果为2",
-    "计算题模拟数据26盒样本中24盒每盒有5个另2盒各有8个实际一共有多少个a.按记录中的条件计算结果为130b.按记录中的条件计算结果为133c.按记录中的条件计算结果为136"
+    "计算题模拟数据26盒样本中24盒每盒有5个另2盒各有8个实际一共有多少个a.按记录中的条件计算结果为130b.按记录中的条件计算结果为133c.按记录中的条件计算结果为136",
+    "计算题模拟数据甲装置每小时处理27份样本乙每小时处理5份两台同时工作5小时条件保持相同一共处理多少份a.按记录中的条件计算结果为32b.按记录中的条件计算结果为160c.按记录中的条件计算结果"
   ],
   "lastEncyclopediaIds": [
-    "museum-arch-compression",
-    "museum-skin",
-    "museum-bat-echo"
+    "museum-diatom-shells",
+    "museum-lost-wax-casting",
+    "museum-fossil-pollen"
   ],
   "recentEncyclopediaIds": [
-    "science-solar-differential-rotation",
-    "science-coral-animal",
-    "science-wind-driven-currents",
     "museum-tooth-enamel-isotopes",
     "museum-palimpsest-multispectral",
     "museum-pottery-thermoluminescence",
@@ -417,12 +416,12 @@
     "museum-camouflage",
     "museum-arch-compression",
     "museum-skin",
-    "museum-bat-echo"
+    "museum-bat-echo",
+    "museum-diatom-shells",
+    "museum-lost-wax-casting",
+    "museum-fossil-pollen"
   ],
   "recentEncyclopediaTags": [
-    "天文",
-    "海洋物理",
-    "水的物理",
     "文化遗产",
     "木星",
     "生命",
@@ -437,7 +436,10 @@
     "生态",
     "建筑",
     "身体",
-    "动物"
+    "动物",
+    "微体化石",
+    "铸造史",
+    "古生态"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -566,9 +568,6 @@
     "太阳外侧的日冕比我们看到的表面更热说明距离变化与温度的关系不是简单的越远越冷",
     "大量藻类死亡分解后释放的有机物被浪花搅动可能使海岸出现更厚的泡沫",
     "声音在海水中的速度通常比在空气中快海水温度和压力还会改变它的传播情况",
-    "花粉外壁很耐保存科学家会分析沉积物中的古花粉推测过去生长过哪些植物和当时环境",
-    "硅藻有像玻璃一样的微小外壳不同种类喜欢不同水环境沉积物里的硅藻能为过去的水质和气候留下线索",
-    "失蜡法先做蜡模再包上耐火材料熔掉蜡后把金属液倒进空腔能铸出形状复杂纹饰细致的器物",
     "太阳不是坚硬的球体赤道附近自转一圈约需二十五天两极附近转得更慢",
     "珊瑚虽然固定在海底却属于动物；珊瑚虫会用细小触手捕捉水中的食物",
     "风能推动靠近海面的水流动所以海洋表层洋流与上方的风向和风力有关",
@@ -703,11 +702,13 @@
     "保护色能让动物更接近周围环境帮助它躲避敌人或接近猎物",
     "拱桥会把上方重量沿弧形传向两侧桥墩许多石拱因此能跨越较宽的河道",
     "皮肤是人体很大的器官能保护身体感受温度也能减少水分流失",
-    "许多蝙蝠会发出高频声音再根据回声判断昆虫和障碍物的位置"
+    "许多蝙蝠会发出高频声音再根据回声判断昆虫和障碍物的位置",
+    "硅藻有像玻璃一样的微小外壳不同种类喜欢不同水环境沉积物里的硅藻能为过去的水质和气候留下线索",
+    "失蜡法先做蜡模再包上耐火材料熔掉蜡后把金属液倒进空腔能铸出形状复杂纹饰细致的器物",
+    "花粉外壁很耐保存科学家会分析沉积物中的古花粉推测过去生长过哪些植物和当时环境"
   ],
-  "lastIntroText": "🌙🍓🧭 愿今天的新发现陪着你，走向一个更开阔、更有趣的世界！",
+  "lastIntroText": "🎒🦋💛 愿今天的知识像一只小蝴蝶，轻轻落进你的记忆里！",
   "recentIntroTexts": [
-    "🌱🔍💛好奇心正在发芽每一次认真探索都会让它长高一点",
     "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
     "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
@@ -736,11 +737,11 @@
     "🌞📚🧡新知识像一扇小窗愿它为你照进不一样的光",
     "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
-    "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界"
+    "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
+    "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里"
   ],
-  "lastClosingText": "愿今天学到的知识，像一盏小灯，照亮以后遇到的相似问题。",
+  "lastClosingText": "事实让我们站得稳，好奇让我们走得远。今天的情报就到这里。",
   "recentClosingTexts": [
-    "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
     "一个事实一条原理一点思考已经让今天变得很有收获",
     "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
     "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
@@ -769,14 +770,13 @@
     "知识不会一下子长成大树但每天的一片新叶子都算数",
     "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢",
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
-    "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题"
+    "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
+    "事实让我们站得稳好奇让我们走得远今天的情报就到这里"
   ],
   "lastNewsTitles": [
-    "第 1 条小情报：徐特立职业教育思想对新文科毕业生就业的启示",
-    "第 2 条小情报：探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚"
+    "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼"
   ],
   "recentNewsTitles": [
-    "第 2 条小情报：向深海真菌学一招，让二氧化碳参与制造新分子",
     "第 1 条小情报：桃子果肉为什么会变红？科学家找到一处“刹车”",
     "第 2 条小情报：海上发射一箭九星，这次送上天的卫星合计超过3吨",
     "第 1 条小情报：小小玉净虫化石，为海星的远古亲缘补上线索",
@@ -835,13 +835,11 @@
     "第 1 条小情报：专家呼吁： AI时代，教育要跳出单纯的知识传递",
     "第 1 条小情报：学校赴AIGC行业人才论坛开展现场教学",
     "第 1 条小情报：徐特立职业教育思想对新文科毕业生就业的启示",
-    "第 2 条小情报：探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚"
+    "第 2 条小情报：探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
+    "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼"
   ],
   "lastContentMode": "news",
   "recentScienceConceptIds": [
-    "solar-differential-rotation",
-    "coral-animal",
-    "wind-driven-currents",
     "museum-tooth-enamel-isotopes",
     "museum-palimpsest-multispectral",
     "museum-pottery-thermoluminescence",
@@ -973,6 +971,9 @@
     "museum-camouflage",
     "museum-arch-compression",
     "museum-skin",
-    "museum-bat-echo"
+    "museum-bat-echo",
+    "museum-diatom-shells",
+    "museum-lost-wax-casting",
+    "museum-fossil-pollen"
   ]
 }
