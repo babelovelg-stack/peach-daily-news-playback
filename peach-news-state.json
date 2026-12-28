@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-27T10:01:50.581Z",
-  "lastSentDate": "2026-12-27",
-  "lastReportDate": "2026-12-27",
-  "lastQuestionId": "reserve-parallel-work-20814",
-  "lastQuestion": "计算题（模拟数据）：甲装置每小时处理 27 份样本，乙每小时处理 5 份，两台同时工作 5 小时，条件保持相同，一共处理多少份？\nA. 按记录中的条件计算，结果为 32。\nB. 按记录中的条件计算，结果为 160。\nC. 按记录中的条件计算，结果为 135。",
-  "lastAnswer": "答案：B。先合并每小时处理量，再乘时间：（27＋5）×5＝160 份。",
+  "lastRunAt": "2026-12-28T10:01:42.648Z",
+  "lastSentDate": "2026-12-28",
+  "lastReportDate": "2026-12-28",
+  "lastQuestionId": "advanced-experiment-7",
+  "lastQuestion": "探究题：小明想研究晒太阳会不会让水蒸发得更快。甲杯 110 毫升水，放在太阳下，3 小时少了 35 毫升；乙杯 90 毫升水，放在阴凉处，3 小时少了 25 毫升。要重新做得更公平，最应该怎么改？\nA. 把观察时间从 3 小时延长到 6 小时，但两杯开始水量仍不同\nB. 多放几个杯子一起测，但太阳下的杯子仍装更多水\nC. 两个相同杯子装一样多的水，只保留太阳下和阴凉处不同",
+  "lastAnswer": "答案：C。要比较阳光的影响，杯子和开始水量要尽量一样，主要只改变放太阳下还是阴凉处。延长观察时间或增加杯子数量，如果开始水量仍不同，还是没有解决关键问题。",
   "recentQuestionIds": [
-    "reserve-median-order-20778",
     "advanced-experiment-5",
     "reserve-arithmetic-mean-20780",
     "reserve-repeatability-20781",
@@ -41,7 +40,8 @@
     "reserve-rectangle-perimeter-20811",
     "reserve-unit-price-20812",
     "reserve-weighted-count-20813",
-    "reserve-parallel-work-20814"
+    "reserve-parallel-work-20814",
+    "advanced-experiment-7"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -100,7 +100,6 @@
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
-    "concept-control-variable-evaporation",
     "reserve-repeatability",
     "reserve-necessary-condition",
     "reserve-counterexample",
@@ -116,10 +115,10 @@
     "reserve-rectangle-perimeter",
     "reserve-unit-price",
     "reserve-weighted-count",
-    "reserve-parallel-work"
+    "reserve-parallel-work",
+    "concept-control-variable-evaporation"
   ],
   "recentQuestionTags": [
-    "repeatability",
     "necessary-condition",
     "counterexample",
     "zero-offset",
@@ -134,7 +133,8 @@
     "rectangle-perimeter",
     "unit-price",
     "weighted-count",
-    "parallel-work"
+    "parallel-work",
+    "科学"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -277,17 +277,15 @@
     "计算题模拟数据长方形观察区长29米宽5米四周围一圈绳子不留开口根据记录一共需要多少米a.按记录中的条件计算结果为68b.按记录中的条件计算结果为34c.按记录中的条件计算结果为145",
     "计算题模拟数据同样的试纸甲店5包共125元乙店6包共162元按每包价格比较甲店每包便宜多少元a.按记录中的条件计算结果为10b.按记录中的条件计算结果为12c.按记录中的条件计算结果为2",
     "计算题模拟数据26盒样本中24盒每盒有5个另2盒各有8个实际一共有多少个a.按记录中的条件计算结果为130b.按记录中的条件计算结果为133c.按记录中的条件计算结果为136",
-    "计算题模拟数据甲装置每小时处理27份样本乙每小时处理5份两台同时工作5小时条件保持相同一共处理多少份a.按记录中的条件计算结果为32b.按记录中的条件计算结果为160c.按记录中的条件计算结果"
+    "计算题模拟数据甲装置每小时处理27份样本乙每小时处理5份两台同时工作5小时条件保持相同一共处理多少份a.按记录中的条件计算结果为32b.按记录中的条件计算结果为160c.按记录中的条件计算结果",
+    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯110毫升水放在太阳下3小时少了35毫升；乙杯90毫升水放在阴凉处3小时少了25毫升要重新做得更公平最应该怎么改a.把观察时间从3小时延长到6小时"
   ],
   "lastEncyclopediaIds": [
-    "museum-diatom-shells",
-    "museum-lost-wax-casting",
-    "museum-fossil-pollen"
+    "museum-electricity",
+    "museum-season-tilt",
+    "museum-glass"
   ],
   "recentEncyclopediaIds": [
-    "museum-tooth-enamel-isotopes",
-    "museum-palimpsest-multispectral",
-    "museum-pottery-thermoluminescence",
     "museum-herbarium-label",
     "museum-magnetic-declination",
     "museum-papyrus-cross-layers",
@@ -419,12 +417,12 @@
     "museum-bat-echo",
     "museum-diatom-shells",
     "museum-lost-wax-casting",
-    "museum-fossil-pollen"
+    "museum-fossil-pollen",
+    "museum-electricity",
+    "museum-season-tilt",
+    "museum-glass"
   ],
   "recentEncyclopediaTags": [
-    "文化遗产",
-    "木星",
-    "生命",
     "文房",
     "科技史",
     "植物",
@@ -439,7 +437,10 @@
     "动物",
     "微体化石",
     "铸造史",
-    "古生态"
+    "古生态",
+    "电",
+    "天文",
+    "材料"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -492,7 +493,6 @@
     "季风会随季节改变主要风向能影响一些地区的雨季和旱季",
     "叶片上的气孔由一对保卫细胞围成能调节二氧化碳进入和水蒸气离开",
     "影子是光被不透明物体挡住后形成的暗区光源位置会影响影子方向",
-    "静电会让头发被梳子吸起来是电荷聚集造成的现象",
     "回声是声音遇到墙壁山谷等障碍物后反射回来形成的",
     "仙人掌的刺其实是叶子变化而来能减少水分蒸发也能保护自己",
     "黑曜石是一种火山玻璃来自岩浆快速冷却后的天然玻璃质岩石",
@@ -538,7 +538,6 @@
     "免疫系统像身体里的守卫队会识别并清除许多外来病原体",
     "海豚睡觉时可以让一半大脑休息另一半保持警觉来呼吸和游动",
     "物体在水里会受到向上的浮力船能浮起来和浮力有关",
-    "普通玻璃常由含硅砂等原料高温熔化后冷却形成",
     "松果鳞片在干燥时容易张开潮湿时会合拢和空气湿度有关",
     "声音需要空气水或固体等介质传播在真空里不能像光那样传播",
     "纸由细小纤维交织而成纤维越均匀纸面通常越平整",
@@ -551,7 +550,6 @@
     "蝴蝶的脚上有感受味道的结构能帮助它判断叶子适不适合产卵",
     "合金由两种或多种元素组成常比单一金属更适合制造工具",
     "红细胞中间较薄这种形状能帮助它通过细小血管并运输氧气",
-    "四季变化主要和地球自转轴倾斜有关不是因为地球离太阳忽远忽近",
     "热量通常会从温度高的地方传到温度低的地方直到差别变小",
     "野生企鹅主要生活在南半球北极没有自然分布的企鹅",
     "湿地像天然海绵能储存水分也能帮助过滤部分污染物",
@@ -705,11 +703,13 @@
     "许多蝙蝠会发出高频声音再根据回声判断昆虫和障碍物的位置",
     "硅藻有像玻璃一样的微小外壳不同种类喜欢不同水环境沉积物里的硅藻能为过去的水质和气候留下线索",
     "失蜡法先做蜡模再包上耐火材料熔掉蜡后把金属液倒进空腔能铸出形状复杂纹饰细致的器物",
-    "花粉外壁很耐保存科学家会分析沉积物中的古花粉推测过去生长过哪些植物和当时环境"
+    "花粉外壁很耐保存科学家会分析沉积物中的古花粉推测过去生长过哪些植物和当时环境",
+    "静电会让头发被梳子吸起来是电荷聚集造成的现象",
+    "四季变化主要和地球自转轴倾斜有关不是因为地球离太阳忽远忽近",
+    "普通玻璃常由含硅砂等原料高温熔化后冷却形成"
   ],
-  "lastIntroText": "🎒🦋💛 愿今天的知识像一只小蝴蝶，轻轻落进你的记忆里！",
+  "lastIntroText": "⭐️🍓📚 今天也给自己一个大拇指：每一点进步，都值得被好好看见！",
   "recentIntroTexts": [
-    "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
     "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
     "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
@@ -738,11 +738,11 @@
     "🌻📖🔎愿你一直温柔认真有主见心里也住着明亮的光",
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
     "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
-    "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里"
+    "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
+    "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见"
   ],
-  "lastClosingText": "事实让我们站得稳，好奇让我们走得远。今天的情报就到这里。",
+  "lastClosingText": "今天又认识了世界的一小角。晚安之前，给认真思考的自己一个大拇指。",
   "recentClosingTexts": [
-    "一个事实一条原理一点思考已经让今天变得很有收获",
     "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
     "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
     "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
@@ -771,14 +771,14 @@
     "好奇心今天又长高了一点愿你保持温柔也保持清醒和勇敢",
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
     "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
-    "事实让我们站得稳好奇让我们走得远今天的情报就到这里"
+    "事实让我们站得稳好奇让我们走得远今天的情报就到这里",
+    "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指"
   ],
   "lastNewsTitles": [
-    "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼"
+    "第 1 条小情报：AI会取代老师吗？",
+    "第 2 条小情报：宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”"
   ],
   "recentNewsTitles": [
-    "第 1 条小情报：桃子果肉为什么会变红？科学家找到一处“刹车”",
-    "第 2 条小情报：海上发射一箭九星，这次送上天的卫星合计超过3吨",
     "第 1 条小情报：小小玉净虫化石，为海星的远古亲缘补上线索",
     "第 2 条小情报：给原子层安排滑行方向，先在“数字实验室”里验证",
     "第 1 条小情报：地球的淡水“存款”在减少，不能只看今天下没下雨",
@@ -836,13 +836,12 @@
     "第 1 条小情报：学校赴AIGC行业人才论坛开展现场教学",
     "第 1 条小情报：徐特立职业教育思想对新文科毕业生就业的启示",
     "第 2 条小情报：探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
-    "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼"
+    "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼",
+    "第 1 条小情报：AI会取代老师吗？",
+    "第 2 条小情报：宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”"
   ],
   "lastContentMode": "news",
   "recentScienceConceptIds": [
-    "museum-tooth-enamel-isotopes",
-    "museum-palimpsest-multispectral",
-    "museum-pottery-thermoluminescence",
     "museum-herbarium-label",
     "museum-magnetic-declination",
     "museum-papyrus-cross-layers",
@@ -974,6 +973,9 @@
     "museum-bat-echo",
     "museum-diatom-shells",
     "museum-lost-wax-casting",
-    "museum-fossil-pollen"
+    "museum-fossil-pollen",
+    "museum-electricity",
+    "museum-season-tilt",
+    "museum-glass"
   ]
 }
