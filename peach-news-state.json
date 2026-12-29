@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-28T10:01:42.648Z",
-  "lastSentDate": "2026-12-28",
-  "lastReportDate": "2026-12-28",
-  "lastQuestionId": "advanced-experiment-7",
-  "lastQuestion": "探究题：小明想研究晒太阳会不会让水蒸发得更快。甲杯 110 毫升水，放在太阳下，3 小时少了 35 毫升；乙杯 90 毫升水，放在阴凉处，3 小时少了 25 毫升。要重新做得更公平，最应该怎么改？\nA. 把观察时间从 3 小时延长到 6 小时，但两杯开始水量仍不同\nB. 多放几个杯子一起测，但太阳下的杯子仍装更多水\nC. 两个相同杯子装一样多的水，只保留太阳下和阴凉处不同",
-  "lastAnswer": "答案：C。要比较阳光的影响，杯子和开始水量要尽量一样，主要只改变放太阳下还是阴凉处。延长观察时间或增加杯子数量，如果开始水量仍不同，还是没有解决关键问题。",
+  "lastRunAt": "2026-12-29T10:02:08.820Z",
+  "lastSentDate": "2026-12-29",
+  "lastReportDate": "2026-12-29",
+  "lastQuestionId": "reserve-repeatability-20816",
+  "lastQuestion": "探究题（模拟数据）：同一长度测 29 次，多数记录在 50 毫米附近，一次记录为 70 毫米。判断这次异常，下一步更合理的是哪种？\nA. 把异常值保留在记录中，先按全部数据计算一次平均\nB. 增加另一种长度的测量次数，再比较两种长度的记录\nC. 检查仪器和操作方法，再用相同方法多次复测并记录",
+  "lastAnswer": "答案：C。先查明异常来源并复测，既不随意删除数据，也不让一个异常值主导结论。",
   "recentQuestionIds": [
-    "advanced-experiment-5",
     "reserve-arithmetic-mean-20780",
     "reserve-repeatability-20781",
     "reserve-necessary-condition-20782",
@@ -41,7 +40,8 @@
     "reserve-unit-price-20812",
     "reserve-weighted-count-20813",
     "reserve-parallel-work-20814",
-    "advanced-experiment-7"
+    "advanced-experiment-7",
+    "reserve-repeatability-20816"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -100,7 +100,6 @@
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
-    "reserve-repeatability",
     "reserve-necessary-condition",
     "reserve-counterexample",
     "reserve-zero-offset",
@@ -116,10 +115,10 @@
     "reserve-unit-price",
     "reserve-weighted-count",
     "reserve-parallel-work",
-    "concept-control-variable-evaporation"
+    "concept-control-variable-evaporation",
+    "reserve-repeatability"
   ],
   "recentQuestionTags": [
-    "necessary-condition",
     "counterexample",
     "zero-offset",
     "time-confounding",
@@ -134,7 +133,8 @@
     "unit-price",
     "weighted-count",
     "parallel-work",
-    "科学"
+    "科学",
+    "repeatability"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -278,17 +278,15 @@
     "计算题模拟数据同样的试纸甲店5包共125元乙店6包共162元按每包价格比较甲店每包便宜多少元a.按记录中的条件计算结果为10b.按记录中的条件计算结果为12c.按记录中的条件计算结果为2",
     "计算题模拟数据26盒样本中24盒每盒有5个另2盒各有8个实际一共有多少个a.按记录中的条件计算结果为130b.按记录中的条件计算结果为133c.按记录中的条件计算结果为136",
     "计算题模拟数据甲装置每小时处理27份样本乙每小时处理5份两台同时工作5小时条件保持相同一共处理多少份a.按记录中的条件计算结果为32b.按记录中的条件计算结果为160c.按记录中的条件计算结果",
-    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯110毫升水放在太阳下3小时少了35毫升；乙杯90毫升水放在阴凉处3小时少了25毫升要重新做得更公平最应该怎么改a.把观察时间从3小时延长到6小时"
+    "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯110毫升水放在太阳下3小时少了35毫升；乙杯90毫升水放在阴凉处3小时少了25毫升要重新做得更公平最应该怎么改a.把观察时间从3小时延长到6小时",
+    "探究题模拟数据同一长度测29次多数记录在50毫米附近一次记录为70毫米判断这次异常下一步更合理的是哪种a.把异常值保留在记录中先按全部数据计算一次平均b.增加另一种长度的测量次数再比较两种长度"
   ],
   "lastEncyclopediaIds": [
-    "museum-electricity",
-    "museum-season-tilt",
-    "museum-glass"
+    "museum-palimpsest-multispectral",
+    "museum-tooth-enamel-isotopes",
+    "museum-pottery-thermoluminescence"
   ],
   "recentEncyclopediaIds": [
-    "museum-herbarium-label",
-    "museum-magnetic-declination",
-    "museum-papyrus-cross-layers",
     "science-solar-galactic-orbit",
     "science-coral-algae-symbiosis",
     "science-tidal-current-prediction",
@@ -420,12 +418,12 @@
     "museum-fossil-pollen",
     "museum-electricity",
     "museum-season-tilt",
-    "museum-glass"
+    "museum-glass",
+    "museum-palimpsest-multispectral",
+    "museum-tooth-enamel-isotopes",
+    "museum-pottery-thermoluminescence"
   ],
   "recentEncyclopediaTags": [
-    "文房",
-    "科技史",
-    "植物",
     "光",
     "海洋生物",
     "地球",
@@ -440,7 +438,10 @@
     "古生态",
     "电",
     "天文",
-    "材料"
+    "材料",
+    "古籍保护",
+    "生物考古",
+    "考古科学"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -569,9 +570,6 @@
     "太阳不是坚硬的球体赤道附近自转一圈约需二十五天两极附近转得更慢",
     "珊瑚虽然固定在海底却属于动物；珊瑚虫会用细小触手捕捉水中的食物",
     "风能推动靠近海面的水流动所以海洋表层洋流与上方的风向和风力有关",
-    "牙釉质形成后很少改变其中锶氧等同位素比例能与当地岩石和饮水比较帮助推测人或动物小时候生活过的大致地区",
-    "覆写手稿把旧文字刮掉后再次书写多光谱成像会利用墨迹和纸张在不同波长下反光不同让肉眼难见的旧字重新显现",
-    "陶器受热烧制后会重新积累辐射能量实验室再次加热时测量微弱发光可以帮助估算它上次烧制的大致年代",
     "植物标本会把采到的植物压平干燥并贴上地点和日期标签研究者能比较不同时代的标本追踪植物分布怎样变化",
     "指南针指向的磁北与地图上的正北通常并不完全重合两者之间的夹角叫磁偏角而且会随地点和时间缓慢改变",
     "古埃及纸莎草纸会把植物茎里的薄片横竖交叠再压紧晾干；交叉排列能让书写材料在两个方向都更结实",
@@ -706,11 +704,13 @@
     "花粉外壁很耐保存科学家会分析沉积物中的古花粉推测过去生长过哪些植物和当时环境",
     "静电会让头发被梳子吸起来是电荷聚集造成的现象",
     "四季变化主要和地球自转轴倾斜有关不是因为地球离太阳忽远忽近",
-    "普通玻璃常由含硅砂等原料高温熔化后冷却形成"
+    "普通玻璃常由含硅砂等原料高温熔化后冷却形成",
+    "覆写手稿把旧文字刮掉后再次书写多光谱成像会利用墨迹和纸张在不同波长下反光不同让肉眼难见的旧字重新显现",
+    "牙釉质形成后很少改变其中锶氧等同位素比例能与当地岩石和饮水比较帮助推测人或动物小时候生活过的大致地区",
+    "陶器受热烧制后会重新积累辐射能量实验室再次加热时测量微弱发光可以帮助估算它上次烧制的大致年代"
   ],
-  "lastIntroText": "⭐️🍓📚 今天也给自己一个大拇指：每一点进步，都值得被好好看见！",
+  "lastIntroText": "🎒💛🌼 愿你像小太阳一样，心里温暖，脚下勇敢，还一直闪闪发光！",
   "recentIntroTexts": [
-    "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
     "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
     "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
     "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现",
@@ -739,11 +739,11 @@
     "🐝🌿📚一点点新知识会慢慢酿成大本领今天也会有甜甜的收获",
     "🌙🍓🧭愿今天的新发现陪着你走向一个更开阔更有趣的世界",
     "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
-    "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见"
+    "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见",
+    "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光"
   ],
-  "lastClosingText": "今天又认识了世界的一小角。晚安之前，给认真思考的自己一个大拇指。",
+  "lastClosingText": "愿你记住：不确定时愿意继续核对，是一种很可靠的聪明。",
   "recentClosingTexts": [
-    "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发",
     "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
     "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
     "把事实分清把理由想透今天的好奇心又向前走了一步",
@@ -772,14 +772,13 @@
     "今天的探索告一段落愿认真好奇和善意继续陪着你",
     "愿今天学到的知识像一盏小灯照亮以后遇到的相似问题",
     "事实让我们站得稳好奇让我们走得远今天的情报就到这里",
-    "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指"
+    "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指",
+    "愿你记住不确定时愿意继续核对是一种很可靠的聪明"
   ],
   "lastNewsTitles": [
-    "第 1 条小情报：AI会取代老师吗？",
-    "第 2 条小情报：宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”"
+    "第 1 条小情报：7国青年在合肥科学岛了解人造太阳"
   ],
   "recentNewsTitles": [
-    "第 1 条小情报：小小玉净虫化石，为海星的远古亲缘补上线索",
     "第 2 条小情报：给原子层安排滑行方向，先在“数字实验室”里验证",
     "第 1 条小情报：地球的淡水“存款”在减少，不能只看今天下没下雨",
     "第 2 条小情报：卫星导航也要验明身份，伽利略测试识别假信号",
@@ -838,13 +837,11 @@
     "第 2 条小情报：探访“天山”发动机研制团队：多专业多学科多地域人才集结攻坚",
     "第 1 条小情报：趣探AI世界！小柳社区“智慧游乐园”科普课堂开讲- 鼓楼",
     "第 1 条小情报：AI会取代老师吗？",
-    "第 2 条小情报：宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”"
+    "第 2 条小情报：宁夏打通儿童福利机构收留抚养儿童成年安置 “最后一公里”",
+    "第 1 条小情报：7国青年在合肥科学岛了解人造太阳"
   ],
   "lastContentMode": "news",
   "recentScienceConceptIds": [
-    "museum-herbarium-label",
-    "museum-magnetic-declination",
-    "museum-papyrus-cross-layers",
     "solar-galactic-orbit",
     "coral-algae-symbiosis",
     "tidal-current-prediction",
@@ -976,6 +973,9 @@
     "museum-fossil-pollen",
     "museum-electricity",
     "museum-season-tilt",
-    "museum-glass"
+    "museum-glass",
+    "museum-palimpsest-multispectral",
+    "museum-tooth-enamel-isotopes",
+    "museum-pottery-thermoluminescence"
   ]
 }
