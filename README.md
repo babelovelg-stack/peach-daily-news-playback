@@ -36,6 +36,8 @@
 
 自北京时间 **2026-11-19 18:00 这一期**起，在原有新闻源上补充中新网文化、体育、滚动和人民网文化。侧重动画展映与绘本插画奖、数字文博、国产制造的赛事突破、机器人竞赛任务，以及公共服务和影响儿童家庭的政策变化。分类看报道的主体和具体进展，不靠固定人名、品牌或热度；没有足够事实或没有合格稿时，不为分类凑数。按期次截止点启用，历史期次不变。
 
+自北京时间 **2026-12-30 18:00 这一期**起，新增中新网健康和生活源。优先选择有明确进展的时政、社会民生稿，兼顾其他合格题材，保留完整人工稿优先规则。每个新闻日期只精讲第一条，正文约 450–600 字（以完整事实为先，不设凑字数门槛），其余简讲。用生活情境解释一项公共价值，区分建议、试点、施行与实际效果。主稿随附一道二选一材料题、找线索提示、当期答案与辨析、具体建议；邮件、播放页和朗读保持一致。这道练习独立于原探索题，不替换次日答案，科普版不添加练习。见[模拟样稿](docs/superpowers/specs/2026-12-29-civic-brief-example.md)。
+
 ### 唯一的零新闻科普例外
 
 采集成功且逐条通过时效、儿童适宜性、具体解释、语义质量、来源与去重检查的新闻恰好为 **0 条** 时，当期使用“儿童科学知识版”。只有 1 条时仍是新闻版，正常日报、测试与合并补发均以 1 条／1 来源为最低门槛；新闻版不允许零条，且其他检查仍须全部通过。成功解析的空 feed 可以证明零候选；所有 feed 失败时，只有真正合格的新鲜人工稿才能维持新闻模式，旧 JSON 不能掩盖采集失败。临时超时、429 或 5xx 重试后未解决，不得被当作零新闻质量结论。
@@ -268,6 +270,8 @@ Automated gates reject:
 When a gate fails, the workflow stops. It must never invent news, reduce standards, or reuse recent content merely to send on time.
 
 Starting with the **2026-11-19 18:00 Asia/Shanghai issue**, add China News Service culture, sports and rolling news, and People's Daily Online culture to the existing feeds. Look for animation screenings, illustration awards, digital museum projects, domestic manufacturers' racing results, robotics competition tasks, public services, and policy changes affecting families. Classify the reported event, not just a familiar name, brand or viral headline. Categories have no quota. Activation follows the issue cutoff, not the runner's clock, so earlier issues retain their previous scope.
+
+Starting with the **2026-12-30 18:00 Asia/Shanghai issue**, include China News Service health and everyday-life feeds. Prefer concrete public policy and community developments, retaining other eligible topics and the complete edited issue rule. Each news date has one expanded lead (about 450–600 Chinese characters, not a length quota); other stories stay short. A familiar example illustrates one civic concept, distinguishing proposals, trials, implementation and measured outcomes. Email, playback page and narration share one two-choice exercise with a clue, same-issue answer, explanation of both choices and practical advice. It does not replace the existing exploration quiz or change its next-day answer. Science editions omit the extra exercise. See the [illustrative example](docs/superpowers/specs/2026-12-29-civic-brief-example.md).
 
 ### The narrow zero-news science exception
 

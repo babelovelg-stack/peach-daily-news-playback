@@ -1,3 +1,5 @@
+import {civicAngle, civicEnabled} from './peach-civic-topics.mjs';
+
 // Compare the report cutoff (including for backfills), never the runner's clock.
 const FIRST_CUTOFF = Date.parse('2026-11-19T18:00:00+08:00');
 export const expandedFocusEnabled = asOf => +new Date(asOf) >= FIRST_CUTOFF;
@@ -8,7 +10,12 @@ const focusFeeds = [
   ['社会', '中国新闻网体育', 'https://www.chinanews.com.cn/rss/sports.xml'],
   ['时政', '中国新闻网滚动', 'https://www.chinanews.com.cn/rss/scroll-news.xml']
 ].map(([category,name,url])=>({category,name,url,weight:9,focusOnly:true,publisher:name.startsWith('人民网')?'人民网':'中国新闻网'}));
-export const feedsForIssue = (base,asOf) => expandedFocusEnabled(asOf) ? [...base,...focusFeeds] : base;
+const civicFeeds = [
+  ['健康','health'], ['生活','life']
+].map(([name,id])=>({category:'社会',name:'中国新闻网'+name,url:'https://www.chinanews.com.cn/rss/'+id+'.xml',
+  weight:9,focusOnly:true,publisher:'中国新闻网'}));
+export const feedsForIssue = (base,asOf) => expandedFocusEnabled(asOf)
+  ? [...base,...focusFeeds,...(civicEnabled(asOf) ? civicFeeds : [])] : base;
 
 // Match an event, not a famous name. Explanations distinguish what was observed
 // from what a reader could investigate; they never supply results or policy terms.
@@ -39,6 +46,10 @@ const angles = [
 export const focusNoise = text => /限时抢购|购票链接|优惠码|品牌盛典|招商加盟|直播带货|票房预测|预售冲榜|付费投票|往年回顾|旧闻重温/.test(text);
 export function editorialAngle(title,asOf,description='') {
   if (!expandedFocusEnabled(asOf) || focusNoise(title+' '+description)) return undefined;
+  if (civicEnabled(asOf)) {
+    const civic = civicAngle(title,description);
+    if (civic) return civic;
+  }
   const details=description.split(/[。！？；\n]/u);
   return angles.find(({subject,event})=>subject.test(title) && (event.test(title) ||
     details.some(sentence=>subject.test(sentence) && event.test(sentence))));

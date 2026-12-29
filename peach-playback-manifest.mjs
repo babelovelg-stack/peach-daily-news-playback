@@ -100,6 +100,7 @@ export function validatePreparedContent({audit,emailText,emailHtml,assets}) {
   const knowledgeCount=[...emailText.matchAll(/^\d+\.\s*【[^】]+】/gm)].length;
   if(knowledgeCount!==audit.issues.length*3) throw new Error('Unexpected science/knowledge count');
   const previousAnswerEnds={emailText:0,emailHtml:0,html:0};
+  const teachingEnds={emailText:0,emailHtml:0,html:0,speech:0};
   for(const [issueIndex,issue] of audit.issues.entries()){
     const dateText=issue.dateKey.split('-').map(Number);
     const chineseDate=`${dateText[0]}年${dateText[1]}月${dateText[2]}日`;
@@ -119,8 +120,13 @@ export function validatePreparedContent({audit,emailText,emailHtml,assets}) {
       }
       if(issue.contentMode==='science' && (!emailText.includes(item.link)||!emailHtml.includes(item.link)||!html.includes(item.link))) throw new Error('Missing science source link');
     }
-    for(const item of issue.newsItems){
+    for(const [index,item] of issue.newsItems.entries()){
       for(const field of ['title','summary','value','impact']) for(const [label,value] of Object.entries({emailText,emailHtml,html,speech})) contains(value,item[field],label+' news '+field);
+      for (const line of approvedIssues[issueIndex].blocks[index].lines.slice(3)) {
+        for(const [label,value] of Object.entries({emailText,emailHtml,html,speech})) {
+          teachingEnds[label]=contains(value,line.text,label+' '+line.label,teachingEnds[label]);
+        }
+      }
     }
     contains(emailText,issue.question.q,'email quiz');
     // HTML separates the question stem and options into elements.

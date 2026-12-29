@@ -54,6 +54,28 @@ async function newsMessage(merged=false,count=2){
   const collect=async date=>+date===+asOf?news:Object.assign([],{selectionEvidence:{qualifiedCount:0,curatedCount:0,qualified:[],candidates:[],rejected:[],collectionSucceeded:true,feeds:[{feedId:'feed-0',status:'success',parsedCount:0}]}});
   return buildMergedBackfillEmail([asOf,new Date('2026-10-14T10:00:00Z')],state,{collect});
 }
+test('guided current-affairs answers must survive email, playback and merged repeats',async t=>{
+  const dates=['2026-12-30','2026-12-31'].map(key=>new Date(key+'T18:00:00+08:00'));
+  const prior={lastQuestion:'计算题：三组同学，每组四人，共有多少人？\nA. 7人\nB. 12人\nC. 15人',lastAnswer:'答案：B。三乘四等于十二。',lastSentDate:'2026-12-29'};
+  const collect=async (date,state)=>{
+    const [title,description]=+date===+dates[0]
+      ? ['公共图书馆条例草案发布并征求意见','公共图书馆条例草案列出面向儿童的借阅安排，读者可以在规定时间内提交意见。']
+      : ['医保报销新规公开征求意见','医保报销新规草案列出门诊费用的报销范围，居民可在月底前提出意见。'];
+    const story={title,description,published:+date-3600000,link:'https://example.test/'+date.getTime(),feed:'测试报',publisher:'测试报',domain:'example.test',weight:20};
+    return collectNews(date,state,{curatedItems:[story],feedList:[],fetchImpl:async()=>new Response('article')});
+  };
+  const msg=await buildMergedBackfillEmail(dates,prior,{collect});
+  const f=await fixture(t,msg);
+  const practice=msg.playbackData.blocks[0].lines.slice(-4);
+  assert.equal(practice[1].text,msg.playbackData.blocks[1].lines.at(-3).text);
+  await f.run();
+  assert.equal(f.sent(),1);
+  for(const line of practice) {
+    await fs.writeFile(path.join(f.dir,'peach-daily-news.txt'),msg.text.replace(line.text,''));
+    await assert.rejects(f.run(),/Prepared content missing/);
+    assert.equal(f.sent(),1);
+  }
+});
 test('actual sender accepts one qualified daily story after checking all four playback files',async t=>{
   const f=await fixture(t,await newsMessage(false,1)),requested=[];
   assert.equal(f.audit.issues[0].newsItems.length,1);

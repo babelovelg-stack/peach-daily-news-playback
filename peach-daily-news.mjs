@@ -1,4 +1,6 @@
 import { editorialAngle, expandedFocusEnabled, feedsForIssue } from './peach-editorial-focus.mjs';
+import { civicEnabled } from './peach-civic-topics.mjs';
+import { leadLines } from './peach-civic-brief.mjs';
 import fs from "node:fs/promises";
 import path from "node:path";
 import { execFile } from "node:child_process";
@@ -1636,7 +1638,7 @@ function cleanNewsTitleForSpeechValidation(value = "") {
 }
 
 function extractNewsPointTextsFromTextForValidation(text = "") {
-  return [...String(text).matchAll(/^-\s*(发生了什么|价值是什么|可能影响什么)[：:]\s*(.+)$/gm)]
+  return [...String(text).matchAll(/^-\s*(发生了什么|价值是什么|可能影响什么|联系生活|联系材料|时政考点|学着答一句|时政小练习|找线索|答案与解析|给桃子的建议)[：:]\s*(.+)$/gm)]
     .map((match) => match[2].trim())
     .filter(Boolean);
 }
@@ -1936,7 +1938,7 @@ function approvedPlaybackDataForIssue(issue) {
     summaryNote: issue.contentMode === 'science' ? SCIENCE_NOTE : `${metadata.dayLabel}整理了 ${issue.newsItems.length} 条小情报，慢慢读就好。`,
     blocks: issue.newsItems.map((item,index) => ({
       title: `第 ${index+1} 条小情报：${item.title}`,
-      lines: [{text:item.summary},{text:item.value},{text:item.impact}]
+      lines: [{text:item.summary},{text:item.value},{text:item.impact},...leadLines(item,issue.asOf,index)]
     })),
     knowledgeItems: issue.knowledgeItems,
     previousAnswer: previousAnswerText(state, previousAnswerLabel(now, state)),
@@ -2413,8 +2415,13 @@ function isSuitableForKids(item,asOf) {
   const hasValuableTopic = valuableTopics.some((word) => text.toLowerCase().includes(word.toLowerCase()));
   if (!hasValuableTopic && !item.angle) return false;
   if (SOCIAL_MEDIA_RESIDUE_PATTERN.test(text)) return false;
-  if (isLowValueMeetingTopic(text)) return false;
-  return !rejectTopics.some((word) => text.includes(word));
+  if (isLowValueMeetingTopic(text) && !item.angle?.civic) return false;
+  // A public insurance fund or a concrete proposal is not a market tip or meeting recap.
+  const screeningText = item.angle?.civic ? text
+    .replace(/(?:失业保险|社会保险|医疗保障|医疗保险|医保|养老保险)基金|基金监管/g, '保障资金')
+    .replace(/全国政协委员(?=.{0,18}(?:提案|建议))|常委会第(?=.{0,24}(?:会议审议|会议表决))/g, '代表机构')
+    .replace(/政务服务/g, '公共服务') : text;
+  return !rejectTopics.some((word) => screeningText.includes(word));
 }
 
 function isLowValueMeetingTopic(text = "") {
@@ -2769,7 +2776,9 @@ async function collectNews(asOf = NEWS_AS_OF, previousState = {}, { feedList = f
   const focusFeedIds=new Set(feedList.flatMap((feed,index)=>feed.focusOnly ? [`feed-${index}`] : []));
   for (const [index,raw] of rawItems.entries()) {
     const angle = editorialAngle(raw.title,asOf,raw.description);
-    const item = angle ? {...raw,angle,category:angle.pillar} : raw;
+    const pillar = angle?.pillar || (civicEnabled(asOf) && classifyNewsPillar(
+      raw.title+' '+raw.description,asOf,raw.title,raw.description));
+    const item = pillar ? {...raw,angle,category:pillar} : raw;
     const candidateId = `candidate-${index}`;
     const record = { candidateId, title:item.title, link:item.link, published:item.published, origin:item.collectionOrigin, ...(item.collectionOrigin==='feed'?{feedId:item.collectionFeedId}:{}) };
     selectionEvidence.candidates.push(record);
@@ -2800,8 +2809,16 @@ async function collectNews(asOf = NEWS_AS_OF, previousState = {}, { feedList = f
   selectionEvidence.collectionSucceeded = feedResults.some(result=>result.status==='success') || items.some(item=>item.collectionOrigin==='curated');
   if (!items.length && feedResults.some(result=>result.transient)) throw new Error('Transient feed failure prevents proving zero qualified news');
   decideContentMode(selectionEvidence);
-  items.sort((a,b)=>b.score-a.score);
-  const withEvidence = selected => Object.assign(selected, { selectionEvidence });
+  const civic = civicEnabled(asOf);
+  const priority = item => {
+    if (!civic) return 0;
+    if (item.category==='时政') return item.angle?.civic ? 4 : 3;
+    if (item.category==='社会') return item.angle?.civic ? 2 : 1;
+    return 0;
+  };
+  items.sort((a,b)=>priority(b)-priority(a) || b.score-a.score);
+  const withEvidence = selected => Object.assign(
+    civic ? selected.sort((a,b)=>priority(b)-priority(a)) : selected, { selectionEvidence });
 
   const valuableItems = items.filter((item) => item.score >= 7);
   const selected = [];
@@ -2842,7 +2859,8 @@ async function collectNews(asOf = NEWS_AS_OF, previousState = {}, { feedList = f
     return withEvidence(selected.slice(0, TARGET_NEWS_COUNT));
   }
 
-  const preferredCategories = expandedFocusEnabled(asOf) ? ["文化","社会","时政","科技","教育","中国","经济","全球","健康"] : ["科技","教育","中国","经济","全球","健康"];
+  const preferredCategories = civic ? ["时政","社会","文化","科技","国际大事"]
+    : expandedFocusEnabled(asOf) ? ["文化","社会","时政","科技","教育","中国","经济","全球","健康"] : ["科技","教育","中国","经济","全球","健康"];
   for (const preferred of preferredCategories) {
     if (selected.length >= TARGET_NEWS_COUNT) break;
     const item = valuableItems.find((candidate) => candidate.category === preferred && canUse(candidate));
@@ -2859,7 +2877,7 @@ async function collectNews(asOf = NEWS_AS_OF, previousState = {}, { feedList = f
   }
   for (const item of valuableItems) {
     if (selected.length >= TARGET_NEWS_COUNT) break;
-    push(item, true);
+    push(item, !civic);
   }
   return withEvidence(selected.slice(0, TARGET_NEWS_COUNT));
 }
@@ -3661,7 +3679,19 @@ function kidSummary(item) {
   if (item.kidSummary) return trimKidText(item.kidSummary, 210);
   if (item.angle) {
     // Aggregator title echoes are not independent detail. Keep whole source sentences.
-    const copy=cleanNewsText(item.description).replace(new RegExp('^'+escapeRegex(cleanNewsText(item.title))+'[。；：:，,\\s]*'),'');
+    let copy=cleanNewsText(item.description).replace(new RegExp('^'+escapeRegex(cleanNewsText(item.title))+'[。；：:，,\\s]*'),'');
+    if (item.angle.civic) {
+      if (/^(?:后|一经)?(?:成为|引发|引起|受到|引来).{0,12}(?:关注|热议|讨论)/.test(copy)) return '';
+      const plan=copy.match(/住房城乡建设部、[^。]{5,100}?(\d+)部门(?:近日)?联合印发(《全国城市基础设施建设[^》]+规划》)/);
+      if (plan) return '住房城乡建设部等'+plan[1]+'个部门一起公布了'+plan[2]+'。这份规划为今后几年怎样建设城市里的公共设施指明了方向。';
+      const budget=copy.match(/(\d{4})年，全国一般公共预算安排职业教育经费(超(?:过)?|约|为|达到)([\d.]+亿元)/);
+      if (budget) return '据报道，'+budget[1]+'年，全国一般公共预算为职业教育安排的经费'+budget[2]+budget[3]+'。职业教育让学生学习一门职业需要的知识和技能，比如学会看图纸、操作机器。';
+      const wages=copy.match(/办理农民工支持起诉案件(\d+)件，帮助农民工讨薪([\d.]+万余元)/);
+      if (wages && /北京.*检/.test(item.title)) return '北京的检察机关帮助农民工追讨被拖欠的工资。报道说，检察机关办理了'+wages[1]+'件支持农民工起诉的案件，帮助他们讨薪'+wages[2]+'。这里的“支持起诉”，是帮助劳动者通过法院维护自己的权益。';
+      const detail=cleanNewsText(item.angle.detailSentence);
+      if (!/[。！？]$/.test(detail) || !copy.includes(detail)) return '';
+      copy=detail.replace(/^记者(?:今天|近日|\d+日)?从[^。，]{2,35}获悉[，：]/u,'');
+    }
     const summary=copy.match(/^.{18,195}?[。！？](?:[^。！？]{1,60}[。！？])?/u)?.[0] || '';
     return isUsefulDescription(summary) && !/https?:\/\/|\.\.\.|…/.test(summary) ? summary : '';
   }
@@ -5021,6 +5051,9 @@ function buildEmail(news, state, { asOf = NEWS_AS_OF, selectionEvidence = news.s
   const knowledgeItems = contentMode === 'science' ? selectScienceKnowledge(dayIndex, state, museumEncyclopedia) : selectDailyKnowledge(news, dayIndex, state);
   const blocks = news.map(childNewsBlock);
   const newsItems = news.map((item, index) => newsQualityRecord(item, blocks[index]));
+  // The three qualified fields stay untouched. Derive teaching material from
+  // them identically here and in the trusted replay of a prepared issue.
+  blocks.forEach((block,index)=>block.lines.push(...leadLines(newsItems[index],asOf,index)));
   const dayLabel = DATE_OVERRIDE ? "这一天" : "今天";
   const sourceSummary = news.length ? formatSourceSummary(news,asOf) : '';
 
