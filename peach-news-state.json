@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2026-12-30T10:01:52.229Z",
-  "lastSentDate": "2026-12-30",
-  "lastReportDate": "2026-12-30",
-  "lastQuestionId": "reserve-necessary-condition-20817",
-  "lastQuestion": "探究题（模拟数据）：某种培养条件下，30 份发芽种子都有水，但另外 5 份有水的种子没有发芽。根据记录，哪种判断更合理？\nA. 记录支持有水的样本更容易发芽，可先按有水预测\nB. 记录支持不同样本需要不同水量，可先增加供水比较\nC. 记录支持发芽需要水，但还应检查温度等其他条件",
-  "lastAnswer": "答案：C。这些记录表明有水并不保证发芽，水可能是必要条件，还需检查其他生长条件。",
+  "lastRunAt": "2026-12-31T10:01:30.971Z",
+  "lastSentDate": "2026-12-31",
+  "lastReportDate": "2026-12-31",
+  "lastQuestionId": "reserve-counterexample-20818",
+  "lastQuestion": "探究题（模拟数据）：有人依据 31 次记录提出：这种材料遇水后长度都增加 5 毫米。要检查这个说法，哪组记录最应该复核？\nA. 同样条件的多次记录长度增加相同，并保留完整测量步骤\nB. 不同条件的多次记录长度增加不同，并保留完整测量步骤\nC. 同样条件的一次记录长度没有增加，并保留完整测量步骤",
+  "lastAnswer": "答案：C。声称每次都如此的结论，会被一个可靠的反例挑战；先复核条件和测量，确认反例是否成立。",
   "recentQuestionIds": [
-    "reserve-repeatability-20781",
     "reserve-necessary-condition-20782",
     "reserve-counterexample-20783",
     "reserve-zero-offset-20784",
@@ -41,7 +40,8 @@
     "reserve-parallel-work-20814",
     "advanced-experiment-7",
     "reserve-repeatability-20816",
-    "reserve-necessary-condition-20817"
+    "reserve-necessary-condition-20817",
+    "reserve-counterexample-20818"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -100,7 +100,6 @@
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
-    "reserve-counterexample",
     "reserve-zero-offset",
     "reserve-time-confounding",
     "concept-exception-arithmetic-delivery",
@@ -116,10 +115,10 @@
     "reserve-parallel-work",
     "concept-control-variable-evaporation",
     "reserve-repeatability",
-    "reserve-necessary-condition"
+    "reserve-necessary-condition",
+    "reserve-counterexample"
   ],
   "recentQuestionTags": [
-    "zero-offset",
     "time-confounding",
     "数学",
     "sampling-bias",
@@ -134,7 +133,8 @@
     "parallel-work",
     "科学",
     "repeatability",
-    "necessary-condition"
+    "necessary-condition",
+    "counterexample"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -280,17 +280,15 @@
     "计算题模拟数据甲装置每小时处理27份样本乙每小时处理5份两台同时工作5小时条件保持相同一共处理多少份a.按记录中的条件计算结果为32b.按记录中的条件计算结果为160c.按记录中的条件计算结果",
     "探究题小明想研究晒太阳会不会让水蒸发得更快甲杯110毫升水放在太阳下3小时少了35毫升；乙杯90毫升水放在阴凉处3小时少了25毫升要重新做得更公平最应该怎么改a.把观察时间从3小时延长到6小时",
     "探究题模拟数据同一长度测29次多数记录在50毫米附近一次记录为70毫米判断这次异常下一步更合理的是哪种a.把异常值保留在记录中先按全部数据计算一次平均b.增加另一种长度的测量次数再比较两种长度",
-    "探究题模拟数据某种培养条件下30份发芽种子都有水但另外5份有水的种子没有发芽根据记录哪种判断更合理a.记录支持有水的样本更容易发芽可先按有水预测b.记录支持不同样本需要不同水量可先增加供水比较"
+    "探究题模拟数据某种培养条件下30份发芽种子都有水但另外5份有水的种子没有发芽根据记录哪种判断更合理a.记录支持有水的样本更容易发芽可先按有水预测b.记录支持不同样本需要不同水量可先增加供水比较",
+    "探究题模拟数据有人依据31次记录提出这种材料遇水后长度都增加5毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完"
   ],
   "lastEncyclopediaIds": [
-    "museum-herbarium-label",
-    "museum-papyrus-cross-layers",
-    "museum-magnetic-declination"
+    "science-solar-fusion",
+    "science-wind-driven-currents",
+    "science-coral-animal"
   ],
   "recentEncyclopediaIds": [
-    "museum-ice-core-air-bubbles",
-    "museum-feather-barbules",
-    "museum-insect-compound-eyes",
     "museum-reference-material",
     "museum-chip-photomask",
     "museum-bird-banding",
@@ -422,11 +420,12 @@
     "museum-pottery-thermoluminescence",
     "museum-herbarium-label",
     "museum-papyrus-cross-layers",
-    "museum-magnetic-declination"
+    "museum-magnetic-declination",
+    "science-solar-fusion",
+    "science-wind-driven-currents",
+    "science-coral-animal"
   ],
   "recentEncyclopediaTags": [
-    "文字史",
-    "数学",
     "生态",
     "建筑",
     "身体",
@@ -435,14 +434,16 @@
     "铸造史",
     "古生态",
     "电",
-    "天文",
     "材料",
     "古籍保护",
     "生物考古",
     "考古科学",
     "标本学",
     "书写材料史",
-    "地磁学"
+    "地磁学",
+    "天文",
+    "海洋物理",
+    "海洋生态"
   ],
   "recentEncyclopediaTexts": [
     "地球科学不是冷知识它能帮助我们理解自然生活或社会洋流像海洋里的大河会影响气候鱼群和船只航行",
@@ -562,15 +563,12 @@
     "海獭会用石头敲开贝壳是会使用简单工具的动物之一",
     "在温度相近时海水含盐量越高密度通常越大；盐度差会影响海水上下混合和流动",
     "瞳孔会根据光线强弱变大或变小帮助控制进入眼睛的光量",
-    "太阳核心十分炽热核聚变会把氢变成氦并释放支持太阳发光发热的能量",
     "海水含有蛋白质等有机物风浪搅动时会形成泡沫所以海泡沫并不全是洗涤剂造成的",
     "预测飓风不能仅看海面温度还需要了解暖水层有多深因为海水蒸发能为风暴提供水汽",
     "太阳外侧的日冕比我们看到的表面更热说明距离变化与温度的关系不是简单的越远越冷",
     "大量藻类死亡分解后释放的有机物被浪花搅动可能使海岸出现更厚的泡沫",
     "声音在海水中的速度通常比在空气中快海水温度和压力还会改变它的传播情况",
     "太阳不是坚硬的球体赤道附近自转一圈约需二十五天两极附近转得更慢",
-    "珊瑚虽然固定在海底却属于动物；珊瑚虫会用细小触手捕捉水中的食物",
-    "风能推动靠近海面的水流动所以海洋表层洋流与上方的风向和风力有关",
     "太阳会带着行星一起绕银河系中心运动完成一圈大约需要二亿三千万年",
     "珊瑚组织里的共生藻能进行光合作用把部分产物供给珊瑚而珊瑚为藻类提供保护",
     "潮汐引起的潮流会较有规律地改变掌握这种规律能帮助人们预测未来的潮流情况",
@@ -708,11 +706,13 @@
     "陶器受热烧制后会重新积累辐射能量实验室再次加热时测量微弱发光可以帮助估算它上次烧制的大致年代",
     "植物标本会把采到的植物压平干燥并贴上地点和日期标签研究者能比较不同时代的标本追踪植物分布怎样变化",
     "古埃及纸莎草纸会把植物茎里的薄片横竖交叠再压紧晾干；交叉排列能让书写材料在两个方向都更结实",
-    "指南针指向的磁北与地图上的正北通常并不完全重合两者之间的夹角叫磁偏角而且会随地点和时间缓慢改变"
+    "指南针指向的磁北与地图上的正北通常并不完全重合两者之间的夹角叫磁偏角而且会随地点和时间缓慢改变",
+    "太阳核心十分炽热核聚变会把氢变成氦并释放支持太阳发光发热的能量",
+    "风能推动靠近海面的水流动所以海洋表层洋流与上方的风向和风力有关",
+    "珊瑚虽然固定在海底却属于动物；珊瑚虫会用细小触手捕捉水中的食物"
   ],
-  "lastIntroText": "🦉🍑📮 今天也慢慢向前走：你付出的每一点认真都不会白费！",
+  "lastIntroText": "🍊🔬🌟 世界每天都有新变化，而你每天都在变得更有力量！",
   "recentIntroTexts": [
-    "🌼🧪🍬大胆猜想认真求证的你正在成为可靠的小小探索家",
     "🐾🧠🌟你的每一个认真问题都可能带来一个意想不到的新发现",
     "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
@@ -741,11 +741,11 @@
     "🎒🦋💛愿今天的知识像一只小蝴蝶轻轻落进你的记忆里",
     "⭐️🍓📚今天也给自己一个大拇指每一点进步都值得被好好看见",
     "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光",
-    "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费"
+    "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
+    "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量"
   ],
-  "lastClosingText": "一个事实、一条原理、一点思考，已经让今天变得很有收获。",
+  "lastClosingText": "新的知识已经抵达。让眼睛休息一下，也让大脑安静地整理它们。",
   "recentClosingTexts": [
-    "今晚把答案留给明天把认真思考留下来；这已经是一份很好的收获",
     "把事实分清把理由想透今天的好奇心又向前走了一步",
     "愿今天记住的不只是答案还有找到答案时用过的证据",
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
@@ -774,11 +774,10 @@
     "事实让我们站得稳好奇让我们走得远今天的情报就到这里",
     "今天又认识了世界的一小角晚安之前给认真思考的自己一个大拇指",
     "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
-    "一个事实一条原理一点思考已经让今天变得很有收获"
+    "一个事实一条原理一点思考已经让今天变得很有收获",
+    "新的知识已经抵达让眼睛休息一下也让大脑安静地整理它们"
   ],
-  "lastNewsTitles": [
-    "第 1 条小情报：学校召开2027届本科毕业生就业工作推进会"
-  ],
+  "lastNewsTitles": [],
   "recentNewsTitles": [
     "第 1 条小情报：地球的淡水“存款”在减少，不能只看今天下没下雨",
     "第 2 条小情报：卫星导航也要验明身份，伽利略测试识别假信号",
@@ -841,11 +840,8 @@
     "第 1 条小情报：7国青年在合肥科学岛了解人造太阳",
     "第 1 条小情报：学校召开2027届本科毕业生就业工作推进会"
   ],
-  "lastContentMode": "news",
+  "lastContentMode": "science",
   "recentScienceConceptIds": [
-    "museum-ice-core-air-bubbles",
-    "museum-feather-barbules",
-    "museum-insect-compound-eyes",
     "museum-reference-material",
     "museum-chip-photomask",
     "museum-bird-banding",
@@ -977,6 +973,9 @@
     "museum-pottery-thermoluminescence",
     "museum-herbarium-label",
     "museum-papyrus-cross-layers",
-    "museum-magnetic-declination"
+    "museum-magnetic-declination",
+    "solar-fusion",
+    "wind-driven-currents",
+    "coral-animal"
   ]
 }
