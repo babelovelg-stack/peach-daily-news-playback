@@ -1,12 +1,11 @@
 {
-  "lastRunAt": "2027-01-01T10:01:54.408Z",
-  "lastSentDate": "2027-01-01",
-  "lastReportDate": "2027-01-01",
-  "lastQuestionId": "reserve-zero-offset-20819",
-  "lastQuestion": "探究题（模拟数据）：空秤显示 5 克，放入物品显示 37 克，多次记录相同。判断物品质量，哪种处理更合理？\nA. 先检查归零情况，校正后测量并与 32 克的推算比较\nB. 先保留原来的归零情况，多次测量并与 37 克比较\nC. 先增加另一件物品重复测量，并与 69 克的推算比较",
-  "lastAnswer": "答案：A。空秤多出的 5 克属于偏差，应先归零复测；按记录扣除偏差推算是 32 克。",
+  "lastRunAt": "2027-01-02T10:11:27.034Z",
+  "lastSentDate": "2027-01-02",
+  "lastReportDate": "2027-01-02",
+  "lastQuestionId": "reserve-time-confounding-20820",
+  "lastQuestion": "探究题（模拟数据）：上午测路面温度 43 摄氏度，下午洒水后测得 38 摄氏度。判断洒水作用，哪组资料最适合补充？\nA. 同一地点增加上午测量次数，再和下午的记录比较\nB. 不同日期增加洒水后的测量次数，再比较每天记录\nC. 同一时刻比较相邻的洒水区与未洒水区，并记录多次",
+  "lastAnswer": "答案：C。上午和下午本来就可能温度不同；同时设置未洒水区，才能较好分离时间变化与洒水作用。",
   "recentQuestionIds": [
-    "reserve-counterexample-20783",
     "reserve-zero-offset-20784",
     "reserve-time-confounding-20785",
     "advanced-bus-exception-12",
@@ -41,7 +40,8 @@
     "reserve-repeatability-20816",
     "reserve-necessary-condition-20817",
     "reserve-counterexample-20818",
-    "reserve-zero-offset-20819"
+    "reserve-zero-offset-20819",
+    "reserve-time-confounding-20820"
   ],
   "recentQuestionConceptIds": [
     "concept-pollination",
@@ -100,7 +100,6 @@
     "reserve-unit-conversion",
     "reserve-interval-count",
     "concept-tree-ring-climate",
-    "reserve-time-confounding",
     "concept-exception-arithmetic-delivery",
     "reserve-sampling-bias",
     "reserve-thermal-control",
@@ -116,10 +115,10 @@
     "reserve-repeatability",
     "reserve-necessary-condition",
     "reserve-counterexample",
-    "reserve-zero-offset"
+    "reserve-zero-offset",
+    "reserve-time-confounding"
   ],
   "recentQuestionTags": [
-    "数学",
     "sampling-bias",
     "thermal-control",
     "absence-detection",
@@ -134,7 +133,8 @@
     "repeatability",
     "necessary-condition",
     "counterexample",
-    "zero-offset"
+    "zero-offset",
+    "time-confounding"
   ],
   "recentQuestionTexts": [
     "关于学习和学校你还想继续追问哪一个更细的为什么",
@@ -282,17 +282,15 @@
     "探究题模拟数据同一长度测29次多数记录在50毫米附近一次记录为70毫米判断这次异常下一步更合理的是哪种a.把异常值保留在记录中先按全部数据计算一次平均b.增加另一种长度的测量次数再比较两种长度",
     "探究题模拟数据某种培养条件下30份发芽种子都有水但另外5份有水的种子没有发芽根据记录哪种判断更合理a.记录支持有水的样本更容易发芽可先按有水预测b.记录支持不同样本需要不同水量可先增加供水比较",
     "探究题模拟数据有人依据31次记录提出这种材料遇水后长度都增加5毫米要检查这个说法哪组记录最应该复核a.同样条件的多次记录长度增加相同并保留完整测量步骤b.不同条件的多次记录长度增加不同并保留完",
-    "探究题模拟数据空秤显示5克放入物品显示37克多次记录相同判断物品质量哪种处理更合理a.先检查归零情况校正后测量并与32克的推算比较b.先保留原来的归零情况多次测量并与37克比较c.先增加另一件"
+    "探究题模拟数据空秤显示5克放入物品显示37克多次记录相同判断物品质量哪种处理更合理a.先检查归零情况校正后测量并与32克的推算比较b.先保留原来的归零情况多次测量并与37克比较c.先增加另一件",
+    "探究题模拟数据上午测路面温度43摄氏度下午洒水后测得38摄氏度判断洒水作用哪组资料最适合补充a.同一地点增加上午测量次数再和下午的记录比较b.不同日期增加洒水后的测量次数再比较每天记录c.同一"
   ],
   "lastEncyclopediaIds": [
-    "science-solar-corona",
-    "science-thermohaline-circulation",
-    "science-coral-algae-symbiosis"
+    "science-solar-differential-rotation",
+    "science-tidal-current-prediction",
+    "science-estuary-brackish"
   ],
   "recentEncyclopediaIds": [
-    "museum-pyritized-fossil",
-    "museum-xylem-vessels",
-    "museum-quipu-knots",
     "science-light-year-distance",
     "science-coral-colony",
     "science-upwelling-nutrients",
@@ -424,7 +422,10 @@
     "science-coral-animal",
     "science-solar-corona",
     "science-thermohaline-circulation",
-    "science-coral-algae-symbiosis"
+    "science-coral-algae-symbiosis",
+    "science-solar-differential-rotation",
+    "science-tidal-current-prediction",
+    "science-estuary-brackish"
   ],
   "recentEncyclopediaTags": [
     "生态",
@@ -568,9 +569,7 @@
     "预测飓风不能仅看海面温度还需要了解暖水层有多深因为海水蒸发能为风暴提供水汽",
     "大量藻类死亡分解后释放的有机物被浪花搅动可能使海岸出现更厚的泡沫",
     "声音在海水中的速度通常比在空气中快海水温度和压力还会改变它的传播情况",
-    "太阳不是坚硬的球体赤道附近自转一圈约需二十五天两极附近转得更慢",
     "太阳会带着行星一起绕银河系中心运动完成一圈大约需要二亿三千万年",
-    "潮汐引起的潮流会较有规律地改变掌握这种规律能帮助人们预测未来的潮流情况",
     "积雪被一层层压成冰时会封住当时空气的小气泡；科学家测量其中的二氧化碳能比较古代大气和气候变化",
     "鸟的飞羽由许多羽枝和带小钩的羽小枝互相扣住形成连续羽片；梳理羽毛能让松开的部分重新连接",
     "许多昆虫的复眼由许多小眼组成每个小眼接收一个方向的光合起来能帮助昆虫快速发现运动",
@@ -711,11 +710,13 @@
     "珊瑚虽然固定在海底却属于动物；珊瑚虫会用细小触手捕捉水中的食物",
     "太阳外侧的日冕比我们看到的表面更热说明距离变化与温度的关系不是简单的越远越冷",
     "不同温度和盐度会造成海水密度差异这些差异能推动深浅海水形成缓慢的循环",
-    "珊瑚组织里的共生藻能进行光合作用把部分产物供给珊瑚而珊瑚为藻类提供保护"
+    "珊瑚组织里的共生藻能进行光合作用把部分产物供给珊瑚而珊瑚为藻类提供保护",
+    "太阳不是坚硬的球体赤道附近自转一圈约需二十五天两极附近转得更慢",
+    "潮汐引起的潮流会较有规律地改变掌握这种规律能帮助人们预测未来的潮流情况",
+    "河口常是河流淡水与海水混合的地方那里的生物需要适应这种咸淡交织的水环境"
   ],
-  "lastIntroText": "🐾🍊✨ 认真又可爱的你上线啦：愿今天的新发现让眼睛亮晶晶！",
+  "lastIntroText": "🌱🔍💛 好奇心正在发芽：每一次认真探索，都会让它长高一点！",
   "recentIntroTexts": [
-    "🛸🍬💡今天也相信自己的思考你的好奇和坚持都很珍贵",
     "🦋📚🌟桃子宝贝今天也带着清醒的小脑袋出发温柔地看世界认真地找证据",
     "🌈🍬🧡新的一天有新的发现愿你带着勇气也带着轻松的笑容",
     "🍭🌟🦄不懂并不可怕愿意继续好奇的你已经很了不起啦",
@@ -744,11 +745,11 @@
     "🎒💛🌼愿你像小太阳一样心里温暖脚下勇敢还一直闪闪发光",
     "🦉🍑📮今天也慢慢向前走你付出的每一点认真都不会白费",
     "🍊🔬🌟世界每天都有新变化而你每天都在变得更有力量",
-    "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶"
+    "🐾🍊✨认真又可爱的你上线啦愿今天的新发现让眼睛亮晶晶",
+    "🌱🔍💛好奇心正在发芽每一次认真探索都会让它长高一点"
   ],
-  "lastClosingText": "今天认识的自然、社会和科技知识，会慢慢连成属于你的世界地图。",
+  "lastClosingText": "今天又完成了一次小小的知识旅行，愿你带着轻松的心情继续出发。",
   "recentClosingTexts": [
-    "愿今天记住的不只是答案还有找到答案时用过的证据",
     "世界不会一次讲完它的故事你已经学会用知识继续往下读",
     "今天先把一个事实想明白比匆忙记住许多结论更有力量",
     "真正的探索不怕暂时答错它会把每一步理由都认真放在桌面上",
@@ -777,7 +778,8 @@
     "愿你记住不确定时愿意继续核对是一种很可靠的聪明",
     "一个事实一条原理一点思考已经让今天变得很有收获",
     "新的知识已经抵达让眼睛休息一下也让大脑安静地整理它们",
-    "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图"
+    "今天认识的自然社会和科技知识会慢慢连成属于你的世界地图",
+    "今天又完成了一次小小的知识旅行愿你带着轻松的心情继续出发"
   ],
   "lastNewsTitles": [],
   "recentNewsTitles": [
@@ -844,9 +846,6 @@
   ],
   "lastContentMode": "science",
   "recentScienceConceptIds": [
-    "museum-pyritized-fossil",
-    "museum-xylem-vessels",
-    "museum-quipu-knots",
     "light-year-distance",
     "coral-colony",
     "upwelling-nutrients",
@@ -978,6 +977,9 @@
     "coral-animal",
     "solar-corona",
     "thermohaline-circulation",
-    "coral-algae-symbiosis"
+    "coral-algae-symbiosis",
+    "solar-differential-rotation",
+    "tidal-current-prediction",
+    "estuary-brackish"
   ]
 }
